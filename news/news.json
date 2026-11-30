@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:54:17.302Z",
+ "updated": "2026-11-30T09:00:09.836Z",
  "edition": 39,
  "sections": [
   "AI",
@@ -52,8 +52,8 @@
   },
   {
    "name": "Hacker News",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0
   },
   {
    "name": "MIT Technology Review",
@@ -73,7 +73,7 @@
   {
    "name": "Engadget",
    "ok": true,
-   "count": 20
+   "count": 0
   },
   {
    "name": "Tom's Hardware",
@@ -108,6 +108,470 @@
  ],
  "items": [
   {
+   "title": "Someone used AI to rewrite Nvidia's Linux driver in Rust, and its unlocked clocks already beat the original",
+   "link": "https://www.xda-developers.com/nvidia-linux-driver-rewritten-in-rust-ai/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-11-30T08:56:56.000Z",
+   "summary": "It's not ready for consumer GPUs just yet, but it's a start."
+  },
+  {
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "source": "BleepingComputer",
+   "cat": "Security",
+   "date": "2026-11-30T08:53:56.000Z",
+   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]"
+  },
+  {
+   "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+   "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-11-30T08:48:25.000Z",
+   "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals."
+  },
+  {
+   "title": "Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off",
+   "link": "https://www.wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-11-30T08:30:40.000Z",
+   "summary": "Whether you’re shopping for a new Kindle or looking to break free from Amazon’s ecosystem, Cyber Monday is your last chance to shop some of the best e-reader deals."
+  },
+  {
+   "title": "Samsung quietly ends free screen protector replacements for its foldables in the US",
+   "link": "https://www.androidauthority.com/samsung-galaxy-z-screen-protector-replacement-promo-ends-3741162/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-11-30T08:30:38.000Z",
+   "summary": "Even the latest Galaxy Z Flip 8 and Fold 8 series users won't get free screen protector replacements."
+  },
+  {
+   "title": "The New Amazon Kindle is On Sale for Cyber Monday (2026)",
+   "link": "https://www.wired.com/story/amazon-kindle-2026-cyber-monday-sale/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-11-30T08:29:22.000Z",
+   "summary": "The 2026 Kindle and Kindle Aluminum get their first-ever deal event discount for Cyber Monday."
+  },
+  {
+   "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
+   "link": "https://www.wired.com/live/cyber-monday-live-2026/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-11-30T08:25:18.000Z",
+   "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes."
+  },
+  {
+   "title": "This RTX 5050 Alienware gaming laptop is just $899, an astonishing price in the current market",
+   "link": "https://www.tomshardware.com/laptops/gaming-laptops/this-rtx-5050-alienware-gaming-laptop-is-just-usd899-an-astonishing-price-in-the-current-market-usd800-off-this-1200p-15-inch-gaming-machine-with-16gb-ddr5",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-30T08:14:55.000Z",
+   "summary": "This $899 Alienware gaming laptop is one of the cheapest laptops with current-gen Nvidia RTX GPUs on the market, with an RTX 5050 and 16GB DDR."
+  },
+  {
+   "title": "Samsung’s first humanoid robot could get a (literal) hand from its Galaxy foldable engineering",
+   "link": "https://www.androidauthority.com/samsung-humanoid-robot-ces-2027-3736373/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-11-30T08:11:16.000Z",
+   "summary": "And it could break cover as early as CES 2027."
+  },
+  {
+   "title": "Best Cyber Monday Gaming laptop deals live",
+   "link": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals-2026",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-30T08:06:35.000Z",
+   "summary": "Grab a gaming laptop deal this Cyber Monday."
+  },
+  {
+   "title": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
+   "link": "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/",
+   "source": "9to5Google",
+   "cat": "Mobile",
+   "date": "2026-11-30T08:01:44.000Z",
+   "summary": "The official 2026 Amazon Cyber Monday main event is now live ! This is it, the final 24-hours of the biggest deal season of the year has arrived and the…"
+  },
+  {
+   "title": "Samsung camera app leak reveals 16MP selfie camera with Open Gate capture",
+   "link": "https://www.androidauthority.com/samsung-galaxy-s27-pro-ultra-16mp-camera-3741131/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-11-30T08:01:28.000Z",
+   "summary": "We can't definitively tie this 16MP camera to the S27 series, but it wouldn't be a square selfie camera if confirmed."
+  },
+  {
+   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+   "source": "Wired",
+   "cat": "AI",
+   "date": "2026-11-30T08:00:00.000Z",
+   "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private…"
+  },
+  {
+   "title": "Samsung’s Galaxy S25 series could face a US sales ban over a camera patent",
+   "link": "https://www.androidauthority.com/samsung-galaxy-s25-us-sales-ban-3741134/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-11-30T07:54:23.000Z",
+   "summary": "A camera patent ruling threatens Galaxy S25 availability in the US."
+  },
+  {
+   "title": "Someone used Gemini 4 Neon to create a Minecraft mod that plans your builds with your inventory’s contents",
+   "link": "https://www.xda-developers.com/someone-used-gemini-4-neon-to-create-a-minecraft-mod-that-plans-your-builds-with-your-inventorys-contents/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-11-30T07:27:48.000Z",
+   "summary": "You can even have it build it for you."
+  },
+  {
+   "title": "Best Cyber Monday 2026 tech deals live",
+   "link": "https://www.tomshardware.com/live/news/best-cyber-monday-tech-deals-2026",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-30T07:19:43.000Z",
+   "summary": "Cyber Monday is officially here, and so are the deals."
+  },
+  {
+   "title": "Northeast India gets its first astro tourism observatory in Arunchal Pradesh",
+   "link": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+   "source": "The Hindu Technology",
+   "cat": "India Tech",
+   "date": "2026-11-30T07:17:49.000Z",
+   "summary": "Set against the backdrop of the Matu Waterfall, Anini’s new observatory aims to put Arunachal Pradesh on India’s astro-tourism map while introducing visitors to the wonders of its dark skies"
+  },
+  {
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "source": "Wired",
+   "cat": "AI",
+   "date": "2026-11-30T07:00:00.000Z",
+   "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world…"
+  },
+  {
+   "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+   "link": "https://www.thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece",
+   "source": "The Hindu Technology",
+   "cat": "AI",
+   "date": "2026-11-30T06:45:12.000Z",
+   "summary": "The comments in a ‌press ⁠conference by Vincent Liu, ⁠a spokesperson for Gigabyte, which assembles Nvidia chips into servers, come amid mounting scrutiny of ​the diversion of restricted ‌Nvidia chips…"
+  },
+  {
+   "title": "Oura Ring 5 brings smaller, smarter health insights that complement care, says Jason Russell",
+   "link": "https://www.thehindu.com/sci-tech/technology/oura-ring-5-smaller-smarter-health-insights-that-complement-care/article71759955.ece",
+   "source": "The Hindu Technology",
+   "cat": "India Tech",
+   "date": "2026-11-30T06:25:02.000Z",
+   "summary": "‘Oura’s health insights complement, not replace, medical care’"
+  },
+  {
+   "title": "Pneumatically-Morphing Display Makes Waves",
+   "link": "https://hackaday.com/2026/11/29/pneumatically-morphing-display-makes-waves/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-11-30T06:00:17.000Z",
+   "summary": "[Soiboi soft] has been building unconventional pneumatic systems for some time, and has recently developed a series of pneumatic displays that use evacuated cavities to depress segments of a silicone…"
+  },
+  {
+   "title": "Google gives hope that Play Store developers won’t need to share addresses online",
+   "link": "https://www.androidauthority.com/google-comment-android-play-store-developers-share-addresses-3741114/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-11-30T05:59:58.000Z",
+   "summary": "Google says it's exploring ways to minimize what info developers have to share, but I wouldn't breathe a sign of relief yet."
+  },
+  {
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "source": "The Hacker News",
+   "cat": "Security",
+   "date": "2026-11-30T05:46:07.000Z",
+   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted…"
+  },
+  {
+   "title": "Account disabling was mistake, not linked to Gemini and Antigravity: Google",
+   "link": "https://economictimes.indiatimes.com/tech/technology/account-disabling-was-mistake-not-linked-to-gemini-and-antigravity-google/articleshow/136283348.cms",
+   "source": "ET Tech",
+   "cat": "AI",
+   "date": "2026-11-30T05:41:30.000Z",
+   "summary": "US-based technology giant Google on Monday said that a temporary account disabling incident resulted from a security system error and was unrelated to the use of its AI products, including…"
+  },
+  {
+   "title": "GrapheneOS calls out Google over the shortage of Google Wallet alternatives in the US",
+   "link": "https://www.androidauthority.com/grapheneos-google-wallet-restrictions-3741100/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-11-30T05:36:36.000Z",
+   "summary": "Tap-to-pay remains a major hurdle for North American users."
+  },
+  {
+   "title": "Jensen Huang will testify before Congress over his relationship with Alice Huang",
+   "link": "https://www.xda-developers.com/jensen-huang-will-testify-before-congress-over-his-relationship-with-alice-huang/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-11-30T05:34:44.000Z",
+   "summary": "It will take place over three days of questioning."
+  },
+  {
+   "title": "Samsung could be preparing an AI makeover for Good Lock, starting with the Quick Panel",
+   "link": "https://www.androidauthority.com/samsung-good-lock-ai-quick-panel-3741104/",
+   "source": "Android Authority",
+   "cat": "AI",
+   "date": "2026-11-30T05:03:43.000Z",
+   "summary": "Samsung is experimenting with AI-powered Good Lock customization, and there's plenty of evidence in One UI 9.5."
+  },
+  {
+   "title": "Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-operatives-allegedly-used-taiwanese-citizens-photos-to-create-20000-fake-facebook-accounts/articleshow/136282470.cms",
+   "source": "ET Tech",
+   "cat": "India Tech",
+   "date": "2026-11-30T05:02:12.000Z",
+   "summary": "According to TET, Taiwanese prosecutors said on November 20 that a Chinese online operations team had created around 20,000 Facebook accounts posing as Taiwanese citizens. Some of these accounts were…"
+  },
+  {
+   "title": "Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions",
+   "link": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/",
+   "source": "9to5Google",
+   "cat": "Mobile",
+   "date": "2026-11-30T03:47:49.000Z",
+   "summary": "Over the weekend, there was a viral instance of someone’s Google Account being suspended, and the company detailed how it’s working to reduce this issue going forward. more…"
+  },
+  {
+   "title": "A Google account ban just went viral and now the company is promising to make things right",
+   "link": "https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-11-30T03:39:30.000Z",
+   "summary": "Elon Musk, Epic Games CEO Tim Sweeney, and many developers weighed in as the suspension sparked a wider debate."
+  },
+  {
+   "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
+   "link": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-11-30T03:00:39.000Z",
+   "summary": "[Mike Gassman] had an alarm clock, but his wife didn’t like the brightness or the sound. Thus, he set about building a more suitable replacement to fit his needs. The…"
+  },
+  {
+   "title": "Australia's financial system faces rising risks from AI, central banker says",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australias-financial-system-faces-rising-risks-from-ai-central-banker-says/articleshow/136279939.cms",
+   "source": "ET Tech",
+   "cat": "AI",
+   "date": "2026-11-30T02:55:12.000Z",
+   "summary": "Australia's financial system faces rising operational risks as advances in AI enable more cyberattacks that could trigger broader financial stress, Clare Noone, deputy head of financial stability at the central…"
+  },
+  {
+   "title": "European opposition mounts to AI data centre boom",
+   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/european-opposition-mounts-to-ai-data-centre-boom/articleshow/136279866.cms",
+   "source": "ET Tech",
+   "cat": "AI",
+   "date": "2026-11-30T02:52:35.000Z",
+   "summary": "From her back garden in the Irish town of Naas, Louise Finnegan looks out onto green fields where US tech giant Microsoft wants to build a data centre. Later, looking…"
+  },
+  {
+   "title": "GrapheneOS says Motorola jumped the gun with the Signature 27 launch",
+   "link": "https://www.androidauthority.com/grapheneos-motorola-signature-27-support-update-3741090/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-11-30T02:38:07.000Z",
+   "summary": "GrapheneOS support for the Signature 27 isn't coming until next year."
+  },
+  {
+   "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+   "link": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-11-30T02:13:05.000Z",
+   "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale for Cyber Monday, including great discounts on the MacBook Air and MacBook Neo."
+  },
+  {
+   "title": "I used Claude Code to build the social media alternative I've always wanted, and now my friends and family use it too",
+   "link": "https://www.xda-developers.com/claude-code-build-social-media-alt-always-wanted-friends-family-use/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-11-30T01:00:20.000Z",
+   "summary": "Same endless scrolling, far more interesting rabbit holes"
+  },
+  {
+   "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
+   "link": "https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-30T01:00:00.000Z",
+   "summary": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM for $8,999.99 — fully loaded machine around the graphics card is…"
+  },
+  {
+   "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+   "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-11-30T00:58:10.000Z",
+   "summary": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday."
+  },
+  {
+   "title": "Hackaday Links: November 29, 2026",
+   "link": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-11-30T00:00:36.000Z",
+   "summary": "Back in 2022, NASA put the Double Asteroid Redirection Test (DART) spacecraft on a collision course with Dimorphos to determine if humanity had the ability to redirect the trajectory of…"
+  },
+  {
+   "title": "The more I use ChatGPT, Claude, and Gemini, the less I care about writing the perfect prompt",
+   "link": "https://www.xda-developers.com/the-more-i-use-chatgpt-claude-and-gemini-the-less-i-care-about-writing-the-perfect-prompt/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-11-30T00:00:20.000Z",
+   "summary": "The prompt engineering gurus won't like this one"
+  },
+  {
+   "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+   "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "source": "TechCrunch",
+   "cat": "Software & IT",
+   "date": "2026-11-30T00:00:00.000Z",
+   "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
+  },
+  {
+   "title": "Get the legendary Logitech G502 Hero this Cyber Monday at 57% off",
+   "link": "https://www.tomshardware.com/pc-components/get-the-legendary-logitech-g502-hero-this-cyber-monday-at-57-percent-off-dont-miss-out-on-this-sleeper-deal-that-cuts-usd40-off-the-msrp-and-brings-the-price-down-to-just-usd29-99",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-29T23:54:02.000Z",
+   "summary": "This legendary gaming mouse is currently at a massive discount for a limited time."
+  },
+  {
+   "title": "Best Cyber Monday Nintendo Switch 2 microSD Express card deals 2026",
+   "link": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-29T23:13:30.000Z",
+   "summary": "Grab one of these brand-new microSD Express cards for the Nintendo Switch 2 during thisCyber Monday sales event. We're constantly updating this list with the best deals across all of…"
+  },
+  {
+   "title": "I replaced my car's clunky home screen with an open-source dashboard that puts Android Auto to shame",
+   "link": "https://www.xda-developers.com/i-replaced-my-cars-clunky-home-screen-with-open-source-dashboard-puts-android-auto-to-shame/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-11-29T23:00:20.000Z",
+   "summary": "StradaOS makes my clunky aftermarket car screen finally feel modern"
+  },
+  {
+   "title": "Anker's Soundcore 2 speaker drops to just $28.48, and it's an easy one to pick up",
+   "link": "https://www.xda-developers.com/ankers-soundcore-2-speaker-drops-to-just-3999-and-its-an-easy-one-to-pick-up/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-11-29T22:52:32.000Z",
+   "summary": "A small speaker with a sizable discount"
+  },
+  {
+   "title": "Best Cyber Monday gaming GPU deals 2026",
+   "link": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-29T22:51:12.000Z",
+   "summary": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Cyber Monday GPU deals across all sales at all retailers."
+  },
+  {
+   "title": "A local LLM writes my commit messages, renames my screenshots, and summarizes my RSS feeds, and none of it needs a big model",
+   "link": "https://www.xda-developers.com/local-llm-writes-commit-messages-renames-screenshots-summarizes-rss-feeds/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-11-29T22:30:21.000Z",
+   "summary": "I gave tiny local models my boring chores, and they haven't complained once"
+  },
+  {
+   "title": "Best Cyber Monday gaming chair deals 2026",
+   "link": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-29T22:28:05.000Z",
+   "summary": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade your gaming chair with something high-quality."
+  },
+  {
+   "title": "The best Cyber Monday deals you can already shop",
+   "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+   "source": "The Verge",
+   "cat": "Software & IT",
+   "date": "2026-11-29T22:21:43.000Z",
+   "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape…"
+  },
+  {
+   "title": "Google Maps' offline mode is good, but this Android Auto app takes offline navigation to another level",
+   "link": "https://www.xda-developers.com/google-maps-offline-mode-good-android-auto-app-offline-nav-another-level/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-11-29T22:00:21.000Z",
+   "summary": "Organic Maps does offline navigation the way Google Maps never has, and it works in Android Auto too"
+  },
+  {
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "source": "TechCrunch",
+   "cat": "Software & IT",
+   "date": "2026-11-29T21:54:57.000Z",
+   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+  },
+  {
+   "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
+   "link": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
+   "source": "Wired",
+   "cat": "Mobile",
+   "date": "2026-11-29T21:44:34.000Z",
+   "summary": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini."
+  },
+  {
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge",
+   "cat": "Software & IT",
+   "date": "2026-11-29T21:43:48.000Z",
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees…"
+  },
+  {
+   "title": "Your GPU's core temperature is lying to you, and checking this one HWiNFO sensor can save your card",
+   "link": "https://www.xda-developers.com/gpu-memory-junction-temp-hwinfo-sensor/",
+   "source": "XDA Developers",
+   "cat": "Electronics",
+   "date": "2026-11-29T21:30:20.000Z",
+   "summary": "There's a lot more than one chip under your GPU cooler, and most default monitoring overlays leave the hottest parts out"
+  },
+  {
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "source": "TechCrunch",
+   "cat": "AI",
+   "date": "2026-11-29T21:29:31.000Z",
+   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+  },
+  {
+   "title": "Top-spec Corsair RTX 5090 gaming desktop drops by $2,400 and includes free MSI monitor",
+   "link": "https://www.tomshardware.com/desktops/gaming-pcs/top-spec-corsair-rtx-5090-gaming-desktop-drops-by-usd2-400-and-includes-free-msi-monitor-get-the-ultimate-gaming-pc-with-ryzen-9-9950x3d-64gb-ddr5-and-4tb-of-storage-for-less",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-11-29T21:25:02.000Z",
+   "summary": "Corsair is sweetening the pot on its Millennium RTX 5090 desktop with $2,400 off and a free MSI monitor. The machine also includes a Ryzen 9 9950X3D, 4TB of storage,…"
+  },
+  {
+   "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+   "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+   "source": "The Verge",
+   "cat": "Software & IT",
+   "date": "2026-11-29T21:01:01.000Z",
+   "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who…"
+  },
+  {
+   "title": "How to Safely Add a Charge Port to Your Human",
+   "link": "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-11-29T21:00:04.000Z",
+   "summary": "Over the decades, the number of electronic devices that are being implanted in human bodies has rapidly increased. Along with the transition away from nuclear battery-powered pacemakers and similar devices,…"
+  },
+  {
    "title": "How to use Gemini on Apple's CarPlay",
    "link": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
    "source": "Engadget",
@@ -137,7 +601,7 @@
    "source": "The Verge",
    "cat": "Software & IT",
    "date": "2026-11-29T20:30:00.000Z",
-   "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the…"
+   "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch…"
   },
   {
    "title": "Give your old iPad new purpose as a home video call station",
@@ -196,12 +660,12 @@
    "summary": "If you want a dedicated retro gaming console, a mini PC and Batocera are all you need to get started, and it's very easy to use."
   },
   {
-   "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
+   "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
    "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
    "source": "The Verge",
    "cat": "Software & IT",
    "date": "2026-11-29T20:00:00.000Z",
-   "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60%…"
+   "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to…"
   },
   {
    "title": "Security camera vs. video doorbell: Which is the better fit for your home?",
@@ -308,20 +772,20 @@
    "summary": "AI-surfaced relevant reminders based on my Google account? It's the to-do list I never have to manage"
   },
   {
-   "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
-   "link": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/",
-   "source": "Engadget",
-   "cat": "Mobile",
-   "date": "2026-11-29T19:00:00.000Z",
-   "summary": "Charging your iPhone to 100 percent all the time isn't good for its long-term health, but Apple gives you options to work around this."
-  },
-  {
    "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
    "link": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
    "source": "Tom's Hardware",
    "cat": "Electronics",
    "date": "2026-11-29T19:00:00.000Z",
    "summary": "The Intel Core i9-14900K is down to its lowest price ever for Cyber Monday at $359.99, beating its previous all-time low by around $40."
+  },
+  {
+   "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
+   "link": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/",
+   "source": "Engadget",
+   "cat": "Mobile",
+   "date": "2026-11-29T19:00:00.000Z",
+   "summary": "Charging your iPhone to 100 percent all the time isn't good for its long-term health, but Apple gives you options to work around this."
   },
   {
    "title": "11 Googlebook settings you may want to change after setting it up",
@@ -626,14 +1090,6 @@
    "cat": "Electronics",
    "date": "2026-11-29T16:45:00.000Z",
    "summary": "Thinking about building a gaming PC to replace the PS5? Find out exactly how much it costs to match the console's performance using new and used parts."
-  },
-  {
-   "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
-   "link": "https://www.wired.com/live/cyber-monday-live-2026/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-29T16:41:29.000Z",
-   "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes."
   },
   {
    "title": "Spectral imaging through time – Elad Orbach",
@@ -1196,14 +1652,6 @@
    "summary": "A single word choice has made users skeptical."
   },
   {
-   "title": "Best Cyber Monday Gaming laptop deals live",
-   "link": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-11-29T07:28:52.000Z",
-   "summary": "The best Cyber Monday gaming laptops you can already buy ahead of Monday's sales."
-  },
-  {
    "title": "Best Cyber Monday 2026 tech and PC hardware deals live",
    "link": "https://www.tomshardware.com/live/news/cyber-monday-deals-2026",
    "source": "Tom's Hardware",
@@ -1578,454 +2026,6 @@
    "cat": "Software & IT",
    "date": "2026-11-28T21:41:36.000Z",
    "summary": "320 points · 193 comments on Hacker News"
-  },
-  {
-   "title": "The Amazfit Active Max hits its lowest price ever at $118.99 on Amazon",
-   "link": "https://www.xda-developers.com/the-amazfit-active-max-hits-its-lowest-price-ever-at-11899-on-amazon/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-11-28T21:33:20.000Z",
-   "summary": "25-day battery, 4GB storage, and offline maps at a rare discount"
-  },
-  {
-   "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
-   "link": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-28T21:30:00.000Z",
-   "summary": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes."
-  },
-  {
-   "title": "How far can you track a Samsung SmartTag?",
-   "link": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T21:30:00.000Z",
-   "summary": "Samsung's SmartTag3 promises a longer tracking range than past models. Here's what that means when your stuff is nearby and when it's long gone."
-  },
-  {
-   "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
-   "link": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-11-28T21:18:30.000Z",
-   "summary": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99"
-  },
-  {
-   "title": "Show HN: Archive95, an independent archive of the early web",
-   "link": "https://archive95.net/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-11-28T21:17:51.000Z",
-   "summary": "98 points · 14 comments on Hacker News"
-  },
-  {
-   "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-   "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-11-28T21:15:00.000Z",
-   "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching…"
-  },
-  {
-   "title": "These budget-friendly security cameras don't have a monthly subscription fee",
-   "link": "https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee/",
-   "source": "Engadget",
-   "cat": "Security",
-   "date": "2026-11-28T21:15:00.000Z",
-   "summary": "There are lots of options if you don't to pay for monthly cloud storage."
-  },
-  {
-   "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
-   "link": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-28T21:01:24.000Z",
-   "summary": "My go-to frying pan, a deep sauté pan for one-pot dinners, and a countertop-worthy pepper mill are all on sale for Black Friday."
-  },
-  {
-   "title": "FARTing Packets Over the Mountains with LinHT SDR",
-   "link": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-11-28T21:00:51.000Z",
-   "summary": "Sometimes, you just have to play Quake over a handheld Linux software-defined radio — the LinHT, in the case of [Vlastimil Slinták]. That SDR isn’t set up for WiFi, so…"
-  },
-  {
-   "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
-   "link": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-28T21:00:00.000Z",
-   "summary": "It’s not often that buying the newest tech is also the better bargain. This is one of those times."
-  },
-  {
-   "title": "Infinity Vision vs. IMAX: what's the difference?",
-   "link": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T21:00:00.000Z",
-   "summary": "Infinity Vision is a theater certification program rather than a specific camera or film type."
-  },
-  {
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "source": "TechCrunch",
-   "cat": "AI",
-   "date": "2026-11-28T20:45:00.000Z",
-   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-  },
-  {
-   "title": "6 emergency gadgets you should keep in your car this winter",
-   "link": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T20:45:00.000Z",
-   "summary": "Having your car break down in the winter is never fun. Here are some things to keep in your ride to keep things charged, inflated, safe and warm."
-  },
-  {
-   "title": "I run Nextcloud on a single-board computer with 4GB RAM, and I don't need Google Drive anymore",
-   "link": "https://www.xda-developers.com/i-run-nextcloud-on-a-single-board-computer-with-4gb-ram-and-i-dont-need-google-drive-anymore/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-11-28T20:30:20.000Z",
-   "summary": "Take control of your files"
-  },
-  {
-   "title": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals",
-   "link": "https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-11-28T20:30:00.000Z",
-   "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like…"
-  },
-  {
-   "title": "What is the globe icon on your MacBook keyboard used for?",
-   "link": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T20:30:00.000Z",
-   "summary": "Wondering what the Globe key on your MacBook keyboard actually does? Learn how to use this powerful button for window tiling, emojis and hidden Mac shortcuts."
-  },
-  {
-   "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
-   "link": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-28T20:19:56.000Z",
-   "summary": "Black Friday sales are still going strong on our favorite air purifiers from Coway, Levoit, Air Doctor, and more."
-  },
-  {
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "link": "https://tinysfo.com/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-11-28T20:19:37.000Z",
-   "summary": "441 points · 127 comments on Hacker News"
-  },
-  {
-   "title": "A tech girlie’s Black Friday guide to fabulous nails",
-   "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-11-28T20:15:00.000Z",
-   "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking…"
-  },
-  {
-   "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
-   "link": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T20:15:00.000Z",
-   "summary": "The Steam Deck was a great deal when it launched, but even the entry-level model comes at a steep price now."
-  },
-  {
-   "title": "Gmail \"Send as\" ends January 2027",
-   "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-11-28T20:07:37.000Z",
-   "summary": "389 points · 217 comments on Hacker News"
-  },
-  {
-   "title": "People are pissed about Shrek 5’s new look",
-   "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-11-28T20:04:57.000Z",
-   "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling…"
-  },
-  {
-   "title": "I bought a used Nvidia Shield TV Pro in 2026, and it still plays files my Google TV Streamer can't",
-   "link": "https://www.xda-developers.com/i-bought-a-used-nvidia-shield-tv-pro-in-2026-and-it-still-plays-files-my-google-tv-streamer-cant/",
-   "source": "XDA Developers",
-   "cat": "Electronics",
-   "date": "2026-11-28T20:01:21.000Z",
-   "summary": "Seven years later and the Shield TV Pro can still play files my Google TV Streamer can't."
-  },
-  {
-   "title": "The Best Black Friday Action Camera Deals (2026)",
-   "link": "https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-28T20:00:00.000Z",
-   "summary": "Action cameras are perfect for capturing travel adventures, recording social media vlogs, and more. Grab one for less today with these Black Friday deals."
-  },
-  {
-   "title": "Using your phone to scan a barcode and identify products is surprisingly easy",
-   "link": "https://www.engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy/",
-   "source": "Engadget",
-   "cat": "Mobile",
-   "date": "2026-11-28T20:00:00.000Z",
-   "summary": "Barcodes are tied to databases, so they offer reliable product details. You can scan barcodes on both Android and iPhone."
-  },
-  {
-   "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
-   "link": "https://elliotbonneville.com/a-715-painting/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-11-28T19:55:00.000Z",
-   "summary": "14 points · 4 comments on Hacker News"
-  },
-  {
-   "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
-   "link": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
-   "source": "Engadget",
-   "cat": "Mobile",
-   "date": "2026-11-28T19:45:00.000Z",
-   "summary": "From Siri AI to camera tools, some features are restricted to newer models."
-  },
-  {
-   "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
-   "link": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-11-28T19:44:43.000Z",
-   "summary": "I’ve been a loving user of the iPhone Duo since it launched just over a month ago. That said, it isn’t perfect. Over the same period of time, I’ve also…"
-  },
-  {
-   "title": "PlayStation DualSense Starlight Blue is down to $54, its all-time low price",
-   "link": "https://www.xda-developers.com/playstation-dualsense-starlight-blue-is-down-to-54-its-all-time-low-price/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-11-28T19:32:21.000Z",
-   "summary": "Its lowest price ever, and a $21 savings"
-  },
-  {
-   "title": "I replaced a sheet full of VLOOKUPs with one built-in Excel feature, and now my reports rebuild themselves",
-   "link": "https://www.xda-developers.com/power-query-excel-saved-hours/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-11-28T19:30:20.000Z",
-   "summary": "Power Query is that underrated feature you need to try."
-  },
-  {
-   "title": "How you can spot and avoid scam ads on social media",
-   "link": "https://www.engadget.com/2326025/spot-and-avoid-social-media-scam-ads/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T19:30:00.000Z",
-   "summary": "When you see a social media ad that seems too good to be true, a few checks can help you avoid an expensive mistake."
-  },
-  {
-   "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-   "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-11-28T19:15:00.000Z",
-   "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the…"
-  },
-  {
-   "title": "5 Android Auto navigation apps you could be using instead of Google Maps",
-   "link": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/",
-   "source": "Engadget",
-   "cat": "Mobile",
-   "date": "2026-11-28T19:15:00.000Z",
-   "summary": "Google Maps isn't the only way to get around. Here are five navigation apps worth trying on Android Auto, whether you're commuting or heading somewhere new."
-  },
-  {
-   "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
-   "link": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-11-28T19:03:35.000Z",
-   "summary": "The 2TB MSI Spatium M560 NVMe SSD at $279.99 might just be the best value in PCIe 5.0 storage right now, and at $160 off, it's a deal that's unlikely…"
-  },
-  {
-   "title": "Nextcloud Office finally has a desktop app, and it's the Microsoft 365 alternative I'm using now",
-   "link": "https://www.xda-developers.com/nextcloud-office-finally-has-desktop-app-its-microsoft-365-alternative-using-now/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-11-28T19:00:20.000Z",
-   "summary": "Nextcloud has entered the fray with its own dekstop office suite of apps, and it may be everything I had been hoping for to replace Microsoft 365."
-  },
-  {
-   "title": "I installed 4 Good Lock modules, and they made my Galaxy phone feel brand new again",
-   "link": "https://www.xda-developers.com/these-good-lock-modules-made-my-galaxy-phone-feel-brand-new-again/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-11-28T19:00:20.000Z",
-   "summary": "Deep customization unlocks lock screen widgets and shortcuts, gifting glanceable tasks and quick toggles without unlocking."
-  },
-  {
-   "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
-   "link": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-28T19:00:00.000Z",
-   "summary": "It’s our favorite portable Bluetooth speaker for three reasons—namely portability, durability, and sound quality."
-  },
-  {
-   "title": "These settings can adjust your Samsung phone's display to your liking",
-   "link": "https://www.engadget.com/2326026/adjust-samsung-phone-display-settings/",
-   "source": "Engadget",
-   "cat": "Mobile",
-   "date": "2026-11-28T19:00:00.000Z",
-   "summary": "Samsung makes great displays, but Galaxy phones ship with display settings throttled. You can adjust settings to maximize performance or battery life."
-  },
-  {
-   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-11-28T18:54:58.000Z",
-   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken…"
-  },
-  {
-   "title": "The safest way to eject a stuck disc from your PS5",
-   "link": "https://www.engadget.com/2326022/how-to-eject-stuck-disc-from-ps5/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T18:45:00.000Z",
-   "summary": "Discs getting stuck in your PS5 is no fun, since you can't switch to another game. You can reclaim the disc by following a short process carefully."
-  },
-  {
-   "title": "I turned my old Android phone into a retro handheld that beats anything on Amazon",
-   "link": "https://www.xda-developers.com/i-turned-my-old-android-phone-into-a-retro-handheld-that-beats-anything-on-amazon/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-11-28T18:30:20.000Z",
-   "summary": "Your old Android phone can run PS2 and Game Boy games, and a telescopic controller makes it work"
-  },
-  {
-   "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
-   "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-28T18:30:00.000Z",
-   "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit."
-  },
-  {
-   "title": "Why your tablet speakers sound muffled (and how to fix them)",
-   "link": "https://www.engadget.com/2326018/tablet-speaker-muffled-sound-fix/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T18:30:00.000Z",
-   "summary": "Poor sound can make watching videos on your tablet frustrating. Learn how to narrow down what's causing the problem and what you might be able to do about it."
-  },
-  {
-   "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-   "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-11-28T18:15:00.000Z",
-   "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price…"
-  },
-  {
-   "title": "How do scammers get your email address in the first place?",
-   "link": "https://www.engadget.com/2317549/how-scammers-get-your-email-address/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T18:15:00.000Z",
-   "summary": "If you've gotten phishing emails, you may wonder how your address got out there for scammers to use."
-  },
-  {
-   "title": "A $150 mini-PC is a better Home Assistant box than a Raspberry Pi 5, and it's not close",
-   "link": "https://www.xda-developers.com/a-150-mini-pc-is-a-better-home-assistant-box-than-a-raspberry-pi-5-and-its-not-close/",
-   "source": "XDA Developers",
-   "cat": "Electronics",
-   "date": "2026-11-28T18:01:20.000Z",
-   "summary": "An outdated mini-PC is a better smart home control server than a Raspberry Pi"
-  },
-  {
-   "title": "Solid-State Thruster has High Hopes and No Moving Parts",
-   "link": "https://hackaday.com/2026/11/28/solid-state-thruster-has-high-hopes-and-no-moving-parts/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-11-28T18:00:32.000Z",
-   "summary": "Ionic thrusters use high voltage to move air, creating thrust without any moving parts. [Plasma Channel] has been on a mission to make an ionic thruster effective enough to enable…"
-  },
-  {
-   "title": "The Reason NVIDIA's First GPU Was So Iconic",
-   "link": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T18:00:00.000Z",
-   "summary": "NVIDIA's first GPU was the start of a major graphics card revolution."
-  },
-  {
-   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-11-28T17:53:53.000Z",
-   "summary": "188 points · 120 comments on Hacker News"
-  },
-  {
-   "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-   "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-   "source": "Hacker News",
-   "cat": "AI",
-   "date": "2026-11-28T17:53:02.000Z",
-   "summary": "312 points · 58 comments on Hacker News"
-  },
-  {
-   "title": "Patrick Collison you are wrong about street furniture!",
-   "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-11-28T17:49:13.000Z",
-   "summary": "96 points · 78 comments on Hacker News"
-  },
-  {
-   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-   "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-   "source": "TechCrunch",
-   "cat": "AI",
-   "date": "2026-11-28T17:46:47.000Z",
-   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-  },
-  {
-   "title": "The Best Hatch Black Friday Deals (2026)",
-   "link": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-11-28T17:46:22.000Z",
-   "summary": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30."
-  },
-  {
-   "title": "College Board confirms data breach after unauthorized password changes",
-   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "source": "BleepingComputer",
-   "cat": "Security",
-   "date": "2026-11-28T17:45:59.000Z",
-   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and…"
-  },
-  {
-   "title": "The race is not inevitable",
-   "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-11-28T17:45:23.000Z",
-   "summary": "114 points · 81 comments on Hacker News"
-  },
-  {
-   "title": "Apple Passwords vs. Google Password Manager: How are they different?",
-   "link": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-11-28T17:45:00.000Z",
-   "summary": "See where Apple Passwords and Google Password Manager differ across iOS and macOS, and figure out which password manager makes more sense for your devices."
   }
  ]
 }
