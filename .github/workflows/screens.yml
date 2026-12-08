@@ -1,6 +1,6 @@
 name: Website screenshots
 
-# Takes a full-page picture of every project website, so the frames on entrabuild.com
+# Takes a full-page picture of every project website, so the frames on entrabuild.in
 # can scroll through each site from top to bottom. Runs when projects change, every Monday,
 # and whenever you press "Run workflow".
 on:

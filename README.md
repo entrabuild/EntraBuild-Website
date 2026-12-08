@@ -1,6 +1,6 @@
 # EntraBuild website
 
-The website for **entrabuild.com**, the software studio of Entraiot Solutions.
+The website for **entrabuild.in**, the software studio of Entraiot Solutions.
 Leadership: **Salvin Jones** (Founder & Director) and **Shalini Loganathan** (CEO & Managing Director).
 
 There is nothing to build or install for the main site. GitHub Actions does the two automatic jobs: the daily news and the Google pages.
@@ -12,6 +12,8 @@ There is nothing to build or install for the main site. GitHub Actions does the 
 | `index.html` | Home page: hero, industries (projects open in place with live frames), portfolio, how we build, packages, Voxrel, team, ANI · AGI · ASI, studio notes, careers, FAQ, contact, chat assistant, WhatsApp, five languages, light/dark |
 | `portfolio.html` | **Portfolio**: every project on one wall, filtered by industry. Opens from the Portfolio tab after Careers |
 | `news.html` | **Entraiot Tech Daily**: AI, mobile, electronics, software, security and India tech headlines |
+| `superadmin/` | **Super admin**: offer popup (any festival, with dates), announcement bar, maintenance mode, show/hide home sections, motion level, team & access, run jobs, recent changes, backup |
+| `assets/site-control.js` | Runs on every page: applies the Super admin settings and the scroll motion |
 | `admin/` | **Master admin panel** for projects, industries, portfolio images, news posts, news sources, team, notes, clients, FAQ and settings |
 | `content/site.json` | All website content. The admin panel edits this file |
 | `content/feeds.json` | The news sources for Tech Daily |
@@ -33,12 +35,12 @@ There is nothing to build or install for the main site. GitHub Actions does the 
 1. Push this folder to a GitHub repository, for example `entrabuild/entrabuild-website`.
 2. In the repository go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**. Save. (The news and page jobs need this to save their results.)
 3. Connect the repository to **Vercel** or **Netlify**: framework "Other", no build command, output folder = repository root. Every save in the admin redeploys the site by itself.
-4. Point **entrabuild.com** to it in Cloudflare DNS.
+4. Point **entrabuild.in** to it in Cloudflare DNS.
 5. The news job runs by itself the first time you push. If Tech Daily still says "on its way", go to **Actions → Entraiot Tech Daily → Run workflow**. On Vercel the page also reads the news live in the meantime.
 
 ## 2. The master admin panel
 
-Open **entrabuild.com/admin/**.
+Open **entrabuild.in/admin/**.
 
 1. On GitHub: **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
    - Repository access: only this repository.
@@ -58,6 +60,15 @@ What you can do there:
 
 The admin page is hidden from Google (`noindex`) and cannot change anything without a token. Don't share the token. If it leaks, delete it on GitHub and make a new one.
 
+## 2b. Super admin
+
+Open **entrabuild.in/superadmin/** (also linked at the bottom of the Master admin sidebar). It uses the same GitHub connection. Only a GitHub account that is an **Admin** of the repository can publish here.
+
+- **Offer popup**: replaces the old Diwali popup. Write a headline (wrap a word in `*stars*` to make it gold), button text, optional pictures for computer and phone, and start/end dates. It turns itself on and off by date.
+- **Announcement bar**, **Maintenance mode** (admins on their own device and links ending `?preview=1` still see the real site), **Sections** on/off, **Motion** (Full, Soft, Off).
+- **Activity & jobs**: run Tech Daily, the Google pages or the screenshots job, and see recent changes.
+- Saving here only changes the `control` part of `content/site.json`, so it never overwrites Master admin edits.
+
 ## 3. Entraiot Tech Daily
 
 - Runs at about 06:15, 12:15, 18:15 and 00:15 India time. To change this, edit the `cron` line in `.github/workflows/tech-daily.yml`.
@@ -70,11 +81,11 @@ The admin page is hidden from Google (`noindex`) and cannot change anything with
 
 The site now has what Google needs: titles and descriptions on every page, structured data (organisation, both offices, services, FAQ, breadcrumbs, articles), a sitemap, share images, and 45+ pages that each target a real search ("website development Chennai", "software company Thanjavur", "AI chatbot development"…). Ranking also depends on things only you can do:
 
-1. **Google Search Console**: add `entrabuild.com` (verify via Cloudflare DNS) and submit `https://entrabuild.com/sitemap.xml`.
+1. **Google Search Console**: add `entrabuild.in` (verify via Cloudflare DNS) and submit `https://entrabuild.in/sitemap.xml`.
 2. **Google Business Profile** for both the Chennai office and the Thanjavur branch, with the website link, photos, opening hours and the category "Software company". This is the biggest single step for local searches.
 3. **Reviews**: ask every happy client for a Google review. Reviews move local rankings more than anything else.
 4. **Bing Webmaster Tools**: import from Search Console in one click.
-5. **Listings**: Justdial, IndiaMART, Clutch, GoodFirms and LinkedIn company page, all linking to entrabuild.com.
+5. **Listings**: Justdial, IndiaMART, Clutch, GoodFirms and LinkedIn company page, all linking to entrabuild.in.
 6. **Share regularly**: post each new project and studio note on LinkedIn, Instagram and WhatsApp with the link. Every share brings visitors and helps Google trust the site.
 7. **Google Analytics**: create a GA4 property and paste the `G-…` ID in Admin → Settings.
 
@@ -82,8 +93,8 @@ Nobody can promise first place on Google. These steps are what actually moves ra
 
 ## 5. Settings to check before launch
 
-- WhatsApp **+91 99444 42061** and email **reach@entrabuild.com** (Admin → Settings).
-- Forms send through FormSubmit. The first enquiry triggers an activation email to reach@entrabuild.com, so click the link in it once.
+- WhatsApp **+91 99444 42061** and email **reach@entrabuild.in** (Admin → Settings).
+- Forms send through FormSubmit. The first enquiry triggers an activation email to reach@entrabuild.in, so click the link in it once.
 - Prices: only the ₹15,000 website price is set. The others say "On quote".
 - Studio notes name real clients (Zivira, RSA, Pavana). Please confirm they're happy with that.
 - Translations (Tamil, Kannada, Malayalam, Telugu) should be checked by native speakers.

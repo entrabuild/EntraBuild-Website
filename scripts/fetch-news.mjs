@@ -47,7 +47,7 @@ function parse(xml, feed) {
 async function get(feed) {
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 20000);
   try {
-    const r = await fetch(feed.url, { signal: ctl.signal, headers: { 'User-Agent': 'EntraiotTechDaily/1.0 (+https://entrabuild.com/news.html)', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*' } });
+    const r = await fetch(feed.url, { signal: ctl.signal, headers: { 'User-Agent': 'EntraiotTechDaily/1.0 (+https://entrabuild.in/news.html)', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*' } });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return parse(await r.text(), feed);
   } finally { clearTimeout(t); }
@@ -83,7 +83,7 @@ fs.writeFileSync(OUT, JSON.stringify({ updated: new Date(now).toISOString(), edi
 const x = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 fs.writeFileSync(path.join(ROOT, 'news/feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-<title>Entraiot Tech Daily</title><link>https://entrabuild.com/news.html</link>
+<title>Entraiot Tech Daily</title><link>https://entrabuild.in/news.html</link>
 <description>Technology and IT headlines, collected every few hours by Entraiot Solutions.</description>
 <lastBuildDate>${new Date(now).toUTCString()}</lastBuildDate>
 ${items.slice(0, 60).map(i => `<item><title>${x(i.title)}</title><link>${x(i.link)}</link><guid>${x(i.link)}</guid><category>${x(i.cat)}</category><source url="${x(i.link)}">${x(i.source)}</source><pubDate>${new Date(i.date).toUTCString()}</pubDate><description>${x(i.summary)}</description></item>`).join('\n')}

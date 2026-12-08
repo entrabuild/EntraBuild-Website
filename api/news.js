@@ -36,7 +36,7 @@ function parse(xml, feed) {
 async function get(feed) {
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 8000);
   try {
-    const r = await fetch(feed.url, { signal: ctl.signal, headers: { 'User-Agent': 'EntraiotTechDaily/1.0 (+https://entrabuild.com/news.html)', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*' } });
+    const r = await fetch(feed.url, { signal: ctl.signal, headers: { 'User-Agent': 'EntraiotTechDaily/1.0 (+https://entrabuild.in/news.html)', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*' } });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return parse(await r.text(), feed);
   } finally { clearTimeout(t); }

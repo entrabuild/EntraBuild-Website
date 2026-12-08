@@ -2,7 +2,7 @@
   "version": 1,
   "updated": "2026-10-23T06:30:45.062Z",
   "settings": {
-    "email": "reach@entrabuild.com",
+    "email": "reach@entrabuild.in",
     "whatsapp": "919944442061",
     "prices": {
       "site": "₹15,000",
@@ -669,9 +669,10 @@
         "x": "",
         "youtube": "",
         "github": "",
-        "email": "salvin@entraiot.com, reach@entrabuild.com",
+        "email": "salvin@entraiot.com, reach@entrabuild.in",
         "whatsapp": "919944442061"
-      }
+      },
+      "locked": true
     },
     {
       "n": "Shalini Loganathan",
@@ -713,9 +714,10 @@
         "x": "",
         "youtube": "",
         "github": "",
-        "email": "shalini@entraiot.com, reach@entrabuild.com",
+        "email": "shalini@entraiot.com, reach@entrabuild.in",
         "whatsapp": "918124545524"
-      }
+      },
+      "locked": true
     },
     {
       "n": "Balamurugan",
@@ -826,5 +828,69 @@
       "a": "Yes. We build Android and iOS apps, chat assistants that answer customers and collect leads, and automation that saves your team hours every week."
     }
   ],
-  "posts": []
+  "posts": [],
+  "control": {
+    "offer": {
+      "enabled": false,
+      "id": "offer-1",
+      "badge": "New year offer",
+      "title": "Start 2027 with a *new website*",
+      "text": "Business websites from ₹15,000, live in about 15 working days. Talk to us this month and get the first month of care free.",
+      "cta": "Talk to us on WhatsApp",
+      "link": "",
+      "waText": "",
+      "image": "",
+      "imageMobile": "",
+      "imageOnly": false,
+      "start": "",
+      "end": "",
+      "frequency": "session",
+      "delay": 2,
+      "pages": "all"
+    },
+    "banner": {
+      "enabled": false,
+      "text": "",
+      "link": "",
+      "linkText": "Know more",
+      "tone": "gold",
+      "start": "",
+      "end": ""
+    },
+    "maintenance": {
+      "enabled": false,
+      "title": "We are upgrading the website",
+      "text": "We will be back very soon. For anything urgent, message us on WhatsApp."
+    },
+    "sections": {
+      "work": true,
+      "portfolio": true,
+      "process": true,
+      "pricing": true,
+      "voxrel": true,
+      "team": true,
+      "notes": true,
+      "careers": true,
+      "faq": true,
+      "contact": true
+    },
+    "motion": "full",
+    "admins": [
+      {
+        "name": "Salvin Jones",
+        "role": "Founder & Director",
+        "access": "Super admin"
+      },
+      {
+        "name": "Shalini L",
+        "role": "CEO & Managing Director",
+        "access": "Super admin"
+      },
+      {
+        "name": "Balamurugan",
+        "role": "Deep ASI Developer",
+        "access": "Editor"
+      }
+    ]
+  }
 }

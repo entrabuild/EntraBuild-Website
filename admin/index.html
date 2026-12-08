@@ -196,17 +196,18 @@ html{-webkit-tap-highlight-color:rgba(245,176,60,.25)}
       try{const p=await uploadImage(f,inp.dataset.folder,baseName());if(p){const t=document.getElementById(inp.dataset.up);t.value=p;const img=t.parentElement.querySelector('img');if(img)img.src='../'+p;else t.insertAdjacentHTML('beforebegin',`<img src="../${esc(p)}" alt="">`)}}catch(e){toast('Upload failed: '+e.message,7000)}}));
   }
   // generic list editor
-  function listEditor({items,fields,title,sub,which='site',newItem,onChange,order=true,extra=''}){
+  function listEditor({items,fields,title,sub,which='site',newItem,onChange,order=true,extra='',locked=()=>false}){
     let editing=-1;
     const box=document.createElement('div');box.className='rows';
     function draw(){
       box.innerHTML=(editing===-2?editorHTML(newItem()):'')+items.map((it,i)=>editing===i?editorHTML(it):`<div class="row"><div><b>${esc(title(it))}</b><small>${esc(sub?sub(it):'')}</small></div><div class="acts">
         ${order?`<button class="btn sm" data-a="up" data-i="${i}" ${i===0?'disabled':''} aria-label="Move up">↑</button><button class="btn sm" data-a="down" data-i="${i}" ${i===items.length-1?'disabled':''} aria-label="Move down">↓</button>`:''}
-        <button class="btn sm" data-a="edit" data-i="${i}">Edit</button><button class="btn sm danger" data-a="del" data-i="${i}">Delete</button></div></div>`).join('')||'<p class="muted">Nothing here yet.</p>';
+        ${locked(it)?`<span class="tagp" title="Founder and CEO are locked">🔒 Locked</span>`:`<button class="btn sm" data-a="edit" data-i="${i}">Edit</button><button class="btn sm danger" data-a="del" data-i="${i}">Delete</button>`}</div></div>`).join('')||'<p class="muted">Nothing here yet.</p>';
       const ed=box.querySelector('.editor');if(ed){wireUploads(ed,()=>title(readForm(ed,{}))||'item');ed.querySelector('input,textarea,select')?.focus()}
     }
     const editorHTML=it=>`<div class="editor"><div class="form">${formHTML(fields,it,'e')}</div><div class="foot"><button class="btn" data-a="cancel">Cancel</button><button class="btn solid" data-a="ok">${editing===-2?'Add':'Done'}</button></div></div>`;
     box.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,i=+b.dataset.i;
+      if((a==='edit'||a==='del')&&items[i]&&locked(items[i]))return;
       if(a==='edit'){editing=i;draw()}else if(a==='cancel'){editing=-1;draw()}
       else if(a==='ok'){const ed=box.querySelector('.editor');if(editing===-2){items.unshift(readForm(ed,newItem()))}else{readForm(ed,items[editing])}editing=-1;markDirty(which);onChange&&onChange();draw()}
       else if(a==='del'){if(b.dataset.sure){items.splice(i,1);markDirty(which);onChange&&onChange();draw()}else{b.dataset.sure=1;b.textContent='Sure? Click again';setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent='Delete'}},3000)}}
@@ -221,7 +222,7 @@ html{-webkit-tap-highlight-color:rgba(245,176,60,.25)}
   function side(){
     const counts={projects:C?C.industries.reduce((a,i)=>a+i.projects.length,0):'',industries:C?C.industries.length:'',posts:C?(C.posts||[]).length:'',feeds:F?(F.feeds||[]).length:'',team:C?C.team.length:'',notes:C?(C.notes||[]).length:'',faq:C?(C.faq||[]).length:''};
     $('#side').innerHTML=`<div class="brand"><b aria-hidden="true"></b><div>EntraBuild<small>Master admin</small></div></div>`+`<a class="tab" href="../index.html" style="color:var(--teal)">← Back to website</a>`+TABS.map(([id,n])=>`<button class="tab" data-t="${id}" ${cur===id?'aria-current="page"':''}>${n}<span>${counts[id]??''}</span></button>`).join('')+
-      `<div class="side-foot"><a href="../index.html" target="_blank" rel="noopener">Open website ↗</a><a href="../news.html" target="_blank" rel="noopener">Open Tech Daily ↗</a>${gh.owner&&gh.repo?`<a href="https://github.com/${esc(gh.owner)}/${esc(gh.repo)}/actions" target="_blank" rel="noopener">GitHub Actions ↗</a>`:''}</div>`;
+      `<div class="side-foot"><a href="../superadmin/" style="color:var(--gold)">♛ Super admin →</a><a href="../index.html" target="_blank" rel="noopener">Open website ↗</a><a href="../news.html" target="_blank" rel="noopener">Open Tech Daily ↗</a>${gh.owner&&gh.repo?`<a href="https://github.com/${esc(gh.owner)}/${esc(gh.repo)}/actions" target="_blank" rel="noopener">GitHub Actions ↗</a>`:''}</div>`;
   }
   $('#side').addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(t)go(t.dataset.t)});
   function go(id){cur=id;try{history.replaceState(null,'','#'+id)}catch(e){};side();$('#title').textContent=TABS.find(t=>t[0]===id)[1];const p=$('#pane');p.innerHTML='';
@@ -307,14 +308,14 @@ html{-webkit-tap-highlight-color:rgba(245,176,60,.25)}
       $('#flist').appendChild(le.el);$('#fadd').onclick=le.add;$('#runNews').onclick=runNews;
     },
     team(p){
-      p.innerHTML=`${roOnly()}<p class="note">Upload a 4:5 portrait photo for each person. Each person gets a profile page at team/&lt;page address&gt;.html; social links must start with https:// and empty ones are not shown. Shalini Loganathan and Salvin Jones appear first as leadership.</p><div class="toolbar"><button class="btn solid" id="tadd">Add person</button></div><div id="tlist"></div>`;
+      p.innerHTML=`${roOnly()}<p class="note">Upload a 4:5 portrait photo for each person. Each person gets a profile page at team/&lt;page address&gt;.html; social links must start with https:// and empty ones are not shown. The Founder and the CEO are locked: they always appear first and cannot be edited or removed here. Other team members can be added, edited or removed here or in the Super admin.</p><div class="toolbar"><button class="btn solid" id="tadd">Add person</button></div><div id="tlist"></div>`;
       const SOCIALF=[['linkedin','LinkedIn','https://www.linkedin.com/in/…'],['instagram','Instagram','https://www.instagram.com/…'],['facebook','Facebook','https://www.facebook.com/…'],['x','X (Twitter)','https://x.com/…'],['youtube','YouTube','https://www.youtube.com/@…'],['github','GitHub','https://github.com/…'],['email','Email address (several allowed, separated by commas)','name@entraiot.com'],['whatsapp','WhatsApp number','+91 98765 43210']];
       const fields=[{k:'n',l:'Name'},{k:'ini',l:'Initials (shown until a photo is added)'},{k:'role.en',l:'Role (English)'},{k:'slug',l:'Page address (letters, numbers, dashes)',h:'The profile page is team/<this>.html. Leave empty to create it from the name.'},{k:'linkedin',l:'LinkedIn link (home card, old field)',t:'url',ph:'https://www.linkedin.com/in/…'},{k:'p.en',l:'Short description (English)',t:'textarea',w:true},
         {k:'photo',l:'Photo',t:'image',folder:'team',w:true},{k:'tags',l:'Tags (comma separated)',t:'tags'},{k:'lead',l:'Leadership',t:'check',c:'Show as leadership (gold frame)'},
         {k:'bio.en',l:'About, English (one paragraph per line, 3 to 4 paragraphs)',t:'lines',w:true},
         ...SOCIALF.map(([k,l,ph])=>({k:`social.${k}`,l:l+' (leave empty to hide)',t:k==='email'?'text':k==='whatsapp'?'text':'url',ph})),
         ...LANGS.flatMap(([c,n])=>[{k:`role.${c}`,l:`Role (${n})`},{k:`p.${c}`,l:`Description (${n})`},...(c==='en'?[]:[{k:`bio.${c}`,l:`About, ${n} (one paragraph per line, optional)`,t:'lines',w:true}])])];
-      const le=listEditor({items:C.team,title:x=>x.n||'New person',sub:x=>x.role?.en||'',newItem:()=>({n:'',ini:'',slug:'',role:{en:''},p:{en:''},bio:{en:[]},social:{},tags:[],lead:false,photo:'',linkedin:''}),fields,onChange:()=>{const used=new Set();C.team.forEach(m=>{let sl=String(m.slug||'').toLowerCase().replace(/[^a-z0-9-]+/g,'-').replace(/^-+|-+$/g,'')||slug(m.n||'');if(!sl)return;let b=sl,i=2;while(used.has(sl))sl=b+'-'+i++;used.add(sl);m.slug=sl;
+      const le=listEditor({items:C.team,locked:x=>!!x.locked,title:x=>x.n||'New person',sub:x=>x.role?.en||'',newItem:()=>({n:'',ini:'',slug:'',role:{en:''},p:{en:''},bio:{en:[]},social:{},tags:[],lead:false,photo:'',linkedin:''}),fields,onChange:()=>{const used=new Set();C.team.forEach(m=>{let sl=String(m.slug||'').toLowerCase().replace(/[^a-z0-9-]+/g,'-').replace(/^-+|-+$/g,'')||slug(m.n||'');if(!sl)return;let b=sl,i=2;while(used.has(sl))sl=b+'-'+i++;used.add(sl);m.slug=sl;
         m.social=m.social||{};for(const k of Object.keys(m.social)){let v=String(m.social[k]||'').trim();
           if(k==='email'){v=v.split(',').map(x=>x.trim()).filter(x=>/^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']+$/.test(x)).join(', ')}
           else if(k==='whatsapp'){if(v&&!/^https:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(v)){const d=v.replace(/\D/g,'');v=d.length>=10&&d.length<=15?(d.length===10?'91'+d:d):''}}

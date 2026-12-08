@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const SITE = 'https://entrabuild.com';
+const SITE = 'https://entrabuild.in';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const C = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'utf8'));
 const S = C.settings;
@@ -157,7 +157,7 @@ ${body}
   </div>
   <div class="legal"><span>© ${new Date().getFullYear()} EntraBuild · An Entraiot Solutions studio</span><span>Domestic · International from Chennai · Bangalore · Tamilnadu · India · Worldwide</span></div>
 </div></footer>
-<a class="wa" href="${waLink('Hi EntraBuild, I found you on entrabuild.com.')}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">${ICON_WA}</a>
+<a class="wa" href="${waLink('Hi EntraBuild, I found you on entrabuild.in.')}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">${ICON_WA}</a>
 <script>
 (function(){var b=document.getElementById('themeBtn'),r=document.documentElement;
 var sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
@@ -183,6 +183,7 @@ if(screens.length)fetch('${up}images/screens/index.json',{cache:'no-cache'}).the
     (function loop(){f.style.transform='scale('+(s.clientWidth/FW)+')';requestAnimationFrame(loop)})()})});
 })();
 </script>
+<script src="${up}assets/site-control.js" defer></script>
 </body>
 </html>
 `;
@@ -320,5 +321,5 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="
 ${all.map(u => `  <url><loc>${SITE}/${u}</loc><lastmod>${TODAY}</lastmod><changefreq>${u === 'news.html' ? 'hourly' : u === '' ? 'weekly' : 'monthly'}</changefreq><priority>${u === '' ? '1.0' : u.startsWith('services') || u.startsWith('locations') ? '0.9' : u === 'news.html' ? '0.8' : '0.6'}</priority></url>`).join('\n')}
 </urlset>
 `);
-fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /superadmin/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`Built ${urls.length} pages + sitemap.xml + robots.txt`);

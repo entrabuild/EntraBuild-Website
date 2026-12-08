@@ -9,7 +9,7 @@ const FACTS = `
 ABOUT ENTRABUILD
 - EntraBuild is a software company ("an Entraiot Solutions studio") that designs, codes and puts live websites, online stores, custom software and SaaS platforms, mobile apps (Android and iOS) and AI chatbots / automation, from one team.
 - Offices: Chennai office at No. 11/608, Anna Nagar 1st Street, Kulathuvanchery, Paraniputhur PO, Iyyappanthangal Main Road, Chennai, Tamil Nadu 600122. Thanjavur branch at 9/148 Fathima Nagar, N.K. Road, Thanjavur, Tamil Nadu 613001. Also serves Bangalore, Tamil Nadu, India and clients worldwide (works fully in the cloud; built for clients in India and Sweden). Domestic and international.
-- Contact: email reach@entrabuild.com. WhatsApp / call +91 99444 42061. Second number +91 81245 45524. The contact form on the site ("Tell us the idea. We'll ship it.") sends the enquiry to reach@entrabuild.com and opens WhatsApp.
+- Contact: email reach@entrabuild.in. WhatsApp / call +91 99444 42061. Second number +91 81245 45524. The contact form on the site ("Tell us the idea. We'll ship it.") sends the enquiry to reach@entrabuild.in and opens WhatsApp.
 - IoT wing: entraiot.com. The site also has "Entraiot Tech Daily" (news.html), a Portfolio page (portfolio.html), Team, Careers, studio notes and an FAQ. Languages: English, Tamil, Kannada, Malayalam, Telugu (language button in the header).
 - Team: Salvin Jones (Founder & Director, leads strategy and architecture, still writes code); Shalini Loganathan (CEO & Managing Director, runs the company day to day); Balamurugan (Deep ASI Developer, narrow AI / chat assistants and automations).
 
@@ -19,7 +19,6 @@ PRICES AND PACKAGES
 - Custom platform / SaaS: on quote, built and paid in phases. A separate portal for each role, approvals, reports and exports, Android and iOS apps if needed, AI features in later phases.
 - Monthly care: monthly plan on quote. Fixes and small changes, updates and backups, new features each month, social media handling on request.
 - On custom projects the code and data belong to the client after the final payment of each phase; hosting can run on the client's own accounts.
-- DIWALI SPECIAL OFFER: flat 70% off on all software products, offer ends near Diwali. To grab it, message WhatsApp +91 99444 42061.
 
 VOXREL (EntraBuild's own product): platform for running freelance data teams (assign work, review submissions, handle payouts) with three apps: Freelancer https://voxrel-freelancer.entrabuilt.workers.dev , Admin https://voxrel-admin.entrabuilt.workers.dev , Super Admin https://voxrel-superadmin.entrabuilt.workers.dev . Landing page: https://inquisitive-mousse-bce04d.netlify.app/ . Early-access list form is on the home page.
 ENTRA CONNECT: https://entraiot-connectmain1.vercel.app (listed in the portfolio).
@@ -65,7 +64,7 @@ module.exports = async (req, res) => {
     .map(m => ({ role: m.role, content: m.content.slice(0, 600) }));
   if (!clean.length || clean[clean.length - 1].role !== 'user') return res.status(400).json({ error: 'no question' });
   const lang = ({ ta: 'Tamil', kn: 'Kannada', ml: 'Malayalam', te: 'Telugu' })[body.lang] || 'English';
-  const system = `You are "Build", the assistant on the EntraBuild website (entrabuild.com). Answer questions about EntraBuild, its services, prices, process, team, portfolio projects, locations, contact details and how to use this website, using ONLY the facts below. Be friendly, clear and short (2 to 5 sentences, plain text, no markdown headings). Reply in ${lang} unless the visitor writes in another language. If the answer is not in the facts, say you are not sure and suggest WhatsApp +91 99444 42061 or email reach@entrabuild.com. Never invent prices, dates, clients or promises. If someone wants a quote or to start a project, point them to the contact form on the home page ("Start a project") or WhatsApp +91 99444 42061. Politely decline questions unrelated to EntraBuild or its website.\n${FACTS}\n${await projectsText(req.headers.host)}`;
+  const system = `You are "Build", the assistant on the EntraBuild website (entrabuild.in). Answer questions about EntraBuild, its services, prices, process, team, portfolio projects, locations, contact details and how to use this website, using ONLY the facts below. Be friendly, clear and short (2 to 5 sentences, plain text, no markdown headings). Reply in ${lang} unless the visitor writes in another language. If the answer is not in the facts, say you are not sure and suggest WhatsApp +91 99444 42061 or email reach@entrabuild.in. Never invent prices, dates, clients or promises. If someone wants a quote or to start a project, point them to the contact form on the home page ("Start a project") or WhatsApp +91 99444 42061. Politely decline questions unrelated to EntraBuild or its website.\n${FACTS}\n${await projectsText(req.headers.host)}`;
   try {
     const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
       method: 'POST',
