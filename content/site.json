@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-23T06:30:45.062Z",
+  "updated": "2026-12-08T09:45:00.000Z",
   "settings": {
     "email": "reach@entrabuild.in",
     "whatsapp": "919944442061",
@@ -89,6 +89,42 @@
             "images/gallery/zivira-labs-4.jpg",
             "images/gallery/zivira-labs-5.jpg"
           ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "E-commerce & marketplaces",
+        "ta": "இ-காமர்ஸ் & சந்தைகள்",
+        "kn": "ಇ-ಕಾಮರ್ಸ್ & ಮಾರುಕಟ್ಟೆಗಳು",
+        "ml": "ഇ-കൊമേഴ്സ് & മാർക്കറ്റ്‌പ്ലേസുകൾ",
+        "te": "ఇ-కామర్స్ & మార్కెట్‌ప్లేస్‌లు"
+      },
+      "word": {
+        "en": "online sellers.",
+        "ta": "ஆன்லைன் விற்பனையாளர்கள்",
+        "kn": "ಆನ್‌ಲೈನ್ ಮಾರಾಟಗಾರರು",
+        "ml": "ഓൺലൈൻ വിൽപ്പനക്കാർ",
+        "te": "ఆన్‌లైన్ విక్రేతలు"
+      },
+      "projects": [
+        {
+          "id": "siddhivya",
+          "name": "SIDDHIVYA",
+          "desc": "Marketplace growth platform for a seller agency: Amazon, Flipkart and Meta ads in one dashboard",
+          "tag": "New",
+          "need": "A new marketplace growth agency needed its own software to look after many sellers' Amazon and Flipkart stores and their ads from one place.",
+          "built": "A live platform under the agency's own brand and design, built on our ENTRAIQ marketplace engine. One dashboard shows every seller's store performance, orders and ad results, with separate logins for the owner, the team and each seller. EntraBuild stays on as the long-term technical partner.",
+          "tools": [
+            "Web app",
+            "Marketplace APIs",
+            "Vercel"
+          ],
+          "link": "",
+          "image": "",
+          "frame": false,
+          "featured": true,
+          "gallery": []
         }
       ]
     },
@@ -608,6 +644,58 @@
             "images/gallery/entra-connect-2.jpg",
             "images/gallery/entra-connect-3.jpg"
           ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Education",
+        "ta": "கல்வி",
+        "kn": "ಶಿಕ್ಷಣ",
+        "ml": "വിദ്യാഭ്യാസം",
+        "te": "విద్య"
+      },
+      "word": {
+        "en": "students.",
+        "ta": "மாணவர்கள்",
+        "kn": "ವಿದ್ಯಾರ್ಥಿಗಳು",
+        "ml": "വിദ്യാർത്ഥികൾ",
+        "te": "విద్యార్థులు"
+      },
+      "projects": [
+        {
+          "id": "uyir",
+          "name": "Uyir",
+          "desc": "Voice-first AI biology teacher for Tamil Nadu State Board students, in Tamil and English",
+          "tag": "Our product",
+          "need": "Students learn best when they can simply ask a question out loud, in the language they actually speak, which is often a mix of Tamil and English.",
+          "built": "An Android app with a speaking AI teacher for Std 3 to 12 biology. Students ask by voice, get spoken answers and explanations, read chapters page by page and take quizzes, in Tamil or English.",
+          "tools": [
+            "Android",
+            "Voice AI"
+          ],
+          "link": "",
+          "image": "",
+          "frame": false,
+          "featured": false,
+          "gallery": []
+        },
+        {
+          "id": "anatomy-explorer",
+          "name": "Anatomy Explorer",
+          "desc": "Interactive 3D books for human anatomy and botany",
+          "tag": "Our product",
+          "need": "Flat textbook diagrams make it hard to understand how organs and plants are really shaped.",
+          "built": "Realistic 3D models of the heart, eye, stomach, skeleton, nervous system and more, inside Zoology and Botany books you open from a space library. Built to run smoothly on ordinary laptops.",
+          "tools": [
+            "three.js",
+            "WebGL"
+          ],
+          "link": "",
+          "image": "",
+          "frame": false,
+          "featured": false,
+          "gallery": []
         }
       ]
     }

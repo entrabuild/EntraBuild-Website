@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EntraBuild Super Admin</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap">
+<style>
+/* Layout: a working console. Fixed sidebar of sections, a toolbar with the save state, and one editing pane. Dark-first. */
+:root{--bg:#0A0E1A;--panel:#121829;--panel2:#182036;--line:rgba(233,236,245,.12);--ink:#E9ECF5;--muted:#8E97AF;--gold:#F5B03C;--teal:#45C4B3;--red:#F07167;
+  --sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
+:root:not([data-theme="dark"]){--bg:#F3F4F8;--panel:#FFFFFF;--panel2:#E7E9F1;--line:rgba(14,19,36,.12);--ink:#0E1324;--muted:#555E77;--gold:#8A5800;--teal:#0A6E62;--red:#C2410C;color-scheme:light}
+:root[data-theme="light"]{--bg:#F3F4F8;--panel:#FFFFFF;--panel2:#E7E9F1;--line:rgba(14,19,36,.12);--ink:#0E1324;--muted:#555E77;--gold:#8A5800;--teal:#0A6E62;--red:#C2410C;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100%}
+@media (max-width:820px){.app{grid-template-columns:1fr}}
+aside{background:var(--panel);border-right:1px solid var(--line);padding:18px 12px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh;overflow-y:auto}
+@media (max-width:820px){aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:1px solid var(--line)}}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;padding:4px 10px 14px}
+.brand b{display:block;flex:none;width:26px;height:26px;padding:0;border-radius:7px;background:url(../images/logo-mark.png) center/cover no-repeat}
+.brand small{display:block;font:500 11px var(--mono);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.tab{all:unset;cursor:pointer;padding:9px 12px;border-radius:10px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:8px}
+@media (max-width:820px){aside .tab{justify-content:center;align-self:center}}
+.tab:hover{background:var(--panel2);color:var(--ink)}
+.tab[aria-current="page"]{background:var(--panel2);color:var(--ink);font-weight:600}
+.tab span{font:12px var(--mono);color:var(--muted)}
+.side-foot{margin-top:auto;padding:12px 10px 0;font:12px var(--mono);color:var(--muted);display:grid;gap:8px}
+.side-foot a{color:var(--teal);text-decoration:none;display:block;padding:6px 0;min-height:24px}
+main{min-width:0;display:flex;flex-direction:column}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px max(16px,env(safe-area-inset-right,0px)) 14px 24px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar h1{font-size:20px;margin:0;letter-spacing:-.02em;flex:1}
+.state{font:12px var(--mono);color:var(--muted);display:flex;align-items:center;gap:8px}
+.state i{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.state.ok i{background:var(--teal)}.state.dirty i{background:var(--gold)}.state.err i{background:var(--red)}
+.btn{border:1px solid var(--line);background:transparent;border-radius:10px;padding:8px 14px;cursor:pointer;font-weight:500;white-space:nowrap}
+.btn:hover{border-color:var(--ink)}
+.btn.solid{background:var(--gbtn,#F5B03C);border-color:var(--gbtn,#F5B03C);color:#0A0E1A}
+.btn.danger{color:var(--red);border-color:color-mix(in srgb,var(--red) 50%,transparent)}
+.btn.sm{padding:5px 10px;font-size:13px;border-radius:8px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.pane{padding:24px max(16px,env(safe-area-inset-right,0px)) 80px 24px;display:grid;gap:18px;max-width:1100px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.card h2{font-size:17px;margin:0 0 12px}
+.muted{color:var(--muted)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat b{display:block;font-size:30px;letter-spacing:-.03em}
+.stat span{font-size:13px;color:var(--muted)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.toolbar input,.toolbar select{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.row b{font-weight:600}
+.row small{display:block;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tagp{font:500 10.5px var(--mono);text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--line);border-radius:999px;padding:1px 7px;margin-left:6px;color:var(--gold)}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+@media (max-width:700px){.form{grid-template-columns:1fr}}
+.f{display:grid;gap:5px;min-width:0}
+.f.wide{grid-column:1/-1}
+.f label{font-size:12.5px;color:var(--muted)}
+.f input[type=text],.f input[type=url],.f input[type=email],.f input[type=password],.f input[type=date],.f input[type=number],.f select,.f textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.f textarea{min-height:90px;resize:vertical}
+.f .chk{display:flex;align-items:center;gap:8px;padding:9px 0}
+.f .img{display:flex;gap:10px;align-items:center}
+.f .img img{width:64px;height:48px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+details.tr{grid-column:1/-1;border:1px dashed var(--line);border-radius:12px;padding:10px 14px}
+details.tr summary{cursor:pointer;color:var(--muted);font-size:13px}
+details.tr .form{margin-top:10px}
+.editor{border:1px solid var(--gold);border-radius:16px;padding:18px 20px;background:var(--panel)}
+.editor .foot{display:flex;gap:10px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.thumb{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid}
+.thumb .ph{aspect-ratio:16/10;background:var(--panel2);display:grid;place-items:center;color:var(--muted);font:12px var(--mono);overflow:hidden}
+.thumb .ph img{width:100%;height:100%;object-fit:cover}
+.thumb div.b{padding:10px 12px;display:grid;gap:8px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:50;max-width:min(560px,calc(100vw - 32px))}
+.note{font-size:13.5px;color:var(--muted);border-left:3px solid var(--teal);padding:4px 0 4px 12px}
+code{font-family:var(--mono);font-size:12.5px;background:var(--panel2);border-radius:5px;padding:1px 5px}
+
+::selection{background:#F5B03C;color:#0A0E1A}
+::-moz-selection{background:#F5B03C;color:#0A0E1A}
+html{-webkit-tap-highlight-color:rgba(245,176,60,.25)}
+
+/* comfort sidebar (shared look) */
+.app{grid-template-columns:264px minmax(0,1fr)}
+@media (max-width:820px){.app{grid-template-columns:1fr}}
+aside{padding:20px 14px 18px;gap:2px}
+.brand{padding:4px 10px 16px}
+.tab{padding:9px 12px;border-radius:12px;gap:12px;justify-content:flex-start;font-size:14.5px;line-height:1.3;min-height:40px;box-sizing:border-box;width:100%}
+.tab .ic{display:inline-grid;place-items:center;width:20px;height:20px;flex:none;opacity:.75}
+.tab .ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab span{margin-left:auto;min-width:26px;text-align:center;background:var(--panel2);border-radius:999px;padding:1px 8px;font-size:11.5px}
+.tab span:empty{display:none}
+.tab[aria-current="page"]{background:color-mix(in srgb,var(--gold) 14%,var(--panel));color:var(--ink);box-shadow:inset 3px 0 0 var(--gold)}
+.tab[aria-current="page"] .ic{opacity:1;color:var(--gold)}
+.tab[aria-current="page"] span{background:color-mix(in srgb,var(--gold) 22%,transparent)}
+.grp{font:600 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:16px 12px 6px;opacity:.85}
+.backlink{color:var(--teal)!important;margin-bottom:4px}
+.pane{max-width:1240px;width:100%;margin:0 auto;box-sizing:border-box}
+@media (max-width:820px){aside{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:10px}aside .grp,aside .side-foot,aside .brand{display:none}aside .tab{width:auto;flex:none;white-space:nowrap}}
+</style>
+<style>
+/* Super admin additions */
+.brand small{color:var(--gold)!important}
+.crown{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:color-mix(in srgb,var(--gold) 18%,transparent);color:var(--gold);font-size:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.pill.on i{background:var(--teal)}.pill.wait i{background:var(--gold)}.pill.bad i{background:var(--red)}
+.sw{position:relative;display:inline-flex;align-items:center;gap:10px;cursor:pointer;user-select:none}
+.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.sw .k{width:44px;height:26px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);position:relative;transition:background .2s}
+.sw .k::after{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:var(--muted);transition:transform .25s cubic-bezier(.2,.9,.2,1),background .2s}
+.sw input:checked+.k{background:color-mix(in srgb,var(--teal) 35%,transparent)}
+.sw input:checked+.k::after{transform:translateX(18px);background:var(--teal)}
+.sw input:focus-visible+.k{outline:2px solid var(--gold);outline-offset:2px}
+.big{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.big h2{margin:0}
+.secs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.secs .row{grid-template-columns:1fr auto}
+.choice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:700px){.choice{grid-template-columns:1fr}}
+.choice label{border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;display:grid;gap:4px;background:var(--panel)}
+.choice input{position:absolute;opacity:0}
+.choice label:has(input:checked){border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.choice label:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+.choice b{font-size:16px}.choice small{color:var(--muted)}
+.prevbar{border:1px dashed var(--line);border-radius:12px;overflow:hidden;min-height:44px;display:grid;align-items:center}
+.prevbar .ebc-bar{padding-right:16px}.prevbar .ebc-bar button{display:none}
+.log{display:grid;gap:6px}
+.log .row{grid-template-columns:auto minmax(0,1fr) auto}
+.log time{font:12px var(--mono);color:var(--muted);white-space:nowrap}
+.lock{max-width:520px;margin:8vh auto;display:grid;gap:14px;text-align:center;justify-items:center}
+.lock .crown{width:56px;height:56px;font-size:26px;border-radius:16px}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside id="side"></aside>
+  <main>
+    <div class="bar">
+      <h1 id="title">Overview</h1>
+      <span class="state" id="state"><i></i><span>Not connected</span></span>
+      <button class="btn" type="button" id="themeBtn">Theme</button>
+      <button class="btn solid" type="button" id="saveBtn" disabled>Save &amp; publish</button>
+    </div>
+    <div class="pane" id="pane"></div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="../assets/site-control.js" data-preview-only></script>
+<script>
+(function(){
+  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+  const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+  const slug=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50);
+  const store={get(k,s){try{return (s?sessionStorage:localStorage).getItem(k)}catch(e){return null}},set(k,v,s){try{(s?sessionStorage:localStorage).setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k);sessionStorage.removeItem(k)}catch(e){}}};
+  const get=(o,p)=>p.split('.').reduce((a,k)=>a==null?a:a[k],o);
+  const set=(o,p,v)=>{const ks=p.split('.');let a=o;ks.slice(0,-1).forEach(k=>{if(a[k]==null||typeof a[k]!=='object')a[k]={};a=a[k]});a[ks[ks.length-1]]=v};
+  const b64e=s=>{const b=new TextEncoder().encode(s);let x='';for(let i=0;i<b.length;i+=0x8000)x+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));return btoa(x)};
+  const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+  const ago=d=>{const s=(Date.now()-new Date(d))/1000;if(s<90)return 'just now';if(s<3600)return Math.round(s/60)+' min ago';if(s<86400)return Math.round(s/3600)+' h ago';return Math.round(s/86400)+' days ago'};
+  const today=()=>new Date().toISOString().slice(0,10);
+  let toastT;function toast(m,ms=3800){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,ms)}
+
+  const r=document.documentElement;const th=store.get('eb-theme',1);if(th)r.dataset.theme=th;
+  $('#themeBtn').onclick=()=>{const d=r.dataset.theme==='dark';r.dataset.theme=d?'light':'dark';store.set('eb-theme',r.dataset.theme,1)};
+
+  const SECTIONS=[['work','Industries & projects'],['portfolio','Portfolio strip'],['process','How we build'],['pricing','Packages & pricing'],['voxrel','Voxrel'],['team','Team'],['notes','Studio notes'],['careers','Careers'],['faq','FAQ'],['contact','Contact']];
+  const DEFAULTS={offer:{enabled:false,id:'offer-1',badge:'',title:'',text:'',cta:'Grab this offer',link:'',waText:'',image:'',imageMobile:'',imageOnly:false,start:'',end:'',frequency:'session',delay:2,pages:'all'},
+    banner:{enabled:false,text:'',link:'',linkText:'Know more',tone:'gold',start:'',end:''},
+    maintenance:{enabled:false,title:'We are upgrading the website',text:'We will be back very soon. For anything urgent, message us on WhatsApp.'},
+    sections:Object.fromEntries(SECTIONS.map(s=>[s[0],true])),motion:'full',
+    admins:[{name:'Salvin Jones',role:'Founder & Director',access:'Super admin'},{name:'Shalini L',role:'CEO & Managing Director',access:'Super admin'},{name:'Balamurugan',role:'Deep ASI Developer',access:'Editor'}]};
+
+  let C=null,sha=null,dirty=false,teamDirty=false,connected=false,role='',login='';
+  let gh={owner:store.get('eb-gh-owner')||'',repo:store.get('eb-gh-repo')||'',branch:store.get('eb-gh-branch')||'main',token:store.get('eb-gh-token',true)||store.get('eb-gh-token')||''};
+  const ctl=()=>C.control;
+  function fill(){C.control=C.control||{};for(const k in DEFAULTS){if(C.control[k]==null)C.control[k]=JSON.parse(JSON.stringify(DEFAULTS[k]));else if(typeof DEFAULTS[k]==='object'&&!Array.isArray(DEFAULTS[k]))C.control[k]={...DEFAULTS[k],...C.control[k]}}}
+  function setState(kind,text){const s=$('#state');s.className='state '+kind;s.querySelector('span').textContent=text}
+  function markDirty(){dirty=true;setState('dirty','Unsaved changes');$('#saveBtn').disabled=!(connected&&canSave())}
+  const canSave=()=>role==='Super admin';
+  addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+
+  /* GitHub */
+  async function api(path,opts={},full){
+    const res=await fetch(full?path:`https://api.github.com/repos/${gh.owner}/${gh.repo}/${path}`,{...opts,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+gh.token,'X-GitHub-Api-Version':'2022-11-28',...(opts.headers||{})}});
+    if(!res.ok){let m='';try{m=(await res.json()).message}catch(e){}throw new Error(`${res.status} ${m}`.trim())}
+    return res.status===204?null:res.json();
+  }
+  async function readFile(p){const j=await api(`contents/${p}?ref=${encodeURIComponent(gh.branch)}`);return {text:b64d(j.content),sha:j.sha}}
+  async function writeFile(p,text,s,msg,isB64){return api(`contents/${p}`,{method:'PUT',body:JSON.stringify({message:msg,content:isB64?text:b64e(text),branch:gh.branch,...(s?{sha:s}:{})})})}
+  async function connect(){
+    setState('','Connecting…');
+    try{
+      const repo=await api('',{});const p=repo.permissions||{};
+      role=p.admin?'Super admin':(p.push||p.maintain)?'Editor':'Viewer';
+      try{login=(await api('https://api.github.com/user',{},true)).login}catch(e){login=''}
+      const a=await readFile('content/site.json');C=JSON.parse(a.text);sha=a.sha;fill();connected=true;dirty=false;
+      setState('ok',`${role} · ${gh.owner}/${gh.repo}`);$('#saveBtn').disabled=true;
+      if(!canSave())toast('You are signed in as '+role+'. Only a repository admin can publish changes here.',7000);
+      go(cur==='connect'?'overview':cur);
+    }catch(e){connected=false;setState('err','Could not connect');toast('Connection failed: '+e.message,7000);go('connect')}
+  }
+  async function loadReadOnly(){try{const a=await fetch('../content/site.json',{cache:'no-cache'});if(!a.ok)throw 0;C=await a.json();fill();setState('','Live settings (read-only) · connect to edit')}catch(e){C=null}}
+  async function save(){
+    if(!connected)return go('connect');if(!canSave())return toast('Only a Super admin can publish.');
+    const btn=$('#saveBtn');btn.disabled=true;btn.textContent='Saving…';
+    try{
+      // merge only our block into the newest file, so Master admin edits are never lost
+      const latest=await readFile('content/site.json');const L=JSON.parse(latest.text);L.control=C.control;
+      if(teamDirty){const keep=(L.team||[]).filter(m=>m.locked);L.team=[...keep,...C.team.filter(m=>!m.locked)]}L.updated=new Date().toISOString();
+      const j=await writeFile('content/site.json',JSON.stringify(L,null,2)+'\n',latest.sha,'Update site controls from Super admin');
+      C=L;fill();sha=j.content.sha;dirty=false;teamDirty=false;setState('ok','Saved · live in about a minute');toast('Published. The live site picks it up in about a minute.',6000);
+    }catch(e){setState('err','Save failed');toast('Save failed: '+e.message,8000);btn.disabled=false}
+    btn.textContent='Save & publish';
+  }
+  $('#saveBtn').onclick=save;
+  async function uploadImage(file,base,folder='offers'){
+    if(!connected||!canSave()){toast('Connect as a Super admin to upload.');return null}
+    if(file.size>3*1024*1024){toast('Please use an image under 3 MB.');return null}
+    const ext=(file.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'');
+    const p=`images/${folder}/${slug(base)||'image'}-${Date.now().toString(36)}.${ext}`;
+    const data=await new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(String(fr.result).split(',')[1]);fr.onerror=no;fr.readAsDataURL(file)});
+    toast('Uploading image…');await writeFile(p,data,null,'Upload offer image from Super admin',true);toast('Image uploaded.');return p;
+  }
+
+  /* form helpers: data-k="offer.title" binds to C.control */
+  function fld(k,label,type='text',extra=''){const v=get(ctl(),k);
+    if(type==='textarea')return `<div class="f wide"><label for="k-${k}">${label}</label><textarea id="k-${k}" data-k="${k}">${esc(v)}</textarea></div>`;
+    if(type==='check')return `<div class="f"><label class="sw"><input type="checkbox" data-k="${k}"${v?' checked':''}><span class="k"></span><span>${label}</span></label></div>`;
+    if(type.startsWith('select:'))return `<div class="f ${extra}"><label for="k-${k}">${label}</label><select id="k-${k}" data-k="${k}">${type.slice(7).split('|').map(o=>{const[a,b]=o.split('=');return `<option value="${a}"${String(v)===a?' selected':''}>${b||a}</option>`}).join('')}</select></div>`;
+    return `<div class="f ${extra}"><label for="k-${k}">${label}</label><input id="k-${k}" type="${type}" data-k="${k}" value="${esc(v)}"></div>`}
+  function bind(root,after){root.querySelectorAll('[data-k]').forEach(el=>{el.addEventListener(el.type==='checkbox'||el.tagName==='SELECT'?'change':'input',()=>{let v=el.type==='checkbox'?el.checked:el.value;if(el.type==='number')v=Number(v);set(ctl(),el.dataset.k,v);markDirty();after&&after()})})}
+  function status(o){if(!o.enabled)return ['Off','']; const t=today();if(o.start&&t<o.start)return ['Scheduled from '+o.start,'wait'];if(o.end&&t>o.end)return ['Ended '+o.end,'bad'];return ['Live now','on']}
+  const pill=([t,k])=>`<span class="pill ${k}"><i></i>${esc(t)}</span>`;
+
+  /* layout */
+  const TABS=[['overview','Overview'],['team','Team members'],['offer','Offer popup'],['banner','Announcement bar'],['sections','Sections'],['motion','Motion'],['maintenance','Maintenance'],['access','Team & access'],['activity','Activity & jobs'],['backup','Backup'],['connect','Connect']];
+  let cur=(location.hash||'#overview').slice(1);if(!TABS.find(t=>t[0]===cur))cur='overview';
+  const ICON={"dashboard": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/></svg>", "overview": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/></svg>", "projects": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 7h18v13H3z\"/><path d=\"M8 7V4h8v3\"/></svg>", "industries": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 21V10l6 4V10l6 4V4l6 3v14z\"/></svg>", "portfolio": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"2\"/><path d=\"M21 16l-5-5-9 9\"/></svg>", "posts": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h12v16H6a2 2 0 0 1-2-2z\"/><path d=\"M16 8h4v10a2 2 0 0 1-2 2\"/><path d=\"M8 8h4M8 12h4M8 16h4\"/></svg>", "feeds": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 11a9 9 0 0 1 9 9\"/><path d=\"M4 4a16 16 0 0 1 16 16\"/><circle cx=\"5\" cy=\"19\" r=\"1.5\"/></svg>", "team": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M16 14.5a5 5 0 0 1 5.5 5.5\"/></svg>", "notes": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 3h10l4 4v14H5z\"/><path d=\"M14 3v5h5M8 13h8M8 17h6\"/></svg>", "clients": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>", "faq": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01\"/></svg>", "settings": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14.9H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 4.1V4a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.3 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z\"/></svg>", "connect": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/></svg>", "offer": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 12v9H4v-9\"/><path d=\"M2 7h20v5H2z\"/><path d=\"M12 21V7M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z\"/></svg>", "banner": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 11l15-6v14L3 13z\"/><path d=\"M7 13v5a2 2 0 0 0 4 0v-3.5\"/></svg>", "sections": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/></svg>", "motion": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12c3-6 6-6 9 0s6 6 9 0\"/></svg>", "maintenance": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/></svg>", "access": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/></svg>", "activity": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h4l3 8 4-16 3 8h4\"/></svg>", "backup": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v12M7 10l5 5 5-5\"/><path d=\"M4 17v3h16v-3\"/></svg>"};
+  const GRP={"overview": "Home", "offer": "Website", "access": "Control"};
+  function side(){
+    $('#side').innerHTML=`<div class="brand"><b aria-hidden="true"></b><div>EntraBuild<small>Super admin</small></div></div>`+
+      `<a class="tab backlink" href="../index.html">← Back to website</a>`+
+      TABS.map(([id,n])=>(GRP[id]?`<div class="grp">${GRP[id]}</div>`:'')+`<button class="tab" data-t="${id}" ${cur===id?'aria-current="page"':''}><i class="ic">${ICON[id]||''}</i>${n}<span>${C&&id==='offer'&&ctl().offer.enabled?'●':''}${C&&id==='maintenance'&&ctl().maintenance.enabled?'●':''}</span></button>`).join('')+
+      `<div class="side-foot">${window.EB_SA_USER?`<span>Signed in: <b style="color:var(--ink)">${esc(window.EB_SA_USER)}</b></span><a href="#" id="logout" style="color:var(--red)">Log out</a>`:''}<a href="../admin/">Master admin (content) →</a><a href="../index.html" target="_blank" rel="noopener">Open website ↗</a>${gh.owner&&gh.repo?`<a href="https://github.com/${esc(gh.owner)}/${esc(gh.repo)}/actions" target="_blank" rel="noopener">GitHub Actions ↗</a>`:''}</div>`;
+  }
+  $('#side').addEventListener('click',e=>{if(e.target.closest('#logout')){e.preventDefault();fetch('/api/sa-auth',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'logout'})}).finally(()=>location.href='/superadmin/');return}const t=e.target.closest('[data-t]');if(t)go(t.dataset.t)});
+  document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)go(g.dataset.go)});
+  addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==cur&&TABS.find(t=>t[0]===h))go(h)});
+
+  function go(id){cur=id;try{history.replaceState(null,'','#'+id)}catch(e){};side();$('#title').textContent=TABS.find(t=>t[0]===id)[1];const p=$('#pane');p.innerHTML='';
+    if(!C&&id!=='connect'){p.innerHTML=`<div class="lock"><span class="crown">♛</span><h2 style="margin:0">Super admin</h2><p class="muted">Connect with a GitHub token that has <b>admin</b> rights on the website repository. Only repository admins can publish from here.</p><button class="btn solid" data-go="connect">Connect to GitHub</button></div>`;return}
+    VIEWS[id](p);
+  }
+
+  const VIEWS={
+
+    team(p){
+      const T=C.team=C.team||[];let editing=null;
+      const blank=()=>({n:'',ini:'',slug:'',role:{en:''},p:{en:''},bio:{en:[]},social:{},tags:[],lead:false,photo:'',linkedin:''});
+      const mkSlug=m=>{let b=slug(m.n)||'member',sl=b,k=2;while(T.some(o=>o!==m&&o.slug===sl))sl=b+'-'+(k++);return sl};
+      const draw=()=>{
+        const leads=T.filter(m=>m.locked),crew=T.filter(m=>!m.locked);
+        const ed=m=>`<div class="editor"><div class="form">
+          <div class="f"><label for="tn">Name</label><input id="tn" type="text" value="${esc(m.n)}"></div>
+          <div class="f"><label for="tr">Role (e.g. AI Developer)</label><input id="tr" type="text" value="${esc(m.role&&m.role.en)}"></div>
+          <div class="f wide"><label for="tp">One line about them (shown on the card)</label><input id="tp" type="text" value="${esc(m.p&&m.p.en)}"></div>
+          <div class="f"><label for="tl">LinkedIn link (optional)</label><input id="tl" type="url" value="${esc(m.linkedin)}" placeholder="https://www.linkedin.com/in/…"></div>
+          <div class="f"><label>Photo (4:5 portrait, under 3 MB)</label><div class="img">${m.photo?`<img src="../${esc(m.photo)}" alt="">`:''}<input type="file" accept="image/*" id="tf"></div></div>
+          </div><div class="foot"><button class="btn" id="tc">Cancel</button><button class="btn solid" id="ts">${T.includes(m)?'Done':'Add to team'}</button></div></div>`;
+        p.innerHTML=`<div class="card"><h2>Team on the website</h2><p class="muted" style="margin:0">The Founder and the CEO are <b>locked</b>: they always show first, side by side, and can't be edited or removed. Everyone else shows below them in equal cards. Add, edit or remove them here, then press <b>Save &amp; publish</b>.</p></div>
+        <div class="card"><h2>Leadership 🔒</h2><div class="rows">${leads.map(m=>`<div class="row"><div><b>${esc(m.n)}</b> <span class="tagp">🔒 Locked</span><small>${esc(m.role&&m.role.en)}</small></div><div class="acts">${m.photo?`<img src="../${esc(m.photo)}" alt="" style="width:40px;height:50px;object-fit:cover;border-radius:8px">`:''}</div></div>`).join('')||'<p class="muted">No locked leaders found.</p>'}</div></div>
+        <div class="card"><div class="big"><h2>Team members</h2><button class="btn solid" id="tadd">Add person</button></div>
+        <div id="tedit" style="margin-top:12px">${editing&&!T.includes(editing)?ed(editing):''}</div>
+        <div class="rows" style="margin-top:12px">${crew.map(m=>editing===m?ed(m):`<div class="row"><div><b>${esc(m.n)}</b><small>${esc(m.role&&m.role.en)}${m.slug?' · team/'+esc(m.slug)+'.html':''}</small></div><div class="acts"><button class="btn sm" data-e="${T.indexOf(m)}">Edit</button><button class="btn sm danger" data-d="${T.indexOf(m)}">Remove</button></div></div>`).join('')||'<p class="muted">No team members yet.</p>'}</div>
+        <p class="note" style="margin-top:12px">A new person's profile page (team/name.html) is created automatically about a minute after you publish.</p></div>`;
+        $('#tadd').onclick=()=>{editing=blank();draw()};
+        p.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{editing=T[b.dataset.e];draw()});
+        p.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Sure? Click again';return}const m=T[b.dataset.d];if(m&&!m.locked){T.splice(T.indexOf(m),1);teamDirty=true;markDirty();draw()}});
+        const tc=$('#tc');if(tc)tc.onclick=()=>{editing=null;draw()};
+        const tf=$('#tf');if(tf)tf.onchange=async()=>{const f=tf.files[0];if(!f)return;try{const path=await uploadImage(f,$('#tn').value||'member','team');if(path){editing.photo=path;editing.n=$('#tn').value;editing.role={...editing.role,en:$('#tr').value};editing.p={...editing.p,en:$('#tp').value};editing.linkedin=$('#tl').value;draw()}}catch(e){toast('Upload failed: '+e.message)}};
+        const ts=$('#ts');if(ts)ts.onclick=()=>{const n=$('#tn').value.trim();if(!n)return toast('Please enter a name.');
+          const m=editing;m.n=n;m.role={...m.role,en:$('#tr').value.trim()};m.p={...m.p,en:$('#tp').value.trim()};m.linkedin=$('#tl').value.trim();
+          if(m.linkedin&&!/^https:\/\//.test(m.linkedin))return toast('LinkedIn link must start with https://');
+          m.ini=n.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();m.lead=false;delete m.locked;if(!m.slug)m.slug=mkSlug(m);
+          if(!T.includes(m))T.push(m);editing=null;teamDirty=true;markDirty();draw()};
+      };draw();
+    },
+    overview(p){
+      const c=ctl(),hidden=SECTIONS.filter(s=>c.sections[s[0]]===false).length;
+      p.innerHTML=`<div class="card big"><div><h2>Welcome${login?', '+esc(login):''}</h2><p class="muted" style="margin:4px 0 0">This page controls how the whole website behaves. Content (projects, team, notes) stays in the <a href="../admin/" style="color:var(--teal)">Master admin</a>.</p></div>${pill([role||'Read-only',connected?'on':''])}</div>
+      <div class="grid4">
+        <div class="card stat"><b>${c.offer.enabled?'On':'Off'}</b><span>Offer popup · ${esc(status(c.offer)[0])}</span></div>
+        <div class="card stat"><b>${c.banner.enabled?'On':'Off'}</b><span>Announcement bar</span></div>
+        <div class="card stat"><b style="text-transform:capitalize">${esc(c.motion)}</b><span>Motion level</span></div>
+        <div class="card stat"><b>${SECTIONS.length-hidden}/${SECTIONS.length}</b><span>Home sections showing</span></div>
+      </div>
+      ${c.maintenance.enabled?`<div class="card" style="border-color:var(--red)"><h2 style="color:var(--red)">Maintenance mode is ON</h2><p class="muted">Visitors see the "we are upgrading" screen. <button class="btn sm" data-go="maintenance">Change</button></p></div>`:''}
+      <div class="card"><h2>Live health check</h2><div class="rows" id="health"><p class="muted">Checking…</p></div></div>
+      <div class="card"><h2>Content</h2><p class="muted" style="margin:0">Last content change: <b>${C.updated?esc(new Date(C.updated).toLocaleString('en-IN'))+' ('+ago(C.updated)+')':'unknown'}</b> · ${C.industries?C.industries.reduce((a,i)=>a+i.projects.length,0):0} projects · ${(C.team||[]).length} team members · ${(C.notes||[]).length} notes</p></div>`;
+      health();
+    },
+    offer(p){
+      const draw=()=>{p.querySelector('#ost').innerHTML=pill(status(ctl().offer))};
+      p.innerHTML=`<div class="card big"><div><h2>Offer popup</h2><p class="muted" style="margin:4px 0 0">Use it for any festival or promotion: Pongal, New Year, Independence Day. Set dates and it switches itself on and off.</p></div><span id="ost"></span></div>
+      <div class="card"><div class="form">
+        ${fld('offer.enabled','Show the offer popup','check')}
+        ${fld('offer.frequency','How often a visitor sees it','select:session=Once per visit|day=Once a day|once=Only once ever|always=Every page load')}
+        ${fld('offer.start','Start date (empty = now)','date')}${fld('offer.end','End date (empty = no end)','date')}
+        ${fld('offer.badge','Small badge (e.g. Pongal offer)')}${fld('offer.title','Headline — wrap a word in *stars* to make it gold')}
+        ${fld('offer.text','Short description','textarea')}
+        ${fld('offer.cta','Button text')}${fld('offer.link','Button link (empty = WhatsApp)')}
+        ${fld('offer.waText','WhatsApp message the visitor sends','text','wide')}
+        ${fld('offer.pages','Where it shows','select:all=Every page|home=Home page only')}${fld('offer.delay','Seconds before it opens','number')}
+        ${fld('offer.id','Offer code (change it to show a new offer to people who closed the old one)')}
+        <div class="f"></div>
+        <div class="f"><label>Picture for computers (optional)</label><div class="img">${ctl().offer.image?`<img src="../${esc(ctl().offer.image)}" alt="">`:''}<input type="file" accept="image/*" id="upW"></div><small class="muted">${esc(ctl().offer.image||'No picture: a designed card is used')}</small></div>
+        <div class="f"><label>Picture for phones (optional)</label><div class="img">${ctl().offer.imageMobile?`<img src="../${esc(ctl().offer.imageMobile)}" alt="">`:''}<input type="file" accept="image/*" id="upM"></div><small class="muted">${esc(ctl().offer.imageMobile||'Uses the computer picture')}</small></div>
+        ${fld('offer.imageOnly','Show only the picture (no text card)','check')}
+        <div class="f"><button class="btn sm danger" type="button" id="noImg" style="justify-self:start">Remove pictures</button></div>
+      </div><div class="editor foot" style="border:0;padding:0;background:none"><div class="foot"><button class="btn" type="button" id="prev">Preview popup</button></div></div></div>`;
+      bind(p,draw);draw();
+      $('#prev').onclick=()=>window.EBControl&&EBControl.preview.offer(ctl().offer,C.settings);
+      const up=(inp,key)=>inp.onchange=async()=>{const f=inp.files[0];if(!f)return;try{const path=await uploadImage(f,ctl().offer.id||'offer');if(path){set(ctl(),key,path);markDirty();VIEWS.offer(p)}}catch(e){toast('Upload failed: '+e.message)}};
+      up($('#upW'),'offer.image');up($('#upM'),'offer.imageMobile');
+      $('#noImg').onclick=()=>{ctl().offer.image='';ctl().offer.imageMobile='';markDirty();VIEWS.offer(p)};
+    },
+    banner(p){
+      const draw=()=>{const b=p.querySelector('#bprev');b.innerHTML='';if(ctl().banner.text&&window.EBControl)b.appendChild(EBControl.preview.bar(ctl().banner));else b.innerHTML='<p class="muted" style="margin:0;padding:10px 14px">Type a message to see it here.</p>';p.querySelector('#bst').innerHTML=pill(status(ctl().banner))};
+      p.innerHTML=`<div class="card big"><div><h2>Announcement bar</h2><p class="muted" style="margin:4px 0 0">A thin strip at the very top of every page. Good for "Now hiring", holidays, or a new launch.</p></div><span id="bst"></span></div>
+      <div class="card"><div class="form">${fld('banner.enabled','Show the bar','check')}${fld('banner.tone','Colour','select:gold=Gold|teal=Teal|dark=Dark')}
+      ${fld('banner.text','Message','text','wide')}${fld('banner.link','Link (optional)')}${fld('banner.linkText','Link text')}
+      ${fld('banner.start','Start date','date')}${fld('banner.end','End date','date')}</div></div>
+      <div class="card"><h2>Preview</h2><div class="prevbar" id="bprev"></div></div>`;
+      bind(p,draw);draw();
+    },
+    sections(p){
+      p.innerHTML=`<div class="card"><h2>Home page sections</h2><p class="muted">Switch a section off to hide it and its menu link, without deleting anything. Switch it back on any time.</p></div>
+      <div class="secs">${SECTIONS.map(([id,n])=>`<div class="row"><div><b>${n}</b><small>#${id}</small></div>${fld('sections.'+id,'','check').replace('<div class="f">','').replace(/<\/div>$/,'')}</div>`).join('')}</div>`;
+      bind(p);
+    },
+    motion(p){
+      const opts=[['full','Full','Sections glide and blur in, cards lift on hover, gold reading-progress line, hero entrance.'],['soft','Soft','Gentle fade-ins and button lifts only. Calm and fast.'],['off','Off','No movement at all. The site is still complete.']];
+      p.innerHTML=`<div class="card"><h2>Motion across the website</h2><p class="muted">Visitors who have "reduce motion" switched on in their phone settings always get no movement.</p></div>
+      <div class="choice">${opts.map(([v,t,d])=>`<label><input type="radio" name="mo" value="${v}"${ctl().motion===v?' checked':''}><b>${t}</b><small>${d}</small></label>`).join('')}</div>`;
+      p.querySelectorAll('input[name=mo]').forEach(i=>i.onchange=()=>{ctl().motion=i.value;markDirty()});
+    },
+    maintenance(p){
+      p.innerHTML=`<div class="card"><h2>Maintenance mode</h2><p class="muted">Turns the whole public site into one "we are upgrading" screen with a WhatsApp button. You (anyone signed in here or in the Master admin on this device) still see the normal site. Anyone can preview with <code>?preview=1</code> at the end of the link.</p>
+      <div class="form">${fld('maintenance.enabled','Maintenance mode ON','check')}<div class="f"></div>${fld('maintenance.title','Heading','text','wide')}${fld('maintenance.text','Message','textarea')}</div>
+      <p class="note">Use this only for short breaks. Google may drop pages that stay hidden for days.</p></div>`;
+      bind(p);
+    },
+    access(p){
+      const draw=()=>{
+        p.innerHTML=`<div class="card"><h2>Leadership & access</h2><p class="muted">Who looks after the website. Real publishing rights come from GitHub: <b>Admin</b> on the repository = Super admin here, <b>Write</b> = Master admin editor.</p>
+        <div class="rows">${ctl().admins.map((a,i)=>`<div class="row"><div><b>${esc(a.name)}</b> <span class="tagp">${esc(a.access)}</span><small>${esc(a.role)}</small></div><div class="acts"><select data-i="${i}" aria-label="Access for ${esc(a.name)}">${['Super admin','Editor','Viewer'].map(x=>`<option${a.access===x?' selected':''}>${x}</option>`).join('')}</select><button class="btn sm danger" data-del="${i}">Remove</button></div></div>`).join('')}</div>
+        <div class="toolbar" style="margin-top:12px"><input id="nn" placeholder="Name"><input id="nr" placeholder="Role"><button class="btn sm solid" id="add">Add person</button></div></div>
+        <div class="card"><h2>GitHub collaborators</h2><div class="rows" id="collab"><p class="muted">${connected?'Loading…':'Connect to see who has access.'}</p></div></div>`;
+        p.querySelectorAll('select[data-i]').forEach(s=>s.onchange=()=>{ctl().admins[s.dataset.i].access=s.value;markDirty();draw()});
+        p.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{ctl().admins.splice(b.dataset.del,1);markDirty();draw()});
+        $('#add').onclick=()=>{const n=$('#nn').value.trim();if(!n)return;ctl().admins.push({name:n,role:$('#nr').value.trim(),access:'Editor'});markDirty();draw()};
+        if(connected)api('collaborators?per_page=50').then(list=>{$('#collab').innerHTML=list.map(u=>`<div class="row"><div><b>${esc(u.login)}</b><small>${esc(u.role_name||(u.permissions&&u.permissions.admin?'admin':'write'))}</small></div><a class="btn sm" href="${esc(u.html_url)}" target="_blank" rel="noopener">Profile ↗</a></div>`).join('')}).catch(e=>{$('#collab').innerHTML=`<p class="muted">GitHub did not share the list (${esc(e.message)}). Manage it in the repository: Settings → Collaborators.</p>`});
+      };draw();
+    },
+    activity(p){
+      const JOBS=[['tech-daily.yml','Refresh Tech Daily news'],['build-pages.yml','Rebuild Google pages & sitemap'],['screens.yml','Retake project screenshots']];
+      p.innerHTML=`<div class="card"><h2>Run a job now</h2><div class="toolbar">${JOBS.map(([f,n])=>`<button class="btn" data-run="${f}">${n}</button>`).join('')}</div><p class="muted" style="margin:10px 0 0">Needs the token to have <b>Actions: Read and write</b>.</p></div>
+      <div class="card"><h2>Recent jobs</h2><div class="log" id="runs"><p class="muted">${connected?'Loading…':'Connect to see jobs.'}</p></div></div>
+      <div class="card"><h2>Recent changes to the website</h2><div class="log" id="commits"><p class="muted">${connected?'Loading…':'Connect to see changes.'}</p></div></div>`;
+      p.querySelectorAll('[data-run]').forEach(b=>b.onclick=async()=>{if(!connected)return toast('Connect first.');b.disabled=true;try{await api(`actions/workflows/${b.dataset.run}/dispatches`,{method:'POST',body:JSON.stringify({ref:gh.branch})});toast('Started. It shows below in a few seconds.');setTimeout(()=>VIEWS.activity(p),4000)}catch(e){toast('Could not start: '+e.message,7000)}b.disabled=false});
+      if(!connected)return;
+      api('actions/runs?per_page=8').then(j=>{$('#runs').innerHTML=(j.workflow_runs||[]).map(r=>`<div class="row"><span class="pill ${r.conclusion==='success'?'on':r.conclusion?'bad':'wait'}"><i></i>${esc(r.conclusion||r.status)}</span><div><b>${esc(r.name)}</b><small>${esc(r.event)} · ${esc(r.head_branch)}</small></div><time>${ago(r.created_at)}</time></div>`).join('')||'<p class="muted">No jobs yet.</p>'}).catch(e=>$('#runs').innerHTML=`<p class="muted">${esc(e.message)}</p>`);
+      api(`commits?per_page=12&sha=${encodeURIComponent(gh.branch)}`).then(list=>{$('#commits').innerHTML=list.map(c=>`<div class="row"><code>${esc(c.sha.slice(0,7))}</code><div><b>${esc(c.commit.message.split('\n')[0])}</b><small>${esc(c.commit.author.name)}</small></div><time>${ago(c.commit.author.date)}</time></div>`).join('')}).catch(e=>$('#commits').innerHTML=`<p class="muted">${esc(e.message)}</p>`);
+    },
+    backup(p){
+      p.innerHTML=`<div class="card"><h2>Download a backup</h2><p class="muted">Saves all website content and settings (<code>site.json</code>) to your computer. Do this before big changes.</p><button class="btn solid" id="dl">Download backup</button></div>
+      <div class="card"><h2>Restore controls from a backup</h2><p class="muted">Loads only the Super admin controls (offer, bar, sections, motion, maintenance, people) from a backup file. Press Save &amp; publish after checking.</p><input type="file" accept="application/json,.json" id="rs"></div>`;
+      $('#dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(C,null,2)],{type:'application/json'}));a.download=`entrabuild-site-backup-${today()}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+      $('#rs').onchange=async e=>{try{const j=JSON.parse(await e.target.files[0].text());if(!j.control)throw new Error('This backup has no controls in it.');C.control=j.control;fill();markDirty();toast('Controls loaded. Check them, then Save & publish.')}catch(x){toast('Could not read the file: '+x.message,6000)}};
+    },
+    connect(p){
+      p.innerHTML=`<div class="card"><h2>Connect to GitHub</h2><p class="muted">Use the same repository as the Master admin. For Super admin powers the GitHub account behind the token must be an <b>Admin</b> of the repository. Token permissions: <b>Contents</b> and <b>Actions</b> read &amp; write (add <b>Administration: read</b> to see collaborators).</p>
+      <div class="form"><div class="f"><label for="o">Owner</label><input id="o" type="text" value="${esc(gh.owner)}" placeholder="entrabuild"></div><div class="f"><label for="rp">Repository</label><input id="rp" type="text" value="${esc(gh.repo)}" placeholder="EntraBuild-Website"></div>
+      <div class="f"><label for="b">Branch</label><input id="b" type="text" value="${esc(gh.branch)}"></div><div class="f"><label for="t">Token</label><input id="t" type="password" value="${esc(gh.token)}" placeholder="github_pat_…" autocomplete="off"></div>
+      <div class="f wide"><span class="chk"><input type="checkbox" id="rem"${store.get('eb-gh-token')?' checked':''}><label for="rem" style="color:var(--ink)">Remember the token on this computer (leave off on shared computers)</label></span></div></div>
+      <div class="toolbar" style="margin-top:12px"><button class="btn solid" id="cn">Connect</button>${connected?'<button class="btn danger" id="dc">Disconnect</button>':''}</div></div>`;
+      $('#cn').onclick=()=>{gh={owner:$('#o').value.trim(),repo:$('#rp').value.trim(),branch:$('#b').value.trim()||'main',token:$('#t').value.trim()};
+        store.set('eb-gh-owner',gh.owner);store.set('eb-gh-repo',gh.repo);store.set('eb-gh-branch',gh.branch);store.del('eb-gh-token');
+        if($('#rem').checked)store.set('eb-gh-token',gh.token);else store.set('eb-gh-token',gh.token,true);connect()};
+      const dc=$('#dc');if(dc)dc.onclick=()=>{store.del('eb-gh-token');gh.token='';connected=false;role='';setState('','Disconnected');$('#saveBtn').disabled=true;go('connect')};
+    }
+  };
+
+  async function health(){
+    const pages=[['Home page','../index.html'],['Portfolio','../portfolio.html'],['Tech Daily','../news.html'],['Sitemap','../sitemap.xml'],['Content file','../content/site.json']];
+    const out=await Promise.all(pages.map(async([n,u])=>{const t=performance.now();try{const r=await fetch(u,{cache:'no-store'});return [n,r.ok,Math.round(performance.now()-t),r.status]}catch(e){return [n,false,0,'offline']}}));
+    let news='';try{const j=await (await fetch('../news/news.json',{cache:'no-store'})).json();const h=(Date.now()-new Date(j.updated))/36e5;news=`<div class="row"><div><b>Tech Daily edition ${esc(j.edition)}</b><small>Updated ${ago(j.updated)}</small></div>${pill([h<13?'Fresh':'Old',h<13?'on':'wait'])}</div>`}catch(e){}
+    const el=$('#health');if(el)el.innerHTML=out.map(([n,ok,ms,st])=>`<div class="row"><div><b>${n}</b><small>${ok?ms+' ms':'Problem: '+st}</small></div>${pill([ok?'OK':'Down',ok?'on':'bad'])}</div>`).join('')+news;
+  }
+
+  (async()=>{side();if(gh.token&&gh.owner&&gh.repo){await loadReadOnly();go(cur);connect()}else{await loadReadOnly();go(C?cur:'connect')}})();
+})();
+</script>
+</body>
+</html>

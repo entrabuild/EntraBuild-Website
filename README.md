@@ -62,7 +62,14 @@ The admin page is hidden from Google (`noindex`) and cannot change anything with
 
 ## 2b. Super admin
 
-Open **entrabuild.in/superadmin/** (also linked at the bottom of the Master admin sidebar). It uses the same GitHub connection. Only a GitHub account that is an **Admin** of the repository can publish here.
+Open **entrabuild.in/superadmin/** and sign in with your username and password. The console itself lives in `private/superadmin-app.html` and is only sent by the server (`api/sa-app.js`) after a correct login, so nobody can open it without signing in.
+
+Set the logins once in **Vercel → Project → Settings → Environment Variables**, then redeploy:
+
+- `SUPERADMIN_USERS` = `salvin:YourPassword,shalini:HerPassword`
+- `SUPERADMIN_SECRET` = any long random text
+
+Five wrong tries lock that connection out for 15 minutes. A login lasts 8 hours or until the browser is closed. After signing in, it uses the same GitHub connection as the Master admin. Only a GitHub account that is an **Admin** of the repository can publish here.
 
 - **Offer popup**: replaces the old Diwali popup. Write a headline (wrap a word in `*stars*` to make it gold), button text, optional pictures for computer and phone, and start/end dates. It turns itself on and off by date.
 - **Announcement bar**, **Maintenance mode** (admins on their own device and links ending `?preview=1` still see the real site), **Sections** on/off, **Motion** (Full, Soft, Off).

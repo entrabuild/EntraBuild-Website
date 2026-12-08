@@ -74,5 +74,23 @@
         }
       ]
     }
+  ],
+  "functions": {
+    "api/sa-app.js": {
+      "includeFiles": "private/**"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/private/:path*",
+      "destination": "/superadmin/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/superadmin/app",
+      "destination": "/api/sa-app"
+    }
   ]
 }
