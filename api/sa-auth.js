@@ -1,59 +1,37 @@
-// Super Admin login. Users and passwords live only in Vercel environment variables:
-//   SUPERADMIN_USERS   = "salvin:StrongPass1,shalini:StrongPass2"
-//   SUPERADMIN_SECRET  = any long random text (used to sign the login cookie)
-const crypto = require('crypto');
-const COOKIE = 'eb_sa';
-const HOURS = 8;
-const tries = new Map();
+// Super Admin login / logout / "who am I". Settings live only in Vercel environment variables:
+//   SUPERADMIN_USERS  = "salvin:StrongPass1,shalini:StrongPass2"   (owners, always Super admins)
+//   SUPERADMIN_SECRET = any long random text (signs the login cookie)
+// Extra team members are added from the console (Team & roles) and stored in Upstash Redis.
+const A = require('./_lib/auth');
+const db = require('./_lib/db');
+const { body, ip, send } = require('./_lib/http');
+const mem = new Map();
 
-function users() {
-  return String(process.env.SUPERADMIN_USERS || '').split(',').map(s => s.trim()).filter(Boolean).map(s => {
-    const i = s.indexOf(':'); return i > 0 ? [s.slice(0, i).trim().toLowerCase(), s.slice(i + 1)] : null;
-  }).filter(Boolean);
+async function locked(key) {
+  if (db.ready()) { try { const v = await db.cmd('GET', 'lock:' + key); return v ? Number(await db.cmd('TTL', 'lock:' + key)) : 0; } catch (e) {} }
+  const t = mem.get(key); return t && t.until > Date.now() ? Math.ceil((t.until - Date.now()) / 1000) : 0;
 }
-function same(a, b) {
-  const x = crypto.createHash('sha256').update(String(a)).digest(), y = crypto.createHash('sha256').update(String(b)).digest();
-  return crypto.timingSafeEqual(x, y);
-}
-function sign(payload) {
-  const body = Buffer.from(JSON.stringify(payload)).toString('base64url');
-  const mac = crypto.createHmac('sha256', process.env.SUPERADMIN_SECRET).update(body).digest('base64url');
-  return body + '.' + mac;
-}
-function verify(token) {
-  if (!token || !process.env.SUPERADMIN_SECRET) return null;
-  const [body, mac] = String(token).split('.');
-  if (!body || !mac) return null;
-  const good = crypto.createHmac('sha256', process.env.SUPERADMIN_SECRET).update(body).digest('base64url');
-  if (mac.length !== good.length || !crypto.timingSafeEqual(Buffer.from(mac), Buffer.from(good))) return null;
-  try { const p = JSON.parse(Buffer.from(body, 'base64url').toString()); return p.exp > Date.now() && users().some(([u]) => u === p.u) ? p : null; } catch (e) { return null; }
-}
-function readCookie(req) {
-  const m = String(req.headers.cookie || '').match(new RegExp('(?:^|;\\s*)' + COOKIE + '=([^;]+)'));
-  return m ? decodeURIComponent(m[1]) : '';
-}
-function cookie(v, clear) {
-  return `${COOKIE}=${clear ? '' : encodeURIComponent(v)}; Path=/; HttpOnly; Secure; SameSite=Strict${clear ? '; Max-Age=0' : ''}`;
+async function fail(key) {
+  if (db.ready()) {
+    try { const [n] = await db.pipe([['INCR', 'fail:' + key], ['EXPIRE', 'fail:' + key, 900, 'NX']]); if (n >= 5) await db.pipe([['SET', 'lock:' + key, 1, 'EX', 900], ['DEL', 'fail:' + key]]); return; } catch (e) {}
+  }
+  const t = mem.get(key) || { n: 0, until: 0 }; t.n++; if (t.n >= 5) { t.until = Date.now() + 900e3; t.n = 0; } mem.set(key, t);
 }
 
-const handler = async (req, res) => {
-  res.setHeader('Cache-Control', 'no-store');
-  if (!process.env.SUPERADMIN_SECRET || !users().length) return res.status(503).json({ error: 'not-configured' });
-  if (req.method === 'GET') { const p = verify(readCookie(req)); return res.status(p ? 200 : 401).json(p ? { ok: true, user: p.u } : { ok: false }); }
-  if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
-  let body = req.body; if (typeof body === 'string') { try { body = JSON.parse(body); } catch (e) { body = {}; } }
-  body = body || {};
-  if (body.action === 'logout') { res.setHeader('Set-Cookie', cookie('', true)); return res.status(200).json({ ok: true }); }
-  const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || 'x';
-  const t = tries.get(ip) || { n: 0, until: 0 };
-  if (t.until > Date.now()) return res.status(429).json({ error: 'locked', wait: Math.ceil((t.until - Date.now()) / 60000) });
-  const u = String(body.u || '').trim().toLowerCase(), pw = String(body.p || '');
+module.exports = async (req, res) => {
+  if (!A.configured()) return send(res, 503, { error: 'not-configured' });
+  if (req.method === 'GET') { const s = await A.session(req); return send(res, s ? 200 : 401, s ? { ok: true, user: s.u, name: s.name, role: s.role, db: db.ready() } : { ok: false }); }
+  if (req.method !== 'POST') return send(res, 405, { error: 'POST only' });
+  const b = body(req);
+  if (b.action === 'logout') { const s = await A.session(req); if (s) db.log(s.u, 'logout', ''); res.setHeader('Set-Cookie', A.cookie('', true)); return send(res, 200, { ok: true }); }
+  const who = ip(req), key = 'login:' + who;
+  const wait = await locked(key);
+  if (wait) { db.count('sec', 'blocked'); return send(res, 429, { error: 'locked', wait: Math.ceil(wait / 60) }); }
   await new Promise(r => setTimeout(r, 400));
-  const hit = users().find(([name, pass]) => same(name, u) && same(pass, pw));
-  if (!hit) { t.n++; if (t.n >= 5) { t.until = Date.now() + 15 * 60000; t.n = 0; } tries.set(ip, t); return res.status(401).json({ error: 'wrong' }); }
-  tries.delete(ip);
-  res.setHeader('Set-Cookie', cookie(sign({ u: hit[0], exp: Date.now() + HOURS * 3600e3 })));
-  return res.status(200).json({ ok: true, user: hit[0] });
+  const u = await A.check(b.u, b.p);
+  if (!u) { await fail(key); db.count('sec', 'login_fail'); db.log(String(b.u || '').slice(0, 40) || '?', 'login failed', 'from ' + who); return send(res, 401, { error: 'wrong' }); }
+  if (db.ready()) db.cmd('DEL', 'fail:' + key).catch(() => {}); else mem.delete(key);
+  db.count('sec', 'login_ok'); db.log(u.username, 'login', 'role ' + u.role);
+  res.setHeader('Set-Cookie', A.cookie(A.sign({ u: u.username, v: u.v || 0, exp: Date.now() + A.HOURS * 3600e3 })));
+  return send(res, 200, { ok: true, user: u.username, role: u.role });
 };
-handler.verify = verify; handler.readCookie = readCookie;
-module.exports = handler;

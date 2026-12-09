@@ -62,6 +62,12 @@ The admin page is hidden from Google (`noindex`) and cannot change anything with
 
 ## 2b. Super admin
 
+Full setup (database, weekly report, roles): see **ADMIN_SETUP.md**.
+
+New in the console: **Leads** inbox (every form, plan and repeat visit, AI score, notes, call/WhatsApp/email, reply drafts, CSV), **Chats**, **Visitors & security**, **Team & roles** (Super admin / Admin / Viewer), **Approvals**, **Activity log** and **Weekly report**.
+
+New on the website: Plan-your-project builder (homepage), `/plan.html` one-page plan wizard with PDF, site search (Ctrl+K or the search button), the **Aa** reading button (read aloud, bigger text, explain simply), time-of-day greeting, Welcome back card, automatic festival greetings and the pulsing WhatsApp button.
+
 Open **entrabuild.in/superadmin/** and sign in with your username and password. The console itself lives in `private/superadmin-app.html` and is only sent by the server (`api/sa-app.js`) after a correct login, so nobody can open it without signing in.
 
 Set the logins once in **Vercel → Project → Settings → Environment Variables**, then redeploy:

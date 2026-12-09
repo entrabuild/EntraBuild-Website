@@ -106,6 +106,22 @@ aside{padding:20px 14px 18px;gap:2px}
 .backlink{color:var(--teal)!important;margin-bottom:4px}
 .pane{max-width:1240px;width:100%;margin:0 auto;box-sizing:border-box}
 @media (max-width:820px){aside{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:10px}aside .grp,aside .side-foot,aside .brand{display:none}aside .tab{width:auto;flex:none;white-space:nowrap}}
+
+.score{display:inline-grid;place-items:center;min-width:38px;height:38px;border-radius:12px;font:700 14px var(--mono);background:var(--panel2);color:var(--muted)}
+.score.on{background:color-mix(in srgb,var(--teal) 22%,transparent);color:var(--teal)}.score.wait{background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--gold)}
+.lrow:hover,.crow:hover{border-color:var(--gold)}
+pre.msg{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0;font:14px/1.55 var(--sans,inherit);max-height:420px;overflow:auto}
+.bub{max-width:80%;padding:9px 12px;border-radius:14px;margin:6px 0;white-space:pre-wrap;font-size:14px;line-height:1.5}
+.bub.u{margin-left:auto;background:color-mix(in srgb,var(--gold) 18%,var(--panel));border-bottom-right-radius:4px}
+.bub.a{background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:4px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.vbars{display:flex;align-items:flex-end;gap:4px;height:170px;padding-top:8px}
+.vbar{flex:1;height:100%;position:relative;display:flex;align-items:flex-end;justify-content:center}
+.vbar i,.vbar em{position:absolute;bottom:18px;width:70%;border-radius:4px 4px 0 0}
+.vbar i{background:color-mix(in srgb,var(--gold) 35%,transparent)}.vbar em{width:40%;background:var(--teal)}
+.vbar span{font:10.5px var(--mono);color:var(--muted)}
+.key{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px;vertical-align:-1px}.key.v{background:color-mix(in srgb,var(--gold) 45%,transparent)}.key.u{background:var(--teal)}
+.big select{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:var(--ink)}
 </style>
 <style>
 /* Super admin additions */
@@ -173,11 +189,11 @@ aside{padding:20px 14px 18px;gap:2px}
   const r=document.documentElement;const th=store.get('eb-theme',1);if(th)r.dataset.theme=th;
   $('#themeBtn').onclick=()=>{const d=r.dataset.theme==='dark';r.dataset.theme=d?'light':'dark';store.set('eb-theme',r.dataset.theme,1)};
 
-  const SECTIONS=[['work','Industries & projects'],['portfolio','Portfolio strip'],['process','How we build'],['pricing','Packages & pricing'],['voxrel','Voxrel'],['team','Team'],['notes','Studio notes'],['careers','Careers'],['faq','FAQ'],['contact','Contact']];
+  const SECTIONS=[['builder','Plan-your-project builder'],['work','Industries & projects'],['portfolio','Portfolio strip'],['process','How we build'],['pricing','Packages & pricing'],['voxrel','Voxrel'],['team','Team'],['notes','Studio notes'],['careers','Careers'],['faq','FAQ'],['contact','Contact']];
   const DEFAULTS={offer:{enabled:false,id:'offer-1',badge:'',title:'',text:'',cta:'Grab this offer',link:'',waText:'',image:'',imageMobile:'',imageOnly:false,start:'',end:'',frequency:'session',delay:2,pages:'all'},
     banner:{enabled:false,text:'',link:'',linkText:'Know more',tone:'gold',start:'',end:''},
     maintenance:{enabled:false,title:'We are upgrading the website',text:'We will be back very soon. For anything urgent, message us on WhatsApp.'},
-    sections:Object.fromEntries(SECTIONS.map(s=>[s[0],true])),motion:'full',
+    sections:Object.fromEntries(SECTIONS.map(s=>[s[0],true])),motion:'full',festivals:true,
     admins:[{name:'Salvin Jones',role:'Founder & Director',access:'Super admin'},{name:'Shalini L',role:'CEO & Managing Director',access:'Super admin'},{name:'Balamurugan',role:'Deep ASI Developer',access:'Editor'}]};
 
   let C=null,sha=null,dirty=false,teamDirty=false,connected=false,role='',login='';
@@ -185,8 +201,8 @@ aside{padding:20px 14px 18px;gap:2px}
   const ctl=()=>C.control;
   function fill(){C.control=C.control||{};for(const k in DEFAULTS){if(C.control[k]==null)C.control[k]=JSON.parse(JSON.stringify(DEFAULTS[k]));else if(typeof DEFAULTS[k]==='object'&&!Array.isArray(DEFAULTS[k]))C.control[k]={...DEFAULTS[k],...C.control[k]}}}
   function setState(kind,text){const s=$('#state');s.className='state '+kind;s.querySelector('span').textContent=text}
-  function markDirty(){dirty=true;setState('dirty','Unsaved changes');$('#saveBtn').disabled=!(connected&&canSave())}
-  const canSave=()=>role==='Super admin';
+  function markDirty(){dirty=true;setState('dirty','Unsaved changes');$('#saveBtn').disabled=rank===2?false:!(connected&&canSave())}
+  const canSave=()=>role==='Super admin'&&rank>=3;
   addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
 
   /* GitHub */
@@ -209,9 +225,10 @@ aside{padding:20px 14px 18px;gap:2px}
       go(cur==='connect'?'overview':cur);
     }catch(e){connected=false;setState('err','Could not connect');toast('Connection failed: '+e.message,7000);go('connect')}
   }
-  async function loadReadOnly(){try{const a=await fetch('../content/site.json',{cache:'no-cache'});if(!a.ok)throw 0;C=await a.json();fill();setState('','Live settings (read-only) · connect to edit')}catch(e){C=null}}
+  async function loadReadOnly(){try{const a=await fetch('../content/site.json',{cache:'no-cache'});if(!a.ok)throw 0;C=await a.json();fill();ORIG=JSON.stringify(C.control);setState('',rank===2?'Your changes are sent for approval':rank===1?'View only':'Live settings (read-only) · connect to edit')}catch(e){C=null}}
   async function save(){
-    if(!connected)return go('connect');if(!canSave())return toast('Only a Super admin can publish.');
+    if(rank===2)return submitApproval();
+    if(!connected){go('connect');return false}if(!canSave()){toast('Only a Super admin can publish.');return false}
     const btn=$('#saveBtn');btn.disabled=true;btn.textContent='Saving…';
     try{
       // merge only our block into the newest file, so Master admin edits are never lost
@@ -219,8 +236,17 @@ aside{padding:20px 14px 18px;gap:2px}
       if(teamDirty){const keep=(L.team||[]).filter(m=>m.locked);L.team=[...keep,...C.team.filter(m=>!m.locked)]}L.updated=new Date().toISOString();
       const j=await writeFile('content/site.json',JSON.stringify(L,null,2)+'\n',latest.sha,'Update site controls from Super admin');
       C=L;fill();sha=j.content.sha;dirty=false;teamDirty=false;setState('ok','Saved · live in about a minute');toast('Published. The live site picks it up in about a minute.',6000);
-    }catch(e){setState('err','Save failed');toast('Save failed: '+e.message,8000);btn.disabled=false}
-    btn.textContent='Save & publish';
+    }catch(e){setState('err','Save failed');toast('Save failed: '+e.message,8000);btn.disabled=false;btn.textContent='Save & publish';return false}
+    btn.textContent='Save & publish';return true;
+  }
+  let ORIG='';
+  async function submitApproval(){
+    if(!dirty)return;const o=ORIG?JSON.parse(ORIG):{},names={offer:'Offer popup',banner:'Announcement bar',maintenance:'Maintenance',sections:'Sections',motion:'Motion',admins:'Leadership list'};
+    const parts=Object.keys(C.control).filter(k=>JSON.stringify(C.control[k])!==JSON.stringify(o[k])).map(k=>names[k]||k);if(teamDirty)parts.push('Team members');
+    const payload={control:C.control};if(teamDirty)payload.team=C.team.filter(m=>!m.locked);
+    const btn=$('#saveBtn');btn.disabled=true;
+    try{await sa('appr.submit',{title:(parts.join(', ')||'Website change'),payload});dirty=false;teamDirty=false;toast('Sent to a Super admin for approval. You can follow it under Approvals.',6000);await loadReadOnly();go(cur)}catch(e){toast(e.message,6000);btn.disabled=false}
+    return false;
   }
   $('#saveBtn').onclick=save;
   async function uploadImage(file,base,folder='offers'){
@@ -243,12 +269,19 @@ aside{padding:20px 14px 18px;gap:2px}
   const pill=([t,k])=>`<span class="pill ${k}"><i></i>${esc(t)}</span>`;
 
   /* layout */
-  const TABS=[['overview','Overview'],['team','Team members'],['offer','Offer popup'],['banner','Announcement bar'],['sections','Sections'],['motion','Motion'],['maintenance','Maintenance'],['access','Team & access'],['activity','Activity & jobs'],['backup','Backup'],['connect','Connect']];
+  const ME=window.EB_ME||{u:window.EB_SA_USER||'',role:'superadmin',db:true};const RK={viewer:1,admin:2,superadmin:3};const rank=RK[ME.role]||3;const ROLE_NAME={viewer:'Viewer',admin:'Admin',superadmin:'Super admin'}[ME.role]||'Super admin';
+  const STAT=['new','contacted','proposal','won','lost','spam'];
+  const ALL=[['overview','Overview',1],['leads','Leads',1],['chats','Chats',1],['visitors','Visitors & security',1],['team','Team members',2],['offer','Offer popup',2],['banner','Announcement bar',2],['sections','Sections',2],['motion','Motion',2],['maintenance','Maintenance',2],['approvals','Approvals',2],['access','Team & roles',3],['activity','Activity log',3],['report','Weekly report',3],['jobs','Jobs & changes',3],['backup','Backup',3],['connect','Connect GitHub',3]];
+  const TABS=ALL.filter(t=>t[2]<=rank).map(t=>[t[0],t[1]]);
+  const NOC=new Set(['leads','chats','visitors','approvals','access','activity','report','connect']);
+  const deb=(f,ms)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>f(...a),ms)}};
+  async function sa(a,data,params){const qs=new URLSearchParams({a,...(params||{})}).toString();const r=await fetch('/api/admin?'+qs,data?{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({a,...data})}:{credentials:'same-origin'});const j=await r.json().catch(()=>({}));if(r.status===401){location.href='/superadmin/';throw new Error('Please sign in again.')}if(!r.ok)throw new Error(j.error==='db-not-configured'?'The database is not connected yet.':(j.error||('Error '+r.status)));return j}
+  function dbGate(p){if(ME.db)return true;p.innerHTML=`<div class="card"><h2>Connect the free database first</h2><p class="muted">Leads, chats, visitor numbers, team roles, approvals and the activity log are stored in a free Upstash Redis database.</p><pre class="msg">1. vercel.com → your EntraBuild project → Storage\n2. Create Database → Upstash for Redis → Free → Create\n3. Connect to project (it adds KV_REST_API_URL and KV_REST_API_TOKEN)\n4. Deployments → ⋯ → Redeploy</pre></div>`;return false}
   let cur=(location.hash||'#overview').slice(1);if(!TABS.find(t=>t[0]===cur))cur='overview';
-  const ICON={"dashboard": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/></svg>", "overview": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/></svg>", "projects": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 7h18v13H3z\"/><path d=\"M8 7V4h8v3\"/></svg>", "industries": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 21V10l6 4V10l6 4V4l6 3v14z\"/></svg>", "portfolio": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"2\"/><path d=\"M21 16l-5-5-9 9\"/></svg>", "posts": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h12v16H6a2 2 0 0 1-2-2z\"/><path d=\"M16 8h4v10a2 2 0 0 1-2 2\"/><path d=\"M8 8h4M8 12h4M8 16h4\"/></svg>", "feeds": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 11a9 9 0 0 1 9 9\"/><path d=\"M4 4a16 16 0 0 1 16 16\"/><circle cx=\"5\" cy=\"19\" r=\"1.5\"/></svg>", "team": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M16 14.5a5 5 0 0 1 5.5 5.5\"/></svg>", "notes": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 3h10l4 4v14H5z\"/><path d=\"M14 3v5h5M8 13h8M8 17h6\"/></svg>", "clients": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>", "faq": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01\"/></svg>", "settings": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14.9H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 4.1V4a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.3 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z\"/></svg>", "connect": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/></svg>", "offer": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 12v9H4v-9\"/><path d=\"M2 7h20v5H2z\"/><path d=\"M12 21V7M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z\"/></svg>", "banner": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 11l15-6v14L3 13z\"/><path d=\"M7 13v5a2 2 0 0 0 4 0v-3.5\"/></svg>", "sections": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/></svg>", "motion": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12c3-6 6-6 9 0s6 6 9 0\"/></svg>", "maintenance": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/></svg>", "access": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/></svg>", "activity": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h4l3 8 4-16 3 8h4\"/></svg>", "backup": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v12M7 10l5 5 5-5\"/><path d=\"M4 17v3h16v-3\"/></svg>"};
-  const GRP={"overview": "Home", "offer": "Website", "access": "Control"};
+  const ICON={"dashboard": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/></svg>", "overview": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/></svg>", "projects": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 7h18v13H3z\"/><path d=\"M8 7V4h8v3\"/></svg>", "industries": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 21V10l6 4V10l6 4V4l6 3v14z\"/></svg>", "portfolio": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"2\"/><path d=\"M21 16l-5-5-9 9\"/></svg>", "posts": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h12v16H6a2 2 0 0 1-2-2z\"/><path d=\"M16 8h4v10a2 2 0 0 1-2 2\"/><path d=\"M8 8h4M8 12h4M8 16h4\"/></svg>", "feeds": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 11a9 9 0 0 1 9 9\"/><path d=\"M4 4a16 16 0 0 1 16 16\"/><circle cx=\"5\" cy=\"19\" r=\"1.5\"/></svg>", "team": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M16 14.5a5 5 0 0 1 5.5 5.5\"/></svg>", "notes": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 3h10l4 4v14H5z\"/><path d=\"M14 3v5h5M8 13h8M8 17h6\"/></svg>", "clients": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>", "faq": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01\"/></svg>", "settings": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14.9H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 4.1V4a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.3 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z\"/></svg>", "connect": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/></svg>", "offer": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 12v9H4v-9\"/><path d=\"M2 7h20v5H2z\"/><path d=\"M12 21V7M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z\"/></svg>", "banner": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 11l15-6v14L3 13z\"/><path d=\"M7 13v5a2 2 0 0 0 4 0v-3.5\"/></svg>", "sections": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/></svg>", "motion": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12c3-6 6-6 9 0s6 6 9 0\"/></svg>", "maintenance": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/></svg>", "access": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/></svg>", "activity": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h4l3 8 4-16 3 8h4\"/></svg>", "backup": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v12M7 10l5 5 5-5\"/><path d=\"M4 17v3h16v-3\"/></svg>", "leads": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 7l9 6 9-6\"/><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/></svg>", "chats": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>", "visitors": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>", "approvals": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 12l2 2 4-4\"/><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/></svg>", "report": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><path d=\"M8 15v2M12 11v6M16 8v9\"/></svg>", "jobs": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>"};
+  const GRP={"overview": "Home", "team": "Website", "approvals": "Control"};
   function side(){
-    $('#side').innerHTML=`<div class="brand"><b aria-hidden="true"></b><div>EntraBuild<small>Super admin</small></div></div>`+
+    $('#side').innerHTML=`<div class="brand"><b aria-hidden="true"></b><div>EntraBuild<small>${ROLE_NAME}</small></div></div>`+
       `<a class="tab backlink" href="../index.html">← Back to website</a>`+
       TABS.map(([id,n])=>(GRP[id]?`<div class="grp">${GRP[id]}</div>`:'')+`<button class="tab" data-t="${id}" ${cur===id?'aria-current="page"':''}><i class="ic">${ICON[id]||''}</i>${n}<span>${C&&id==='offer'&&ctl().offer.enabled?'●':''}${C&&id==='maintenance'&&ctl().maintenance.enabled?'●':''}</span></button>`).join('')+
       `<div class="side-foot">${window.EB_SA_USER?`<span>Signed in: <b style="color:var(--ink)">${esc(window.EB_SA_USER)}</b></span><a href="#" id="logout" style="color:var(--red)">Log out</a>`:''}<a href="../admin/">Master admin (content) →</a><a href="../index.html" target="_blank" rel="noopener">Open website ↗</a>${gh.owner&&gh.repo?`<a href="https://github.com/${esc(gh.owner)}/${esc(gh.repo)}/actions" target="_blank" rel="noopener">GitHub Actions ↗</a>`:''}</div>`;
@@ -258,11 +291,140 @@ aside{padding:20px 14px 18px;gap:2px}
   addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==cur&&TABS.find(t=>t[0]===h))go(h)});
 
   function go(id){cur=id;try{history.replaceState(null,'','#'+id)}catch(e){};side();$('#title').textContent=TABS.find(t=>t[0]===id)[1];const p=$('#pane');p.innerHTML='';
-    if(!C&&id!=='connect'){p.innerHTML=`<div class="lock"><span class="crown">♛</span><h2 style="margin:0">Super admin</h2><p class="muted">Connect with a GitHub token that has <b>admin</b> rights on the website repository. Only repository admins can publish from here.</p><button class="btn solid" data-go="connect">Connect to GitHub</button></div>`;return}
+    if(!C&&!NOC.has(id)){p.innerHTML=`<div class="lock"><span class="crown">♛</span><h2 style="margin:0">Super admin</h2><p class="muted">Connect with a GitHub token that has <b>admin</b> rights on the website repository. Only repository admins can publish from here.</p><button class="btn solid" data-go="connect">Connect to GitHub</button></div>`;return}
     VIEWS[id](p);
   }
 
   const VIEWS={
+    leads(p){
+      if(!dbGate(p))return;
+      let st='open',q='',open=null,items=[];
+      const SC=s=>s>=70?'on':s>=45?'wait':'';
+      const draw=()=>{
+        p.innerHTML=`<div class="card"><div class="toolbar"><input id="lq" placeholder="Search name, phone, company, message…" value="${esc(q)}" style="flex:1;min-width:220px">
+          <select id="ls" aria-label="Status">${[['open','Open (not won/lost)'],['','All except spam'],['new','New'],['contacted','Contacted'],['proposal','Proposal sent'],['won','Won'],['lost','Lost'],['spam','Spam']].map(([v,t])=>`<option value="${v}"${st===v?' selected':''}>${t}</option>`).join('')}</select>
+          ${rank>=2?`<a class="btn" href="/api/admin?a=leads.csv&status=${encodeURIComponent(st)}&q=${encodeURIComponent(q)}">Export CSV</a>`:''}</div></div>
+          <div class="rows" id="ll">${items.length?items.map(l=>`<button class="row lrow" data-id="${esc(l.id)}" style="text-align:left;cursor:pointer;font:inherit;color:inherit;grid-template-columns:auto minmax(0,1fr) auto">
+            <span class="score ${SC(l.score)}" title="${esc(l.scoreReason||'')}">${l.score??'–'}</span>
+            <div><b>${esc(l.name||l.phone||l.email||'No name')}</b>${l.company?` <span class="muted">· ${esc(l.company)}</span>`:''}<small>${esc(l.service||l.subject||l.source)} · ${esc((l.message||'').slice(0,110))}</small></div>
+            <div class="acts">${l.repeat>1?`<span class="tagp">×${l.repeat}</span>`:''}<span class="tagp">${esc(l.source)}</span>${pill([l.status,l.status==='new'?'wait':l.status==='won'?'on':l.status==='lost'||l.status==='spam'?'bad':''])}<small style="min-width:70px;text-align:right">${ago(l.updatedAt||l.createdAt)}</small></div></button>`+(open&&open.id===l.id?detail(open):'')).join(''):'<div class="card"><p class="muted" style="margin:0">No enquiries here yet. New website enquiries, plan requests and repeat visits land here automatically.</p></div>'}</div>`;
+        $('#lq').oninput=deb(()=>{q=$('#lq').value;load()},350);$('#ls').onchange=()=>{st=$('#ls').value;load()};
+        p.querySelectorAll('.lrow').forEach(b=>b.onclick=()=>{const l=items.find(x=>x.id===b.dataset.id);open=open&&open.id===l.id?null:l;draw();if(open)setTimeout(()=>{const d=$('#ld');d&&d.scrollIntoView({block:'nearest',behavior:'smooth'})},30)});
+        if(open)wire();
+      };
+      const detail=l=>{const ph=(l.phone||'').replace(/\D/g,''),wa=ph.length===10?'91'+ph:ph;
+        return `<div class="editor" id="ld"><div class="toolbar" style="margin-bottom:12px">${l.phone?`<a class="btn sm" href="tel:${esc(l.phone)}">📞 Call</a><a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/${wa}">WhatsApp</a>`:''}${l.email?`<a class="btn sm" href="mailto:${esc(l.email)}">Email</a>`:''}
+          <span class="muted" style="margin-left:auto;font-size:13px">${new Date(l.createdAt).toLocaleString('en-IN')} · ${esc(l.page||'')}</span></div>
+          <div class="form" style="margin-bottom:12px">${[['Name',l.name],['Phone',l.phone],['Email',l.email],['Company',l.company],['Need',l.service],['Budget',l.budget],['Language',l.lang],['Score',(l.score??'–')+' · '+(l.scoreReason||'')+(l.scoreAI?' (AI)':'')]].filter(x=>x[1]).map(([k,v])=>`<div class="f"><label>${k}</label><div>${esc(v)}</div></div>`).join('')}
+          ${Object.entries(l.extra||{}).map(([k,v])=>`<div class="f"><label>${esc(k)}</label><div>${esc(v)}</div></div>`).join('')}</div>
+          ${l.message?`<div class="f wide"><label>Message</label><pre class="msg">${esc(l.message)}</pre></div>`:''}
+          ${l.spamWhy?`<p class="note">Marked as spam: ${esc(l.spamWhy)}</p>`:''}
+          <h3 style="font-size:14px;margin:14px 0 6px">Notes</h3><div class="rows">${(l.notes||[]).map(n=>`<div class="row" style="grid-template-columns:1fr"><div>${esc(n.text)}<small>${esc(n.by)} · ${ago(n.at)}</small></div></div>`).join('')||'<p class="muted" style="margin:0">No notes yet.</p>'}</div>
+          ${rank>=2?`<div class="toolbar" style="margin-top:12px"><select id="dst" aria-label="Status">${STAT.map(s=>`<option${s===l.status?' selected':''}>${s}</option>`).join('')}</select>
+            <input id="dow" placeholder="Owner (e.g. shalini)" value="${esc(l.owner||'')}" style="width:160px">
+            <input id="dno" placeholder="Add a note…" style="flex:1;min-width:200px"><button class="btn solid sm" id="dsv">Save</button></div>
+            <div class="toolbar" style="margin-top:10px"><button class="btn sm" id="dre">✍ Draft email reply</button><button class="btn sm" id="drw">✍ Draft WhatsApp reply</button>${rank>=3?`<button class="btn sm danger" id="ddl" style="margin-left:auto">Delete</button>`:''}</div><div id="ddraft"></div>`:''}</div>`};
+      const wire=()=>{const l=open;const sv=$('#dsv');if(!sv)return;
+        sv.onclick=async()=>{try{const r=await sa('lead.update',{id:l.id,status:$('#dst').value,owner:$('#dow').value,note:$('#dno').value.trim()});Object.assign(l,r.lead);const i=items.findIndex(x=>x.id===l.id);if(i>-1)items[i]=r.lead;open=r.lead;toast('Saved.');draw()}catch(e){toast(e.message)}};
+        const dr=async ch=>{$('#ddraft').innerHTML='<p class="muted">Writing…</p>';try{const r=await sa('lead.draft',{id:l.id,channel:ch});const t=r.text;const ph=(l.phone||'').replace(/\D/g,''),wa=ph.length===10?'91'+ph:ph;
+          const subj=(t.match(/^Subject:\s*(.+)$/m)||[])[1]||'Your enquiry',bodyT=t.replace(/^Subject:.*\n+/,'');
+          $('#ddraft').innerHTML=`<div class="f wide" style="margin-top:10px"><label>Draft (edit before sending)</label><textarea id="dtx" rows="8">${esc(t)}</textarea></div><div class="toolbar" style="margin-top:8px"><button class="btn sm" id="dcp">Copy</button>${ch==='whatsapp'&&wa?`<a class="btn sm solid" target="_blank" rel="noopener" id="dgo" href="#">Open in WhatsApp</a>`:''}${ch==='email'&&l.email?`<a class="btn sm solid" id="dgo" href="#">Open in email</a>`:''}</div>`;
+          $('#dcp').onclick=()=>{navigator.clipboard.writeText($('#dtx').value).then(()=>toast('Copied.'))};
+          const go_=$('#dgo');if(go_)go_.onclick=()=>{const v=$('#dtx').value;go_.href=ch==='whatsapp'?`https://wa.me/${wa}?text=${encodeURIComponent(v)}`:`mailto:${l.email}?subject=${encodeURIComponent((v.match(/^Subject:\s*(.+)$/m)||[])[1]||subj)}&body=${encodeURIComponent(v.replace(/^Subject:.*\n+/,''))}`};
+        }catch(e){$('#ddraft').innerHTML='';toast(e.message)}};
+        $('#dre').onclick=()=>dr('email');$('#drw').onclick=()=>dr('whatsapp');
+        const dl=$('#ddl');if(dl)dl.onclick=async()=>{if(!dl.dataset.sure){dl.dataset.sure=1;dl.textContent='Sure? Click again';return}try{await sa('lead.delete',{id:l.id});items=items.filter(x=>x.id!==l.id);open=null;toast('Deleted.');draw()}catch(e){toast(e.message)}};
+      };
+      const load=async()=>{try{const r=await sa('leads',null,{status:st,q});items=r.leads;if(open)open=items.find(x=>x.id===open.id)||null;draw()}catch(e){p.innerHTML=`<div class="card"><p class="muted">${esc(e.message)}</p></div>`}};
+      p.innerHTML='<p class="muted">Loading enquiries…</p>';load();
+    },
+    chats(p){
+      if(!dbGate(p))return;
+      let items=[],open=null;
+      const draw=()=>{p.innerHTML=`<div class="card"><h2>Chatbot conversations</h2><p class="muted" style="margin:0">Every conversation with "Build", the website assistant. Kept for 6 months.</p></div>
+        <div class="rows">${items.map(c=>`<button class="row crow" data-id="${esc(c.sid)}" style="text-align:left;cursor:pointer;font:inherit;color:inherit"><div><b>${esc(c.first.slice(0,120)||'(no question)')}</b><small>${c.count} messages · ${esc(c.page||'')} · ${esc(c.lang||'')}</small></div><small>${ago(c.updated)}</small></button>`+(open&&open.sid===c.sid?`<div class="editor">${(open.messages||[]).map(m=>`<div class="bub ${m.role==='user'?'u':'a'}">${esc(m.content)}</div>`).join('')}${rank>=3?`<div class="toolbar" style="margin-top:10px"><button class="btn sm danger" id="cdl">Delete conversation</button></div>`:''}</div>`:'')).join('')||'<div class="card"><p class="muted" style="margin:0">No conversations yet.</p></div>'}</div>`;
+        p.querySelectorAll('.crow').forEach(b=>b.onclick=async()=>{if(open&&open.sid===b.dataset.id){open=null;return draw()}try{open=(await sa('chat',null,{id:b.dataset.id})).chat;draw()}catch(e){toast(e.message)}});
+        const d=$('#cdl');if(d)d.onclick=async()=>{if(!d.dataset.sure){d.dataset.sure=1;d.textContent='Sure? Click again';return}await sa('chat.delete',{id:open.sid});items=items.filter(c=>c.sid!==open.sid);open=null;draw()}};
+      p.innerHTML='<p class="muted">Loading…</p>';sa('chats').then(r=>{items=r.chats;draw()}).catch(e=>p.innerHTML=`<div class="card"><p class="muted">${esc(e.message)}</p></div>`);
+    },
+    visitors(p){
+      if(!dbGate(p))return;
+      let days=14;
+      const sum=(s,f)=>s.reduce((a,d)=>a+(f(d)||0),0);
+      const load=async()=>{p.innerHTML='<p class="muted">Loading…</p>';let r;try{r=await sa('stats',null,{days})}catch(e){p.innerHTML=`<div class="card"><p class="muted">${esc(e.message)}</p></div>`;return}
+        const s=r.series,t=s[s.length-1]||{},max=Math.max(1,...s.map(d=>d.views)),w7=s.slice(-7);
+        p.innerHTML=`<div class="card big"><h2>Visitors & security</h2><select id="vd" aria-label="Period">${[7,14,30,90].map(n=>`<option value="${n}"${n===days?' selected':''}>Last ${n} days</option>`).join('')}</select></div>
+        <div class="grid4"><div class="card stat"><b>${t.visitors||0}</b><span>Visitors today</span></div><div class="card stat"><b>${t.views||0}</b><span>Page views today</span></div><div class="card stat"><b>${sum(w7,d=>d.leads)}</b><span>Enquiries, last 7 days</span></div><div class="card stat"><b>${sum(s,d=>d.visitors)}</b><span>Visitors, ${days} days</span></div></div>
+        <div class="card"><h2>Daily visits</h2><div class="vbars">${s.map(d=>`<div class="vbar" title="${d.day}: ${d.visitors} visitors, ${d.views} views"><i style="height:${Math.round(d.views/max*100)}%"></i><em style="height:${Math.round(d.visitors/max*100)}%"></em><span>${d.day.slice(8)}</span></div>`).join('')}</div><p class="muted" style="margin:8px 0 0;font-size:13px"><span class="key v"></span> page views <span class="key u"></span> visitors (each person counted once a day, without storing who they are)</p></div>
+        <div class="grid2"><div class="card"><h2>Top pages today</h2><div class="rows">${r.topPages.map(([k,v])=>`<div class="row"><div>${esc(k)}</div><b>${v}</b></div>`).join('')||'<p class="muted" style="margin:0">No visits yet today.</p>'}</div></div>
+        <div class="card"><h2>Where visitors came from today</h2><div class="rows">${r.topRefs.map(([k,v])=>`<div class="row"><div>${esc(k)}</div><b>${v}</b></div>`).join('')||'<p class="muted" style="margin:0">Direct visits only so far.</p>'}</div></div></div>
+        <div class="grid2"><div class="card"><h2>Security, last ${days} days</h2><div class="rows">${[['Successful admin logins',d=>d.sec.login_ok],['Wrong passwords',d=>d.sec.login_fail],['Logins blocked (5 wrong tries)',d=>d.sec.blocked],['Form floods stopped',d=>d.sec.rate_limited],['Spam enquiries caught',d=>d.spam]].map(([k,f])=>{const n=sum(s,f);return `<div class="row"><div>${k}</div>${pill([String(n),k.startsWith('Successful')?'on':n?'bad':'on'])}</div>`}).join('')}</div></div>
+        <div class="card"><h2>Server & API usage, last ${days} days</h2><div class="rows">${[['Chatbot answers','chat'],['Form enquiries','lead'],['Project plans written','plan'],['"Explain simply" uses','simple'],['Visit counts','visit']].map(([k,f])=>`<div class="row"><div>${k}</div><b>${sum(s,d=>d.api[f])}</b></div>`).join('')}</div><p class="muted" style="margin:10px 0 0;font-size:13px">Stored: ${r.totals.leads} enquiries · ${r.totals.chats} chats. Free Upstash plan allows about 500,000 database commands a month.</p></div></div>`;
+        $('#vd').onchange=()=>{days=+$('#vd').value;load()}};
+      load();
+    },
+    approvals(p){
+      if(!dbGate(p))return;
+      const mine=rank<3;
+      const load=async()=>{p.innerHTML='<p class="muted">Loading…</p>';let items;try{items=(await sa(mine?'appr.mine':'appr.list')).items}catch(e){p.innerHTML=`<div class="card"><p class="muted">${esc(e.message)}</p></div>`;return}
+        const pend=items.filter(a=>a.status==='pending'),done=items.filter(a=>a.status!=='pending').slice(0,30);
+        const summary=a=>{if(!a.payload||!C)return '';const out=[];const pc=a.payload.control||{};for(const k of Object.keys(pc))if(JSON.stringify(pc[k])!==JSON.stringify((C.control||{})[k]))out.push({offer:'Offer popup',banner:'Announcement bar',maintenance:'Maintenance',sections:'Sections',motion:'Motion',admins:'Leadership list'}[k]||k);
+          if(a.payload.team){const now=(C.team||[]).filter(m=>!m.locked).map(m=>m.n),nw=a.payload.team.map(m=>m.n);const add=nw.filter(n=>!now.includes(n)),rem=now.filter(n=>!nw.includes(n));if(add.length)out.push('Add: '+add.join(', '));if(rem.length)out.push('Remove: '+rem.join(', '));if(!add.length&&!rem.length)out.push('Team member details')}
+          return out.length?out.join(' · '):'No difference from the live site any more'};
+        p.innerHTML=`<div class="card"><h2>${mine?'My change requests':'Changes waiting for approval'}</h2><p class="muted" style="margin:0">${mine?'Changes you send from the Website tabs wait here until a Super admin approves them.':'Admins and editors can\'t publish on their own. Check each change, then approve it (it goes live in about a minute) or send it back.'}</p></div>
+        <div class="rows">${pend.map(a=>`<div class="row" style="grid-template-columns:1fr"><div><b>${esc(a.title)}</b> ${pill(['waiting','wait'])}<small>from ${esc(a.by)} · ${ago(a.at)}${a.note?' · '+esc(a.note):''}</small>${!mine?`<p style="margin:8px 0">${esc(summary(a))}</p><div class="toolbar"><button class="btn solid sm" data-ok="${esc(a.id)}">Approve & publish</button><input data-why="${esc(a.id)}" placeholder="Reason (if sending back)" style="flex:1;min-width:180px"><button class="btn sm danger" data-no="${esc(a.id)}">Send back</button></div>`:''}</div></div>`).join('')||'<div class="card"><p class="muted" style="margin:0">Nothing is waiting. 👍</p></div>'}</div>
+        ${done.length?`<div class="card"><h2>Recent decisions</h2><div class="rows">${done.map(a=>`<div class="row"><div><b>${esc(a.title)}</b><small>from ${esc(a.by)} · ${a.status} by ${esc(a.decidedBy||'')} ${a.decidedAt?ago(a.decidedAt):''}${a.reply?' · '+esc(a.reply):''}</small></div>${pill([a.status,a.status==='approved'?'on':'bad'])}</div>`).join('')}</div></div>`:''}`;
+        p.querySelectorAll('[data-ok]').forEach(b=>b.onclick=async()=>{const a=items.find(x=>x.id===b.dataset.ok);if(!connected||!canSave())return toast('Connect GitHub (Connect tab) first, so the change can be published.',6000);
+          if(dirty)return toast('Save or reload your own unsaved changes first.');
+          b.disabled=true;b.textContent='Publishing…';
+          if(a.payload.control)C.control=JSON.parse(JSON.stringify(a.payload.control));if(a.payload.team){C.team=[...(C.team||[]).filter(m=>m.locked),...a.payload.team.map(m=>{const x={...m};delete x.locked;x.lead=false;return x})];teamDirty=true}fill();
+          const ok=await save();if(!ok){b.disabled=false;b.textContent='Approve & publish';return}
+          await sa('appr.decide',{id:a.id,decision:'approve'});toast('Approved and published.');load()});
+        p.querySelectorAll('[data-no]').forEach(b=>b.onclick=async()=>{const why=(p.querySelector(`[data-why="${b.dataset.no}"]`)||{}).value||'';await sa('appr.decide',{id:b.dataset.no,decision:'reject',reply:why});toast('Sent back.');load()})};
+      load();
+    },
+    access(p){
+      if(!dbGate(p))return;
+      const RL={superadmin:'Super admin',admin:'Admin',viewer:'Viewer'};
+      const load=async()=>{let r;try{r=await sa('users')}catch(e){p.innerHTML=`<div class="card"><p class="muted">${esc(e.message)}</p></div>`;return}
+        p.innerHTML=`<div class="card"><h2>Who can do what</h2><div class="rows">
+          <div class="row"><div><b>Super admin</b><small>Everything: publish, approve changes, team & roles, delete, activity log, weekly report</small></div></div>
+          <div class="row"><div><b>Admin</b><small>Leads and chats: change status, owner, notes, reply drafts, CSV export. Website changes are sent for approval.</small></div></div>
+          <div class="row"><div><b>Viewer</b><small>Can only look at leads, chats and visitor numbers</small></div></div></div></div>
+        <div class="card"><h2>Owners 🔒</h2><div class="rows">${r.owners.map(o=>`<div class="row"><div><b>${esc(o.username)}</b> <span class="tagp">🔒 Owner</span><small>Super admin · set in Vercel (SUPERADMIN_USERS), can't be removed here</small></div></div>`).join('')}</div></div>
+        <div class="card"><h2>Team members</h2><div class="rows">${r.users.map(u=>`<div class="row"><div><b>${esc(u.name||u.username)}</b> <span class="muted">@${esc(u.username)}</span>${u.active?'':' '+pill(['switched off','bad'])}<small>${RL[u.role]} · added by ${esc(u.createdBy||'')} ${u.createdAt?ago(u.createdAt):''}</small></div>
+          <div class="acts"><select data-r="${esc(u.username)}" aria-label="Role for ${esc(u.username)}">${Object.entries(RL).map(([k,v])=>`<option value="${k}"${u.role===k?' selected':''}>${v}</option>`).join('')}</select>
+          <button class="btn sm" data-t="${esc(u.username)}" data-on="${u.active?1:0}">${u.active?'Switch off':'Switch on'}</button><button class="btn sm" data-pw="${esc(u.username)}">New password</button><button class="btn sm danger" data-del="${esc(u.username)}">Remove</button></div></div>`).join('')||'<p class="muted" style="margin:0">No extra members yet.</p>'}</div></div>
+        <div class="card"><h2>Add a member</h2><div class="form"><div class="f"><label for="nu">Username</label><input id="nu" placeholder="balamurugan" autocomplete="off"></div><div class="f"><label for="nn">Full name</label><input id="nn"></div>
+          <div class="f"><label for="nr">Role</label><select id="nr"><option value="admin">Admin</option><option value="viewer">Viewer</option><option value="superadmin">Super admin</option></select></div><div class="f"><label for="np">Password (10+ characters, letters and numbers)</label><input id="np" type="text" autocomplete="new-password"></div></div>
+          <div class="toolbar" style="margin-top:12px"><button class="btn solid" id="nadd">Add member</button><span class="muted" style="font-size:13px">Share the username and password with them privately. They sign in at /superadmin/.</span></div></div>`;
+        const find=n=>r.users.find(u=>u.username===n);
+        const save_=async(u,extra)=>{try{await sa('user.save',{username:u.username,name:u.name,role:u.role,active:u.active,...extra});toast('Saved.');load()}catch(e){toast(e.message,6000)}};
+        p.querySelectorAll('[data-r]').forEach(s=>s.onchange=()=>{const u=find(s.dataset.r);save_({...u,role:s.value})});
+        p.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const u=find(b.dataset.t);save_({...u,active:b.dataset.on!=='1'})});
+        p.querySelectorAll('[data-pw]').forEach(b=>b.onclick=()=>{const u=find(b.dataset.pw);const row=b.closest('.row');if(row.querySelector('.pwbox'))return;const d=document.createElement('div');d.className='toolbar pwbox';d.style.gridColumn='1/-1';d.innerHTML='<input type="text" placeholder="New password" autocomplete="new-password" style="flex:1"><button class="btn sm solid">Set</button>';row.appendChild(d);d.querySelector('button').onclick=()=>save_(u,{password:d.querySelector('input').value})});
+        p.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Sure?';return}await sa('user.delete',{username:b.dataset.del});toast('Removed.');load()});
+        $('#nadd').onclick=()=>save_({username:$('#nu').value.trim(),name:$('#nn').value.trim(),role:$('#nr').value,active:true},{password:$('#np').value})};
+      p.innerHTML='<p class="muted">Loading…</p>';load();
+    },
+    activity(p){
+      if(!dbGate(p))return;
+      let q='';
+      sa('activity').then(r=>{const draw=()=>{const list=r.items.filter(a=>!q||[a.by,a.action,a.detail].join(' ').toLowerCase().includes(q));
+        p.innerHTML=`<div class="card"><div class="toolbar"><h2 style="margin:0">Activity log</h2><input id="aq" placeholder="Filter…" value="${esc(q)}" style="margin-left:auto"></div><p class="muted" style="margin:8px 0 0">Logins, wrong passwords, lead changes, team changes, approvals and reports. Last 2,000 events are kept.</p></div>
+        <div class="rows">${list.map(a=>`<div class="row" style="grid-template-columns:150px 120px minmax(0,1fr)"><small>${new Date(a.at).toLocaleString('en-IN')}</small><b>${esc(a.by)}</b><div>${/failed/.test(a.action)?pill([a.action,'bad']):esc(a.action)} <span class="muted">${esc(a.detail)}</span></div></div>`).join('')||'<p class="muted">Nothing yet.</p>'}</div>`;
+        const i=$('#aq');i.oninput=deb(()=>{q=i.value.toLowerCase();draw();const j=$('#aq');j.focus();j.setSelectionRange(j.value.length,j.value.length)},250)};draw()}).catch(e=>p.innerHTML=`<div class="card"><p class="muted">${esc(e.message)}</p></div>`);
+    },
+    report(p){
+      if(!dbGate(p))return;
+      p.innerHTML='<p class="muted">Building this week\'s report…</p>';
+      Promise.all([sa('report.preview'),sa('me')]).then(([r,m])=>{
+        p.innerHTML=`<div class="card big"><div><h2>Weekly report</h2><p class="muted" style="margin:4px 0 0">Sent automatically every <b>Monday at 9:00 am</b> to the addresses in REPORT_EMAILS (you and Shalini).</p></div>${pill([m.mail?'Email ready':'Email not set up',m.mail?'on':'wait'])}</div>
+        <div class="card"><h2>${esc(r.subject)}</h2><pre class="msg">${esc(r.text)}</pre><div class="toolbar" style="margin-top:12px"><button class="btn solid" id="rsend"${m.mail?'':' disabled'}>Send it now</button></div></div>
+        ${m.mail?'':`<div class="card"><h2>Turn on the email</h2><p class="muted">Vercel → your project → Settings → Environment Variables → add, then Redeploy:</p><pre class="msg">RESEND_API_KEY = (free key from resend.com → API Keys)\nREPORT_EMAILS  = salvin@entraiot.com, shalini@entraiot.com\nREPORT_FROM    = EntraBuild <report@entrabuild.in>   (after verifying entrabuild.in in Resend)\nCRON_SECRET    = any long random text</pre></div>`}`;
+        const b=$('#rsend');if(b)b.onclick=async()=>{b.disabled=true;try{const x=await sa('report.send',{});toast('Sent to '+x.to.join(', '))}catch(e){toast(e.message,7000)}b.disabled=false}
+      }).catch(e=>p.innerHTML=`<div class="card"><p class="muted">${esc(e.message)}</p></div>`);
+    },
 
     team(p){
       const T=C.team=C.team||[];let editing=null;
@@ -308,6 +470,7 @@ aside{padding:20px 14px 18px;gap:2px}
       <div class="card"><h2>Live health check</h2><div class="rows" id="health"><p class="muted">Checking…</p></div></div>
       <div class="card"><h2>Content</h2><p class="muted" style="margin:0">Last content change: <b>${C.updated?esc(new Date(C.updated).toLocaleString('en-IN'))+' ('+ago(C.updated)+')':'unknown'}</b> · ${C.industries?C.industries.reduce((a,i)=>a+i.projects.length,0):0} projects · ${(C.team||[]).length} team members · ${(C.notes||[]).length} notes</p></div>`;
       health();
+      if(ME.db)sa('leads',null,{status:'new'}).then(r=>{const g=p.querySelector('.grid4');if(!g)return;const d=document.createElement('div');d.className='card big';d.innerHTML=`<div><h2>Enquiries</h2><p class="muted" style="margin:4px 0 0"><b>${r.total}</b> new enquir${r.total===1?'y is':'ies are'} waiting for a reply.</p></div><button class="btn solid" data-go="leads">Open Leads</button>`;g.before(d)}).catch(()=>{});
     },
     offer(p){
       const draw=()=>{p.querySelector('#ost').innerHTML=pill(status(ctl().offer))};
@@ -340,6 +503,7 @@ aside{padding:20px 14px 18px;gap:2px}
       <div class="card"><div class="form">${fld('banner.enabled','Show the bar','check')}${fld('banner.tone','Colour','select:gold=Gold|teal=Teal|dark=Dark')}
       ${fld('banner.text','Message','text','wide')}${fld('banner.link','Link (optional)')}${fld('banner.linkText','Link text')}
       ${fld('banner.start','Start date','date')}${fld('banner.end','End date','date')}</div></div>
+      <div class="card"><h2>Automatic festival greetings</h2><p class="muted">When your own bar is off, a short greeting shows by itself on festival days: New Year, Pongal, Republic Day, Tamil New Year, Independence Day, Diwali and Christmas.</p><div class="form">${fld('festivals','Show festival greetings automatically','check')}</div></div>
       <div class="card"><h2>Preview</h2><div class="prevbar" id="bprev"></div></div>`;
       bind(p,draw);draw();
     },
@@ -360,19 +524,7 @@ aside{padding:20px 14px 18px;gap:2px}
       <p class="note">Use this only for short breaks. Google may drop pages that stay hidden for days.</p></div>`;
       bind(p);
     },
-    access(p){
-      const draw=()=>{
-        p.innerHTML=`<div class="card"><h2>Leadership & access</h2><p class="muted">Who looks after the website. Real publishing rights come from GitHub: <b>Admin</b> on the repository = Super admin here, <b>Write</b> = Master admin editor.</p>
-        <div class="rows">${ctl().admins.map((a,i)=>`<div class="row"><div><b>${esc(a.name)}</b> <span class="tagp">${esc(a.access)}</span><small>${esc(a.role)}</small></div><div class="acts"><select data-i="${i}" aria-label="Access for ${esc(a.name)}">${['Super admin','Editor','Viewer'].map(x=>`<option${a.access===x?' selected':''}>${x}</option>`).join('')}</select><button class="btn sm danger" data-del="${i}">Remove</button></div></div>`).join('')}</div>
-        <div class="toolbar" style="margin-top:12px"><input id="nn" placeholder="Name"><input id="nr" placeholder="Role"><button class="btn sm solid" id="add">Add person</button></div></div>
-        <div class="card"><h2>GitHub collaborators</h2><div class="rows" id="collab"><p class="muted">${connected?'Loading…':'Connect to see who has access.'}</p></div></div>`;
-        p.querySelectorAll('select[data-i]').forEach(s=>s.onchange=()=>{ctl().admins[s.dataset.i].access=s.value;markDirty();draw()});
-        p.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{ctl().admins.splice(b.dataset.del,1);markDirty();draw()});
-        $('#add').onclick=()=>{const n=$('#nn').value.trim();if(!n)return;ctl().admins.push({name:n,role:$('#nr').value.trim(),access:'Editor'});markDirty();draw()};
-        if(connected)api('collaborators?per_page=50').then(list=>{$('#collab').innerHTML=list.map(u=>`<div class="row"><div><b>${esc(u.login)}</b><small>${esc(u.role_name||(u.permissions&&u.permissions.admin?'admin':'write'))}</small></div><a class="btn sm" href="${esc(u.html_url)}" target="_blank" rel="noopener">Profile ↗</a></div>`).join('')}).catch(e=>{$('#collab').innerHTML=`<p class="muted">GitHub did not share the list (${esc(e.message)}). Manage it in the repository: Settings → Collaborators.</p>`});
-      };draw();
-    },
-    activity(p){
+    jobs(p){
       const JOBS=[['tech-daily.yml','Refresh Tech Daily news'],['build-pages.yml','Rebuild Google pages & sitemap'],['screens.yml','Retake project screenshots']];
       p.innerHTML=`<div class="card"><h2>Run a job now</h2><div class="toolbar">${JOBS.map(([f,n])=>`<button class="btn" data-run="${f}">${n}</button>`).join('')}</div><p class="muted" style="margin:10px 0 0">Needs the token to have <b>Actions: Read and write</b>.</p></div>
       <div class="card"><h2>Recent jobs</h2><div class="log" id="runs"><p class="muted">${connected?'Loading…':'Connect to see jobs.'}</p></div></div>
@@ -408,7 +560,8 @@ aside{padding:20px 14px 18px;gap:2px}
     const el=$('#health');if(el)el.innerHTML=out.map(([n,ok,ms,st])=>`<div class="row"><div><b>${n}</b><small>${ok?ms+' ms':'Problem: '+st}</small></div>${pill([ok?'OK':'Down',ok?'on':'bad'])}</div>`).join('')+news;
   }
 
-  (async()=>{side();if(gh.token&&gh.owner&&gh.repo){await loadReadOnly();go(cur);connect()}else{await loadReadOnly();go(C?cur:'connect')}})();
+  (async()=>{side();if(gh.token&&gh.owner&&gh.repo){await loadReadOnly();go(cur);connect()}else{await loadReadOnly();go(C?cur:(rank>=3?'connect':'leads'))}
+    const sb=$('#saveBtn');if(rank===1)sb.style.display='none';else if(rank===2)sb.textContent='Send for approval';})();
 })();
 </script>
 </body>

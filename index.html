@@ -485,6 +485,57 @@ body.botopen .wa{display:none}
     <div class="wrap"><div class="quotes" id="quotes" hidden></div></div>
   </div>
 
+  <section id="builder" class="panelband"><div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Plan in 10 seconds</div><h2>What should we <em class="s">build for you?</em></h2></div>
+      <p>Tap what you need. We'll turn it into a WhatsApp message, or a free one-page plan. No prices, no forms to fill.</p>
+    </div>
+    <div class="pb">
+      <div class="pb-pick">
+        <label class="pb-ind">Your business<select id="pbInd"><option value="">Any business</option></select></label>
+        <div class="pb-chips" id="pbChips">
+          <button type="button" data-v="website" aria-pressed="false">Business website</button><button type="button" data-v="store" aria-pressed="false">Online store</button><button type="button" data-v="app" aria-pressed="false">Mobile app</button><button type="button" data-v="admin" aria-pressed="false">Admin dashboard</button><button type="button" data-v="billing" aria-pressed="false">Billing &amp; stock</button><button type="button" data-v="crm" aria-pressed="false">Leads / CRM</button><button type="button" data-v="booking" aria-pressed="false">Bookings</button><button type="button" data-v="ai" aria-pressed="false">AI chatbot</button>
+        </div>
+      </div>
+      <div class="pb-out">
+        <div class="pb-sum" id="pbSum" aria-live="polite">Pick one or more things above.</div>
+        <div class="pb-btns"><a class="btn solid" id="pbWa" href="#" target="_blank" rel="noopener" aria-disabled="true">Send on WhatsApp</a><a class="btn" id="pbPlan" href="plan.html">Get a free one-page plan →</a></div>
+      </div>
+    </div>
+  </div></section>
+  <style>
+  .pb{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:stretch}
+  @media (max-width:860px){.pb{grid-template-columns:1fr}}
+  .pb-pick{display:grid;gap:16px}
+  .pb-ind{display:grid;gap:6px;font-size:13px;color:var(--muted);max-width:320px}
+  .pb-ind select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+  .pb-chips{display:flex;flex-wrap:wrap;gap:10px}
+  .pb-chips button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+  .pb-chips button:hover{border-color:var(--ink);transform:translateY(-1px)}
+  .pb-chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .pb-out{border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:16px;align-content:space-between;background:color-mix(in srgb,var(--gbtn,#F5B03C) 6%,transparent)}
+  .pb-sum{font-size:17px;line-height:1.5;min-height:3em}
+  .pb-btns{display:flex;gap:10px;flex-wrap:wrap}
+  #pbWa[aria-disabled="true"]{opacity:.45;pointer-events:none}
+  </style>
+  <script>
+  (function(){
+    var L={website:'a business website',store:'an online store',app:'a mobile app',admin:'an admin dashboard',billing:'billing and stock software',crm:'a leads / CRM system',booking:'online bookings',ai:'an AI chatbot'};
+    var chips=document.getElementById('pbChips'),ind=document.getElementById('pbInd'),sum=document.getElementById('pbSum'),wa=document.getElementById('pbWa'),pl=document.getElementById('pbPlan');
+    fetch('content/site.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(c){(c.industries||[]).forEach(function(i){var o=document.createElement('option');o.textContent=(i.name&&i.name.en)||'';if(o.textContent)ind.appendChild(o)})}).catch(function(){});
+    function list(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
+    function upd(){var v=[].slice.call(chips.querySelectorAll('[aria-pressed="true"]')).map(function(b){return b.dataset.v});
+      var biz=ind.value?(' for my '+ind.value.toLowerCase()+' business'):'';
+      if(!v.length){sum.textContent='Pick one or more things above.';wa.setAttribute('aria-disabled','true');pl.href='plan.html';return}
+      var line='I need '+list(v.map(function(x){return L[x]}))+biz+'.';
+      sum.innerHTML='<b>Your message:</b> '+line.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+      wa.removeAttribute('aria-disabled');
+      wa.href='https://wa.me/919944442061?text='+encodeURIComponent('Hi EntraBuild, '+line+' Can we talk?');
+      pl.href='plan.html?needs='+v.join(',')+(ind.value?'&ind='+encodeURIComponent(ind.value):'')}
+    chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');upd()});
+    ind.addEventListener('change',upd);
+  })();
+  </script>
   <section id="work"><div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow" data-i18n="work.eyebrow">Industries we've built for</div><h2 data-i18n-html="work.h2">One studio. <em class="s">Many fields.</em></h2></div>
@@ -1266,6 +1317,7 @@ body.botopen .wa{display:none}
 
   /* ================= SENDING FORMS ================= */
   async function send(subject,fields){
+    try{fetch('/api/lead',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({t:'lead',fields:{subject,source:/job|career/i.test(subject)?'career':/voxrel/i.test(subject)?'voxrel':'contact',...fields}})}).catch(()=>{})}catch(e){}
     const text=subject+'\n'+Object.entries(fields).filter(([,v])=>v).map(([k,v])=>`${k}: ${v}`).join('\n');
     try{
       const res=await fetch(CONFIG.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:subject,_template:'table',_captcha:'false',...fields})});
@@ -1327,7 +1379,9 @@ body.botopen .wa{display:none}
   function toggleBot(open){bot.hidden=!open;document.body.classList.toggle('botopen',open);fab.setAttribute('aria-expanded',open);fab.innerHTML=open?'×':'<img class="fablogo" src="images/logo-mark.svg" alt="" width="34" height="34">';
     if(open&&!opened){opened=true;say(esc(T('bot.hi')));chips(MAIN_CHIPS())}
     if(open)setTimeout(()=>bin.focus(),50);else fab.focus()}
-  fab.addEventListener('click',()=>toggleBot(bot.hidden));document.getElementById('botX').addEventListener('click',()=>toggleBot(false));
+  fab.addEventListener('click',()=>toggleBot(bot.hidden));
+  addEventListener('eb:ask',e=>{const q=String((e.detail&&e.detail.q)||'').slice(0,300);if(!q)return;toggleBot(true);bin.value=q;setTimeout(()=>{const f=document.getElementById('botF');if(f.requestSubmit)f.requestSubmit();else f.dispatchEvent(new Event('submit',{cancelable:true}))},120)});
+  try{const m=location.hash.match(/^#ask=(.+)$/);if(m){const q=decodeURIComponent(m[1]);history.replaceState(null,'',location.pathname);setTimeout(()=>dispatchEvent(new CustomEvent('eb:ask',{detail:{q}})),900)}}catch(e){}document.getElementById('botX').addEventListener('click',()=>toggleBot(false));
   chipsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)handle(b.textContent,b.dataset.intent)});
   document.getElementById('botF').addEventListener('submit',e=>{e.preventDefault();const v=bin.value.trim().slice(0,500);if(!v)return;bin.value='';handle(v)});
   const norm=s=>' '+String(s).toLowerCase().replace(/[^\p{L}\p{M}\p{N}₹]+/gu,' ').replace(/\s+/g,' ').trim()+' ';
@@ -1391,7 +1445,7 @@ body.botopen .wa{display:none}
     AIHIST.push({role:'user',content:q});if(AIHIST.length>10)AIHIST.splice(0,AIHIST.length-10);
     say('…');const typing=bm.lastChild;
     try{const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),20000);
-      const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:AIHIST,lang}),signal:ctl.signal});clearTimeout(tm);
+      const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:AIHIST,lang,sid:(function(){try{let v=sessionStorage.getItem('eb-sid');if(!v){v=(Date.now().toString(36)+Math.random().toString(36).slice(2,10));sessionStorage.setItem('eb-sid',v)}return v}catch(e){return ''}})(),page:location.pathname}),signal:ctl.signal});clearTimeout(tm);
       if(!r.ok)throw new Error(r.status);const j=await r.json();if(!j||!j.reply)throw new Error('empty');
       typing.remove();AIHIST.push({role:'assistant',content:j.reply});say(esc(j.reply));chips(MAIN_CHIPS());
     }catch(e){typing.remove();AIHIST.pop();handle(q,undefined,true)}

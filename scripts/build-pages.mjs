@@ -314,6 +314,122 @@ ${links.length ? `<section class="block"><div class="wrap"><h2>Find <em class="s
 ${others.length ? `<section class="block"><div class="wrap"><h2>Meet the rest of the <em class="s">team</em></h2><div class="mini-grid">${others.map(o => `<a class="mini" href="${o.slug}.html">${teamPhoto(o, '../')}<b>${esc(o.n)}</b><span>${esc(o.role?.en || '')}</span></a>`).join('')}</div></div></section>` : ''}` }));
 }
 
+
+/* Plan-your-project wizard (plan.html) */
+{
+  const NEEDS = [['website', 'Business website'], ['store', 'Online store'], ['app', 'Mobile app'], ['admin', 'Admin dashboard'], ['crm', 'Leads / CRM'], ['billing', 'Billing & stock'], ['booking', 'Bookings'], ['ai', 'AI chatbot / automation'], ['saas', 'SaaS platform'], ['other', 'Something else']];
+  const FEATS = ['WhatsApp orders or enquiries', 'Online payments', 'Customer login', 'Staff / admin roles', 'Reports and Excel export', 'Tamil and English', 'SMS / WhatsApp / email alerts', 'Stock and inventory', 'Booking calendar', 'Invoices and GST bills', 'Photos and documents upload', 'Google search (SEO)'];
+  const inds = (C.industries || []).map(i => (i.name && i.name.en) || '').filter(Boolean);
+  const chip = (name, v, t) => `<label class="pchip"><input type="checkbox" name="${name}" value="${esc(v)}"><span>${esc(t)}</span></label>`;
+  const body = `${crumbs(0, [['Plan your project']])}
+<section class="hero"><div class="wrap"><div class="eyebrow">Free · about 2 minutes</div><h1>Plan your <em class="s">project</em></h1><p class="lead">Answer a few questions and get a one-page project plan you can save as a PDF. No prices, no obligation. We'll only call if you ask us to.</p></div></section>
+<section class="block"><div class="wrap">
+<form id="pw" class="pw" novalidate>
+  <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Leave this empty">
+  <fieldset><legend><span>1</span> Your business</legend>
+    <div class="pgrid"><label>Business name<input name="business" required maxlength="100" placeholder="Ravi Textiles"></label>
+    <label>Industry<select name="industry"><option value="">Choose…</option>${inds.map(n => `<option>${esc(n)}</option>`).join('')}<option>Other</option></select></label></div>
+    <label>What should the software do for you?<textarea name="goal" rows="3" maxlength="600" placeholder="Example: take orders on WhatsApp, track stock in two shops, and send bills to customers."></textarea></label>
+  </fieldset>
+  <fieldset><legend><span>2</span> What do you need?</legend><div class="pchips" data-group="needs">${NEEDS.map(([v, t]) => chip('needs', v, t)).join('')}</div></fieldset>
+  <fieldset><legend><span>3</span> Features you want <small>(optional)</small></legend><div class="pchips">${FEATS.map(f => chip('features', f, f)).join('')}</div>
+    <label>Anything else?<input name="more" maxlength="120" placeholder="Example: works offline in the shop"></label></fieldset>
+  <fieldset><legend><span>4</span> Users and timing</legend><div class="pgrid">
+    <label>Who will use it?<select name="users"><option>Customers</option><option>Our staff</option><option selected>Both customers and staff</option></select></label>
+    <label>When do you need it?<select name="timeline"><option>As soon as possible</option><option selected>Within 1–2 months</option><option>In 3–6 months</option><option>Just exploring</option></select></label></div></fieldset>
+  <fieldset><legend><span>5</span> Where should we send it?</legend><div class="pgrid">
+    <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Phone / WhatsApp<input name="phone" type="tel" maxlength="20" autocomplete="tel" placeholder="98765 43210"></label>
+    <label>Email <small>(phone or email)</small><input name="email" type="email" maxlength="120" autocomplete="email"></label></div></fieldset>
+  <p class="perr" id="perr" role="alert"></p>
+  <button class="btn solid pgo" type="submit">Write my plan →</button>
+</form>
+<div id="pout" class="pout" hidden>
+  <div class="pdoc" id="pdoc"><div class="phead"><span class="plogo" aria-hidden="true"></span><div><b>EntraBuild</b><small>An Entraiot Solutions studio · entrabuild.in</small></div><small class="pdate" id="pdate"></small></div><pre id="ptext"></pre></div>
+  <div class="btns pacts"><button class="btn solid" type="button" id="ppdf">Save as PDF</button><a class="btn" id="pcall" target="_blank" rel="noopener" href="#">Book a 15-min call on WhatsApp</a><button class="btn" type="button" id="pagain">Start again</button></div>
+</div>
+</div></section>
+<style>
+.pw{display:grid;gap:18px;max-width:860px}
+.pw fieldset{border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:0;display:grid;gap:12px;background:var(--panel,transparent)}
+.pw legend{font-weight:700;padding:0 8px;display:flex;align-items:center;gap:10px}.pw legend span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--gbtn,#F5B03C);color:#0A0E1A;font-size:13px}
+.pw legend small,.pw label small{font-weight:400;color:var(--muted)}
+.pw label{display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.pw input:not([type=checkbox]),.pw select,.pw textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.pw input:focus,.pw select:focus,.pw textarea:focus{outline:2px solid var(--gbtn,#F5B03C);outline-offset:1px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.pchips{display:flex;flex-wrap:wrap;gap:8px}
+.pchip input{position:absolute;opacity:0;pointer-events:none}
+.pchip span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;color:var(--ink);transition:background .2s,border-color .2s,transform .2s}
+.pchip span:hover{border-color:var(--ink)}
+.pchip input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pchip input:focus-visible+span{outline:2px solid var(--gbtn,#F5B03C);outline-offset:2px}
+.perr{color:#e5484d;min-height:1.2em;margin:0}
+.pgo{justify-self:start;font-size:16px;padding:14px 22px}
+.pout{max-width:860px;display:grid;gap:14px}
+.pdoc{background:#fff;color:#0f172a;border-radius:18px;padding:28px 30px;box-shadow:0 24px 60px -30px rgba(0,0,0,.4);border:1px solid #e5e7eb}
+.phead{display:flex;align-items:center;gap:12px;border-bottom:2px solid #F5B03C;padding-bottom:14px;margin-bottom:16px}
+.phead b{display:block;font-size:20px}.phead small{color:#64748b}.pdate{margin-left:auto}
+.plogo{width:40px;height:40px;background:url(images/logo-mark.svg) center/contain no-repeat}
+#ptext{white-space:pre-wrap;font:15px/1.65 Geist,system-ui,sans-serif;margin:0}
+@media print{body *{visibility:hidden!important}#pdoc,#pdoc *{visibility:visible!important}#pdoc{position:absolute;left:0;top:0;width:100%;box-shadow:none;border:0}}
+</style>
+<script>
+(function(){
+  var f=document.getElementById('pw'),err=document.getElementById('perr'),out=document.getElementById('pout');
+  var q=new URLSearchParams(location.search);
+  (q.get('needs')||'').split(',').forEach(function(n){var i=f.querySelector('input[name=needs][value="'+n+'"]');if(i)i.checked=true});
+  if(q.get('ind')){var s=f.industry;for(var i=0;i<s.options.length;i++)if(s.options[i].text===q.get('ind'))s.selectedIndex=i}
+  if(q.get('biz'))f.business.value=q.get('biz').slice(0,100);
+  var answers;
+  f.addEventListener('submit',function(e){e.preventDefault();err.textContent='';
+    var vals=function(n){return [].slice.call(f.querySelectorAll('input[name='+n+']:checked')).map(function(x){return x.value})};
+    var needs=vals('needs'),feats=vals('features');if(f.more.value.trim())feats.push(f.more.value.trim());
+    if(!f.business.value.trim()){err.textContent='Please add your business name.';f.business.focus();return}
+    if(!needs.length){err.textContent='Pick at least one thing you need in step 2.';return}
+    if(!f.name.value.trim()){err.textContent='Please add your name.';f.name.focus();return}
+    var ph=f.phone.value.replace(/\\D/g,''),em=f.email.value.trim();
+    if(!(ph.length>=10&&ph.length<=13)&&!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(em)){err.textContent='Add a phone number or an email so we can send the plan.';f.phone.focus();return}
+    answers={business:f.business.value.trim(),industry:f.industry.value,goal:f.goal.value.trim(),needs:needs,features:feats,users:f.users.value,timeline:f.timeline.value};
+    var b=f.querySelector('.pgo');b.disabled=true;b.textContent='Writing your plan…';
+    fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({t:'plan',answers:answers,page:location.pathname,contact:{name:f.name.value.trim(),phone:f.phone.value.trim(),email:em,_honey:f._honey.value}})})
+      .then(function(r){return r.ok?r.json():Promise.reject(r.status)}).then(function(j){show(j.plan)})
+      .catch(function(){show(null)}).then(function(){b.disabled=false;b.textContent='Write my plan →'});
+  });
+  function local(){var L={website:'Business website',store:'Online store',app:'Mobile app (Android / iOS)',admin:'Admin dashboard',crm:'Leads / CRM system',billing:'Billing and stock software',booking:'Booking or appointments',ai:'AI chatbot or automation',saas:'SaaS platform',other:'Something else'};
+    return ['PROJECT PLAN — '+answers.business,'','GOAL',answers.goal||'Software that saves time every day and brings in more customers.','','WHAT WE WOULD BUILD'].concat(answers.needs.map(function(n){return '• '+L[n]}),answers.features.length?['','KEY FEATURES'].concat(answers.features.map(function(x){return '• '+x})):[],['','NEXT STEP','A free 15-minute call with EntraBuild to confirm the scope. We then send a fixed quote, in phases.','WhatsApp / call: +91 99444 42061 · reach@entrabuild.in']).join('\\n')}
+  function show(text){text=text||local();document.getElementById('ptext').textContent=text;document.getElementById('pdate').textContent=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+    document.getElementById('pcall').href='https://wa.me/919944442061?text='+encodeURIComponent('Hi EntraBuild, I just made a project plan for '+answers.business+' on your website ('+answers.needs.join(', ')+'). Can we book a 15-minute call?');
+    f.hidden=true;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'start'});
+    try{localStorage.setItem('eb-last',JSON.stringify({t:'Your project plan',u:location.pathname,at:Date.now()}))}catch(e){}}
+  document.getElementById('ppdf').onclick=function(){window.print()};
+  document.getElementById('pagain').onclick=function(){out.hidden=true;f.hidden=false;f.scrollIntoView({behavior:'smooth'})};
+})();
+</script>`;
+  write('plan.html', shell({ depth: 0, url: 'plan.html', title: 'Plan your software project — free one-page plan', desc: 'Answer a few questions and get a free one-page plan for your website, app or business software from EntraBuild, Chennai. Save it as a PDF and book a call.', keywords: 'software project plan, website plan, app plan, EntraBuild', body }));
+}
+
+/* search index for the site search (assets/site-control.js) */
+{
+  const items = [
+    { t: 'Home — EntraBuild software studio', u: 'index.html', d: 'Websites, apps, custom software and AI tools from Chennai.' },
+    { t: 'Portfolio', u: 'portfolio.html', d: 'Live projects and screenshots.' },
+    { t: 'Entraiot Tech Daily', u: 'news.html', d: 'Daily tech news: AI, security, mobile, electronics.' },
+    { t: 'Pricing and packages', u: 'index.html#pricing', d: 'Business website from ₹15,000. Online stores and custom software on quote.' },
+    { t: 'Contact — start a project', u: 'index.html#contact', d: 'WhatsApp +91 99444 42061 · reach@entrabuild.in' },
+    { t: 'Careers', u: 'index.html#careers', d: 'Jobs and internships at EntraBuild.' }
+  ];
+  for (const rel of urls) {
+    if (!/\.html$/.test(rel)) continue;
+    const h = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+    const t = (h.match(/<title>([^<]*)<\/title>/) || [])[1] || rel;
+    const d = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
+    items.push({ t: t.replace(/ \| EntraBuild$/, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"'), u: rel, d: d.replace(/&amp;/g, '&').replace(/&quot;/g, '"').slice(0, 200) });
+  }
+  for (const f of C.faq || []) { const q = (f.q && (f.q.en || f.q)) || '', a = (f.a && (f.a.en || f.a)) || ''; if (q) items.push({ t: q, u: 'index.html#faq', d: String(a).slice(0, 200), faq: 1 }); }
+  fs.writeFileSync(path.join(ROOT, 'content/search.json'), JSON.stringify(items));
+}
+
 /* sitemap + robots */
 const all = ['', 'portfolio.html', 'news.html', ...urls];
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

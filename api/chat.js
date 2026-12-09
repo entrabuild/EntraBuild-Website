@@ -36,7 +36,10 @@ async function projectsText(host) {
         lines.push(`- ${p.name} (${(ind.name && ind.name.en) || ''}): ${p.desc || ''}${p.link ? ' Live: ' + p.link : ''}`);
       }
     }
-    cache = { at: Date.now(), text: 'PORTFOLIO PROJECTS (from the Portfolio page)\n' + lines.join('\n') };
+    const faq = (c.faq || []).map(f => `- Q: ${(f.q && (f.q.en || f.q)) || ''} A: ${(f.a && (f.a.en || f.a)) || ''}`).filter(x => x.length > 12).slice(0, 25);
+    const team = (c.team || []).map(m => `- ${m.n}: ${(m.role && m.role.en) || ''}. ${(m.p && m.p.en) || ''}`);
+    const notes = (c.notes || []).map(n => `- ${n.h || ''}: ${n.s || ''}`).filter(x => x.length > 3).slice(0, 10);
+    cache = { at: Date.now(), text: 'PORTFOLIO PROJECTS (from the Portfolio page)\n' + lines.join('\n') + (faq.length ? '\n\nFAQ FROM THE WEBSITE\n' + faq.join('\n') : '') + (team.length ? '\n\nTEAM (current)\n' + team.join('\n') : '') + (notes.length ? '\n\nSTUDIO NOTES TITLES\n' + notes.join('\n') : '') + '\n\nPAGES: Plan your project wizard at /plan.html (gives a free one-page plan). Portfolio /portfolio.html. Tech Daily /news.html.' };
   } catch (e) { /* keep old cache */ }
   return cache.text || '';
 }
@@ -47,6 +50,18 @@ function limited(ip) {
   a.push(now); hits.set(ip, a);
   if (hits.size > 500) hits.clear();
   return a.length > 12;
+}
+
+const db = require('./_lib/db');
+async function logChat(sid, page, lang, msgs, reply) {
+  if (!db.ready() || !/^[a-z0-9]{8,40}$/i.test(sid || '')) return;
+  try {
+    const k = 'chat:' + sid, now = Date.now();
+    const old = await db.getJSON(k);
+    const rec = old || { sid, started: now, page: String(page || '').slice(0, 200), lang };
+    rec.updated = now; rec.messages = (old && Array.isArray(old.messages) ? old.messages : msgs.slice(0, -1)).concat([msgs[msgs.length - 1], { role: 'assistant', content: reply }]).slice(-60);
+    await db.pipe([['SET', k, JSON.stringify(rec), 'EX', 180 * 86400], ['ZADD', 'chats', now, sid], ['HINCRBY', 'api:' + db.day(), 'chat', 1]]);
+  } catch (e) {}
 }
 
 module.exports = async (req, res) => {
@@ -75,7 +90,9 @@ module.exports = async (req, res) => {
     const j = await r.json();
     const reply = j && j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
     if (!reply) return res.status(502).json({ error: 'empty' });
-    res.status(200).json({ reply: String(reply).trim().slice(0, 1500) });
+    const out = String(reply).trim().slice(0, 1500);
+    await logChat(body.sid, body.page, body.lang, clean, out);
+    res.status(200).json({ reply: out });
   } catch (e) {
     res.status(502).json({ error: 'assistant unavailable' });
   }

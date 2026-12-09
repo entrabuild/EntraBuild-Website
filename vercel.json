@@ -92,5 +92,11 @@
       "source": "/superadmin/app",
       "destination": "/api/sa-app"
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/report",
+      "schedule": "30 3 * * 1"
+    }
   ]
 }

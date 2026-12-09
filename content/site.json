@@ -950,6 +950,7 @@
       "text": "We will be back very soon. For anything urgent, message us on WhatsApp."
     },
     "sections": {
+      "builder": true,
       "work": true,
       "portfolio": true,
       "process": true,
@@ -978,6 +979,7 @@
         "role": "Deep ASI Developer",
         "access": "Editor"
       }
-    ]
+    ],
+    "festivals": true
   }
 }
