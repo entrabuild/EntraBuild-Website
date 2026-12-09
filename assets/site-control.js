@@ -47,7 +47,7 @@
     '.ebc-bar button{position:absolute;right:10px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:inherit;font-size:18px;cursor:pointer;width:32px;height:32px;border-radius:50%}'+
     '.ebc-mt{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:24px;background:#0A0E1A;color:#E9ECF5;font-family:Geist,system-ui,sans-serif;text-align:center}'+
     '.ebc-mt div{max-width:520px;display:grid;gap:14px;justify-items:center}'+
-    '.ebc-mt b{width:54px;height:54px;border-radius:14px;background:url('+BASE+'images/logo-mark.png) center/cover}'+
+    '.ebc-mt b{width:64px;height:64px;background:url('+BASE+'images/logo-mark.svg) center/contain no-repeat}'+
     '.ebc-mt h1{margin:0;font-size:clamp(28px,6vw,40px);letter-spacing:-.03em}'+
     '.ebc-mt p{margin:0;color:#A9B1C7}'+
     '.ebc-mt a{color:#0A0E1A;background:'+GOLD+';padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}'+
@@ -201,6 +201,26 @@
     if(document.readyState==='complete')setTimeout(start,60);else addEventListener('load',function(){setTimeout(start,60)});
   }
 
+
+  /* ---------------- circle theme switch (same feel as entraiot.com) ---------------- */
+  var motionOff=false;
+  (function(){
+    if(!document.startViewTransition)return;
+    css('ebc-vt','html.ebc-vt::view-transition-old(root),html.ebc-vt::view-transition-new(root){animation:none;mix-blend-mode:normal}html.ebc-vt::view-transition-old(root){z-index:1}html.ebc-vt::view-transition-new(root){z-index:2}');
+    document.addEventListener('click',function(e){
+      var b=e.target&&e.target.closest&&e.target.closest('.themeb');
+      if(!b||b.__ebPass||reduce||motionOff)return;
+      e.preventDefault();e.stopImmediatePropagation();
+      var r=b.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y)),root=document.documentElement;
+      root.classList.add('ebc-vt');
+      var t;
+      try{t=document.startViewTransition(function(){b.__ebPass=true;try{b.click()}finally{b.__ebPass=false}})}
+      catch(err){root.classList.remove('ebc-vt');b.__ebPass=true;b.click();b.__ebPass=false;return}
+      t.ready.then(function(){root.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+R+'px at '+x+'px '+y+'px)']},{duration:750,easing:'cubic-bezier(.4,0,.2,1)',pseudoElement:'::view-transition-new(root)'})}).catch(function(){});
+      t.finished.then(function(){root.classList.remove('ebc-vt')},function(){root.classList.remove('ebc-vt')});
+    },true);
+  })();
+
   /* ---------------- public API (used by the Super Admin preview) ---------------- */
   window.EBControl={preview:{offer:function(o,s){var old=document.querySelector('.ebc-ov');if(old)old.remove();return offerNode(o||{},s||{},true)},bar:function(b){return barNode(b||{})}},base:BASE};
   if(me&&me.hasAttribute('data-preview-only'))return;
@@ -215,6 +235,7 @@
       hideSections(ctl.sections);
       maybeBar(ctl.banner);
       maybeOffer(ctl.offer,settings);
+      motionOff=(ctl.motion==='off');
       motion(ctl.motion||'full');
     });
   }
