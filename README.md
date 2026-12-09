@@ -14,7 +14,7 @@ There is nothing to build or install for the main site. GitHub Actions does the 
 | `news.html` | **Entraiot Tech Daily**: AI, mobile, electronics, software, security and India tech headlines |
 | `superadmin/` | **Super admin**: offer popup (any festival, with dates), announcement bar, maintenance mode, show/hide home sections, motion level, team & access, run jobs, recent changes, backup |
 | `assets/site-control.js` | Runs on every page: applies the Super admin settings and the scroll motion |
-| `admin/` | **Master admin panel** for projects, industries, portfolio images, news posts, news sources, team, notes, clients, FAQ and settings |
+| `private/content-app.html` | **Website content** (the old Master admin): projects, industries, portfolio images, news, team, notes, clients, FAQ and settings. Opens only inside the Super Admin, for the founder |
 | `content/site.json` | All website content. The admin panel edits this file |
 | `content/feeds.json` | The news sources for Tech Daily |
 | `news/news.json`, `news/feed.xml` | Today's edition and our RSS feed. Written by the news job |
@@ -40,7 +40,7 @@ There is nothing to build or install for the main site. GitHub Actions does the 
 
 ## 2. The master admin panel
 
-Open **entrabuild.in/admin/**.
+Open **entrabuild.in/superadmin/** → sign in → **Website content** (bottom of the menu). The old /admin/ address now sends you to the Super Admin login.
 
 1. On GitHub: **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
    - Repository access: only this repository.

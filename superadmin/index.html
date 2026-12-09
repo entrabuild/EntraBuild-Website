@@ -66,7 +66,8 @@ input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transp
       .then(function(r){return r.json().catch(function(){return{}}).then(function(j){return[r.status,j]})})
       .then(function(x){var s=x[0],j=x[1];
         if(s===200){go.textContent='Welcome';location.replace('/superadmin/app');return}
-        if(s===429)say('Too many wrong tries. Please wait '+(j.wait||15)+' minutes.');
+        if(s===403&&j.error==='founder-only')say('The Super Admin is open only to the founder right now.');
+        else if(s===429)say('Too many wrong tries. Please wait '+(j.wait||15)+' minutes.');
         else if(s===503)say('Login is not set up yet on the server.',true);
         else say('Wrong username or password.');
         p.value='';p.focus();go.disabled=false;go.textContent='Sign in'})

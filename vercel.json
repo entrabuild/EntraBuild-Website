@@ -23,23 +23,6 @@
       ]
     },
     {
-      "source": "/admin/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "DENY"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "no-store"
-        }
-      ]
-    },
-    {
       "source": "/superadmin/(.*)",
       "headers": [
         {
@@ -85,12 +68,26 @@
       "source": "/private/:path*",
       "destination": "/superadmin/",
       "permanent": false
+    },
+    {
+      "source": "/admin",
+      "destination": "/superadmin/",
+      "permanent": true
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/superadmin/",
+      "permanent": true
     }
   ],
   "rewrites": [
     {
       "source": "/superadmin/app",
       "destination": "/api/sa-app"
+    },
+    {
+      "source": "/superadmin/content",
+      "destination": "/api/sa-app?p=content"
     }
   ],
   "crons": [

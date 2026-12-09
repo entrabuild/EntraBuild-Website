@@ -11,7 +11,7 @@ const { body, clip, id, send } = require('./_lib/http');
 const NEED = { 'me': 'viewer', 'leads': 'viewer', 'lead': 'viewer', 'chats': 'viewer', 'chat': 'viewer', 'stats': 'viewer',
   'lead.update': 'admin', 'lead.draft': 'admin', 'lead.rescore': 'admin', 'leads.csv': 'admin', 'appr.submit': 'admin', 'appr.mine': 'admin',
   'lead.delete': 'superadmin', 'chat.delete': 'superadmin', 'activity': 'superadmin', 'users': 'superadmin', 'user.save': 'superadmin', 'user.delete': 'superadmin',
-  'appr.list': 'superadmin', 'appr.decide': 'superadmin', 'report.preview': 'superadmin', 'report.send': 'superadmin' };
+  'appr.list': 'superadmin', 'appr.decide': 'superadmin', 'report.preview': 'superadmin', 'report.send': 'superadmin', 'cfg.team': 'superadmin' };
 
 const H = a => { const o = {}; if (Array.isArray(a)) for (let i = 0; i < a.length; i += 2) o[a[i]] = +a[i + 1] || 0; return o; };
 const csvCell = v => { let s = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
@@ -130,6 +130,13 @@ module.exports = async (req, res) => {
         await db.setJSON('appr:' + a.id, a);
         db.log(me.u, 'change ' + a.status, a.title + ' (from ' + a.by + ')');
         return send(res, 200, { ok: true });
+      }
+      case 'cfg.team': {
+        if (!me.founder) return send(res, 403, { error: 'Only the founder can change who may sign in.' });
+        const on = b.open === true;
+        await db.cmd('SET', 'cfg:team', on ? 'on' : 'off');
+        db.log(me.u, on ? 'team sign-in opened' : 'founder-only sign-in', '');
+        return send(res, 200, { ok: true, open: on });
       }
       case 'report.preview': return send(res, 200, await E.report());
       case 'report.send': { const r = await E.report(); const m = await E.email(r.subject, r.text); db.log(me.u, 'weekly report sent by hand', m.ok ? m.to.join(', ') : m.why); return send(res, m.ok ? 200 : 400, m.ok ? { ok: true, to: m.to } : { error: m.why }); }

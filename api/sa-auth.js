@@ -29,6 +29,7 @@ module.exports = async (req, res) => {
   if (wait) { db.count('sec', 'blocked'); return send(res, 429, { error: 'locked', wait: Math.ceil(wait / 60) }); }
   await new Promise(r => setTimeout(r, 400));
   const u = await A.check(b.u, b.p);
+  if (u && u.blocked) { db.log(String(b.u || '').slice(0, 40), 'login refused', 'founder-only mode'); return send(res, 403, { error: 'founder-only' }); }
   if (!u) { await fail(key); db.count('sec', 'login_fail'); db.log(String(b.u || '').slice(0, 40) || '?', 'login failed', 'from ' + who); return send(res, 401, { error: 'wrong' }); }
   if (db.ready()) db.cmd('DEL', 'fail:' + key).catch(() => {}); else mem.delete(key);
   db.count('sec', 'login_ok'); db.log(u.username, 'login', 'role ' + u.role);

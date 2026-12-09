@@ -283,8 +283,9 @@ pre.msg{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1
   function side(){
     $('#side').innerHTML=`<div class="brand"><b aria-hidden="true"></b><div>EntraBuild<small>${ROLE_NAME}</small></div></div>`+
       `<a class="tab backlink" href="../index.html">← Back to website</a>`+
+      (ME.founder?`<a class="tab" href="/superadmin/content" style="color:var(--gold)"><i class="ic">${ICON.notes||''}</i>Website content<span>✎</span></a>`:'')+
       TABS.map(([id,n])=>(GRP[id]?`<div class="grp">${GRP[id]}</div>`:'')+`<button class="tab" data-t="${id}" ${cur===id?'aria-current="page"':''}><i class="ic">${ICON[id]||''}</i>${n}<span>${C&&id==='offer'&&ctl().offer.enabled?'●':''}${C&&id==='maintenance'&&ctl().maintenance.enabled?'●':''}</span></button>`).join('')+
-      `<div class="side-foot">${window.EB_SA_USER?`<span>Signed in: <b style="color:var(--ink)">${esc(window.EB_SA_USER)}</b></span><a href="#" id="logout" style="color:var(--red)">Log out</a>`:''}<a href="../admin/">Master admin (content) →</a><a href="../index.html" target="_blank" rel="noopener">Open website ↗</a>${gh.owner&&gh.repo?`<a href="https://github.com/${esc(gh.owner)}/${esc(gh.repo)}/actions" target="_blank" rel="noopener">GitHub Actions ↗</a>`:''}</div>`;
+      `<div class="side-foot">${window.EB_SA_USER?`<span>Signed in: <b style="color:var(--ink)">${esc(window.EB_SA_USER)}</b></span><a href="#" id="logout" style="color:var(--red)">Log out</a>`:''}${ME.founder?`<a href="/superadmin/content" style="color:var(--gold)">✎ Website content (projects, team, news…) →</a>`:''}<a href="../index.html" target="_blank" rel="noopener">Open website ↗</a>${gh.owner&&gh.repo?`<a href="https://github.com/${esc(gh.owner)}/${esc(gh.repo)}/actions" target="_blank" rel="noopener">GitHub Actions ↗</a>`:''}</div>`;
   }
   $('#side').addEventListener('click',e=>{if(e.target.closest('#logout')){e.preventDefault();fetch('/api/sa-auth',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'logout'})}).finally(()=>location.href='/superadmin/');return}const t=e.target.closest('[data-t]');if(t)go(t.dataset.t)});
   document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)go(g.dataset.go)});
@@ -387,7 +388,7 @@ pre.msg{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1
       if(!dbGate(p))return;
       const RL={superadmin:'Super admin',admin:'Admin',viewer:'Viewer'};
       const load=async()=>{let r;try{r=await sa('users')}catch(e){p.innerHTML=`<div class="card"><p class="muted">${esc(e.message)}</p></div>`;return}
-        p.innerHTML=`<div class="card"><h2>Who can do what</h2><div class="rows">
+        p.innerHTML=(ME.founder?`<div class="card big"><div><h2>Who may sign in</h2><p class="muted" style="margin:4px 0 0">${ME.teamOpen?'Your team members below can sign in with their own roles.':'<b>Only you</b> can sign in to the Super Admin right now. Everyone else, owners included, is refused.'}</p></div><label class="sw"><input type="checkbox" id="fo"${ME.teamOpen?'':' checked'}><span class="k"></span><span>Only me</span></label></div>`:'')+`<div class="card"><h2>Who can do what</h2><div class="rows">
           <div class="row"><div><b>Super admin</b><small>Everything: publish, approve changes, team & roles, delete, activity log, weekly report</small></div></div>
           <div class="row"><div><b>Admin</b><small>Leads and chats: change status, owner, notes, reply drafts, CSV export. Website changes are sent for approval.</small></div></div>
           <div class="row"><div><b>Viewer</b><small>Can only look at leads, chats and visitor numbers</small></div></div></div></div>
@@ -398,6 +399,7 @@ pre.msg{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1
         <div class="card"><h2>Add a member</h2><div class="form"><div class="f"><label for="nu">Username</label><input id="nu" placeholder="balamurugan" autocomplete="off"></div><div class="f"><label for="nn">Full name</label><input id="nn"></div>
           <div class="f"><label for="nr">Role</label><select id="nr"><option value="admin">Admin</option><option value="viewer">Viewer</option><option value="superadmin">Super admin</option></select></div><div class="f"><label for="np">Password (10+ characters, letters and numbers)</label><input id="np" type="text" autocomplete="new-password"></div></div>
           <div class="toolbar" style="margin-top:12px"><button class="btn solid" id="nadd">Add member</button><span class="muted" style="font-size:13px">Share the username and password with them privately. They sign in at /superadmin/.</span></div></div>`;
+        const fo=$('#fo');if(fo)fo.onchange=async()=>{try{await sa('cfg.team',{open:!fo.checked});ME.teamOpen=!fo.checked;toast(fo.checked?'Only you can sign in now.':'Team members can sign in now.');load()}catch(e){toast(e.message)}};
         const find=n=>r.users.find(u=>u.username===n);
         const save_=async(u,extra)=>{try{await sa('user.save',{username:u.username,name:u.name,role:u.role,active:u.active,...extra});toast('Saved.');load()}catch(e){toast(e.message,6000)}};
         p.querySelectorAll('[data-r]').forEach(s=>s.onchange=()=>{const u=find(s.dataset.r);save_({...u,role:s.value})});
@@ -459,7 +461,7 @@ pre.msg{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1
     },
     overview(p){
       const c=ctl(),hidden=SECTIONS.filter(s=>c.sections[s[0]]===false).length;
-      p.innerHTML=`<div class="card big"><div><h2>Welcome${login?', '+esc(login):''}</h2><p class="muted" style="margin:4px 0 0">This page controls how the whole website behaves. Content (projects, team, notes) stays in the <a href="../admin/" style="color:var(--teal)">Master admin</a>.</p></div>${pill([role||'Read-only',connected?'on':''])}</div>
+      p.innerHTML=`<div class="card big"><div><h2>Welcome${login?', '+esc(login):''}</h2><p class="muted" style="margin:4px 0 0">This page controls how the whole website behaves. Content (projects, team, notes) is edited in <a href="/superadmin/content" style="color:var(--teal)">Website content</a>.</p></div>${pill([role||'Read-only',connected?'on':''])}</div>
       <div class="grid4">
         <div class="card stat"><b>${c.offer.enabled?'On':'Off'}</b><span>Offer popup · ${esc(status(c.offer)[0])}</span></div>
         <div class="card stat"><b>${c.banner.enabled?'On':'Off'}</b><span>Announcement bar</span></div>

@@ -12,6 +12,10 @@ function owners() {
     const i = s.indexOf(':'); return i > 0 ? [s.slice(0, i).trim().toLowerCase(), s.slice(i + 1)] : null;
   }).filter(Boolean);
 }
+function founder() { const f = String(process.env.FOUNDER_USER || '').trim().toLowerCase(); return f || ((owners()[0] || [])[0] || ''); }
+// Founder-only mode (default ON): only the founder can sign in. The founder can open it to the team in Team & roles.
+async function teamOpen() { if (!db.ready()) return false; try { return (await db.cmd('GET', 'cfg:team')) === 'on'; } catch (e) { return false; } }
+async function allowed(u) { return u === founder() || await teamOpen(); }
 function configured() { return !!process.env.SUPERADMIN_SECRET && owners().length > 0; }
 function same(a, b) { const x = crypto.createHash('sha256').update(String(a)).digest(), y = crypto.createHash('sha256').update(String(b)).digest(); return crypto.timingSafeEqual(x, y); }
 function hashPass(pw, salt) { salt = salt || crypto.randomBytes(16).toString('hex'); return { salt, hash: crypto.scryptSync(String(pw), salt, 32).toString('hex') }; }
@@ -28,10 +32,11 @@ async function check(u, pw) {
   u = String(u || '').trim().toLowerCase();
   let hit = null;
   for (const [n, p] of owners()) if (same(n, u) & same(p, pw)) hit = n; // & on purpose: always compare both
-  if (hit) return getUser(hit);
+  if (hit) return (await allowed(hit)) ? getUser(hit) : { blocked: true };
   const rec = await getUser(u);
   if (!rec || rec.owner || !rec.active || !rec.hash) { hashPass(pw, 'x'); return null; }
-  return same(hashPass(pw, rec.salt).hash, rec.hash) ? rec : null;
+  if (!same(hashPass(pw, rec.salt).hash, rec.hash)) return null;
+  return (await allowed(rec.username)) ? rec : { blocked: true };
 }
 function sign(payload) {
   const b = Buffer.from(JSON.stringify(payload)).toString('base64url');
@@ -47,11 +52,12 @@ async function verify(token) {
   if (!(p.exp > Date.now())) return null;
   const u = await getUser(p.u);
   if (!u || !u.active || (u.v || 0) !== (p.v || 0)) return null; // switched off or password changed → logged out
-  return { u: u.username, name: u.name || u.username, role: u.role, owner: !!u.owner };
+  if (!(await allowed(u.username))) return null; // founder-only mode
+  return { u: u.username, name: u.name || u.username, role: u.role, owner: !!u.owner, founder: u.username === founder() };
 }
 async function session(req) { return verify(readCookie(req)); }
 function cookie(v, clear) { return `${COOKIE}=${clear ? '' : encodeURIComponent(v)}; Path=/; HttpOnly; Secure; SameSite=Strict${clear ? '; Max-Age=0' : ''}`; }
 const RANK = { viewer: 1, admin: 2, superadmin: 3 };
 function can(s, need) { return !!s && (RANK[s.role] || 0) >= (RANK[need] || 9); }
 
-module.exports = { COOKIE, HOURS, ROLES, owners, configured, getUser, check, sign, verify, session, cookie, can, hashPass, passProblem, readCookie };
+module.exports = { founder, teamOpen, COOKIE, HOURS, ROLES, owners, configured, getUser, check, sign, verify, session, cookie, can, hashPass, passProblem, readCookie };
