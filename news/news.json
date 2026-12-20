@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:41:02.570Z",
+ "updated": "2026-12-20T05:39:20.544Z",
  "edition": 59,
  "sections": [
   "AI",
@@ -108,12 +108,220 @@
  ],
  "items": [
   {
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "source": "Hacker News",
+   "cat": "Electronics",
+   "date": "2026-12-20T03:36:13.000Z",
+   "summary": "23 points · 0 comments on Hacker News"
+  },
+  {
+   "title": "Useless Box Finds Its Purpose as Xmas Decor",
+   "link": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-20T03:00:33.000Z",
+   "summary": "The useless box is a fun little staple of the electronics hobby. In case you somehow missed decades of people building these things, there’s a box with a switch, which…"
+  },
+  {
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-20T02:44:21.000Z",
+   "summary": "136 points · 55 comments on Hacker News"
+  },
+  {
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "link": "https://github.com/gianklug/esp-dect",
+   "source": "Hacker News",
+   "cat": "Electronics",
+   "date": "2026-12-20T02:43:03.000Z",
+   "summary": "28 points · 2 comments on Hacker News"
+  },
+  {
+   "title": "Claudnt: A chatbot that refuses every request",
+   "link": "https://www.daniellitt.com/research-preview/",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-20T02:16:33.000Z",
+   "summary": "203 points · 39 comments on Hacker News"
+  },
+  {
+   "title": "What do the different lines mean on Google Maps?",
+   "link": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-20T01:30:00.000Z",
+   "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?"
+  },
+  {
+   "title": "I switched my gaming PC to CachyOS, and the framerates weren't the problem",
+   "link": "https://www.xda-developers.com/i-switched-my-gaming-pc-to-cachyos-and-the-framerates-werent-the-problem/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-20T01:00:19.000Z",
+   "summary": "CachyOS kept pace with Windows 11 on average FPS, but frametime consistency still lags behind."
+  },
+  {
+   "title": "What does it mean when your Roku player has a red light?",
+   "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-20T01:00:00.000Z",
+   "summary": "Figure out how to get your streamer running like new."
+  },
+  {
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-20T00:59:15.000Z",
+   "summary": "166 points · 138 comments on Hacker News"
+  },
+  {
+   "title": "These Chromebooks will stop getting updates in 2027",
+   "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-20T00:30:00.000Z",
+   "summary": "You can keep using your Chromebook, but there are some things to consider as updates end."
+  },
+  {
+   "title": "9 things you should never do with lithium-ion batteries",
+   "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-20T00:15:00.000Z",
+   "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly."
+  },
+  {
+   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+   "link": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-20T00:00:30.000Z",
+   "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by…"
+  },
+  {
+   "title": "I asked Qwen4 and Gemma 4 to build Pac-Man on my gaming GPU, and only one pulled it off",
+   "link": "https://www.xda-developers.com/i-asked-qwen4-and-gemma-4-to-build-pac-man-on-my-gaming-gpu-and-only-one-pulled-it-off/",
+   "source": "XDA Developers",
+   "cat": "Electronics",
+   "date": "2026-12-20T00:00:19.000Z",
+   "summary": "How hard could it be to build something that was built over 40 years ago?"
+  },
+  {
+   "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+   "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-20T00:00:00.000Z",
+   "summary": "Who's up for a good DIY project?"
+  },
+  {
+   "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+   "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-19T23:30:00.000Z",
+   "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated."
+  },
+  {
+   "title": "I used a Jellyfin plugin to turn my Marvel collection into the ultimate Avengers: Doomsday watchlist",
+   "link": "https://www.xda-developers.com/i-used-a-jellyfin-plugin-to-turn-my-marvel-collection-into-the-ultimate-avengers-doomsday-watchlist/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-19T23:00:19.000Z",
+   "summary": "I'm getting ready for Avengers: Doomsday using this Jellyfin plugin watchlist guide."
+  },
+  {
+   "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+   "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-19T23:00:00.000Z",
+   "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about."
+  },
+  {
+   "title": "Don't pay Claude API rates",
+   "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-19T22:47:07.000Z",
+   "summary": "601 points · 282 comments on Hacker News"
+  },
+  {
+   "title": "I used Google Antigravity to build a Minecraft mod with no Java experience, and it only took one prompt",
+   "link": "https://www.xda-developers.com/i-used-google-antigravity-to-build-my-own-minecraft-mod-with-no-java-experience/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-19T22:30:19.000Z",
+   "summary": "\"This isn't the way it's meant to be played\"—Nvidia, probably"
+  },
+  {
+   "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+   "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+   "source": "Engadget",
+   "cat": "AI",
+   "date": "2026-12-19T22:30:00.000Z",
+   "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes."
+  },
+  {
+   "title": "SSHush – a policy-aware SSH agent",
+   "link": "https://sshu.sh/",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-19T22:27:57.000Z",
+   "summary": "51 points · 15 comments on Hacker News"
+  },
+  {
+   "title": "Apple says its Siri team is building the ‘next generation of agents’",
+   "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+   "source": "9to5Mac",
+   "cat": "AI",
+   "date": "2026-12-19T22:11:01.000Z",
+   "summary": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of…"
+  },
+  {
+   "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+   "link": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-19T22:00:19.000Z",
+   "summary": "The cloud was the one holding back."
+  },
+  {
+   "title": "What's the difference between a power strip and a surge protector?",
+   "link": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-19T22:00:00.000Z",
+   "summary": "Both power strips and surge protectors let you plug more things into an outlet, but only one protects from surges - no prizes for guessing which one it is."
+  },
+  {
+   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "source": "Ars Technica",
+   "cat": "Software & IT",
+   "date": "2026-12-19T21:46:30.000Z",
+   "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
+  },
+  {
    "title": "4 Nvidia settings I wish I’d left alone years ago",
    "link": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
    "source": "XDA Developers",
    "cat": "Electronics",
    "date": "2026-12-19T21:30:19.000Z",
    "summary": "Let's just say those old habits didn't age well."
+  },
+  {
+   "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
+   "link": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-19T21:30:00.000Z",
+   "summary": "Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There's a limitation as to what you can play externally, though."
   },
   {
    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
@@ -156,6 +364,14 @@
    "summary": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have…"
   },
   {
+   "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+   "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-19T20:49:45.000Z",
+   "summary": "66 points · 25 comments on Hacker News"
+  },
+  {
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
    "source": "TechCrunch",
@@ -194,6 +410,14 @@
    "cat": "AI",
    "date": "2026-12-19T20:05:57.000Z",
    "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+  },
+  {
+   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-19T20:02:01.000Z",
+   "summary": "88 points · 7 comments on Hacker News"
   },
   {
    "title": "The original Xbox running XBMC was the best media center I've ever owned, and today's streaming sticks still can't do what it did",
@@ -249,7 +473,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-19T19:18:21.000Z",
-   "summary": "192 points · 31 comments on Hacker News"
+   "summary": "548 points · 100 comments on Hacker News"
   },
   {
    "title": "6 Windows security settings you should check immediately",
@@ -361,7 +585,7 @@
    "source": "Hacker News",
    "cat": "Electronics",
    "date": "2026-12-19T17:58:06.000Z",
-   "summary": "97 points · 15 comments on Hacker News"
+   "summary": "158 points · 19 comments on Hacker News"
   },
   {
    "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
@@ -425,7 +649,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-19T17:15:26.000Z",
-   "summary": "10 points · 0 comments on Hacker News"
+   "summary": "77 points · 7 comments on Hacker News"
   },
   {
    "title": "10 fun gadgets under $50 that are actually useful",
@@ -529,7 +753,7 @@
    "source": "Hacker News",
    "cat": "AI",
    "date": "2026-12-19T16:14:51.000Z",
-   "summary": "1389 points · 365 comments on Hacker News"
+   "summary": "1783 points · 425 comments on Hacker News"
   },
   {
    "title": "Linux in the Land of LLMs [video]",
@@ -540,20 +764,20 @@
    "summary": "28 points · 3 comments on Hacker News"
   },
   {
-   "title": "iOS 27 added a feature that might save your relationship",
-   "link": "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/",
-   "source": "Engadget",
-   "cat": "Mobile",
-   "date": "2026-12-19T16:00:00.000Z",
-   "summary": "Call Context can add another layer of info when you place calls."
-  },
-  {
    "title": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
    "link": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review",
    "source": "Tom's Hardware",
    "cat": "Electronics",
    "date": "2026-12-19T16:00:00.000Z",
    "summary": "The Asus ROG Strix XG259QWPG Ace is an eSports competition display built around a 25-inch Tandem WOLED FHD panel with 540 Hz. With special color modes and a unique feature…"
+  },
+  {
+   "title": "iOS 27 added a feature that might save your relationship",
+   "link": "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/",
+   "source": "Engadget",
+   "cat": "Mobile",
+   "date": "2026-12-19T16:00:00.000Z",
+   "summary": "Call Context can add another layer of info when you place calls."
   },
   {
    "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
@@ -601,7 +825,7 @@
    "source": "Hacker News",
    "cat": "Security",
    "date": "2026-12-19T15:15:45.000Z",
-   "summary": "177 points · 164 comments on Hacker News"
+   "summary": "323 points · 291 comments on Hacker News"
   },
   {
    "title": "Making an Electron Source for your DIY Electron Microscope",
@@ -657,7 +881,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-19T14:10:05.000Z",
-   "summary": "44 points · 6 comments on Hacker News"
+   "summary": "284 points · 38 comments on Hacker News"
   },
   {
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -665,7 +889,7 @@
    "source": "Hacker News",
    "cat": "AI",
    "date": "2026-12-19T14:06:24.000Z",
-   "summary": "1596 points · 616 comments on Hacker News"
+   "summary": "2215 points · 760 comments on Hacker News"
   },
   {
    "title": "Of course AI can’t make GTA VI",
@@ -1057,7 +1281,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-19T03:48:35.000Z",
-   "summary": "36 points · 2 comments on Hacker News"
+   "summary": "255 points · 127 comments on Hacker News"
   },
   {
    "title": "Gitlab.com now supports post-quantum SSH keys",
@@ -1345,7 +1569,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-18T22:19:41.000Z",
-   "summary": "13 points · 0 comments on Hacker News"
+   "summary": "94 points · 10 comments on Hacker News"
   },
   {
    "title": "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro",
@@ -1354,6 +1578,14 @@
    "cat": "Mobile",
    "date": "2026-12-18T22:17:42.000Z",
    "summary": "The rest of the world, minus North America and Europe, of course."
+  },
+  {
+   "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+   "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-18T22:15:24.000Z",
+   "summary": "29 points · 14 comments on Hacker News"
   },
   {
    "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
@@ -1794,238 +2026,6 @@
    "cat": "Mobile",
    "date": "2026-12-18T19:00:23.000Z",
    "summary": "Boox tablets are great for taking notes on their own, but pairing them with Obsidian makes those notes far more useful without sacrificing convenience"
-  },
-  {
-   "title": "M 7.1 – East of Hokkaido, Japan",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-18T18:48:12.000Z",
-   "summary": "131 points · 23 comments on Hacker News"
-  },
-  {
-   "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-   "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-   "source": "Ars Technica",
-   "cat": "Software & IT",
-   "date": "2026-12-18T18:41:54.000Z",
-   "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it."
-  },
-  {
-   "title": "Friday’s Android app deals and freebies: Red Dead Redemption, Thronefall, Project Neon, more",
-   "link": "https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/",
-   "source": "9to5Google",
-   "cat": "Mobile",
-   "date": "2026-12-18T18:37:08.000Z",
-   "summary": "Joining the ongoing all-time lows on Fitbit Air and Fitbit Edge and the up to $450 price drops on Google Pixel 11 Pro XL , we have now collected Friday’s…"
-  },
-  {
-   "title": "Motorola’s Razr Flex 27 stars in its best real-life images yet",
-   "link": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-18T18:31:37.000Z",
-   "summary": "Motorola might even throw in a matching protective case."
-  },
-  {
-   "title": "Nvidia's 64GB DGX Spark costs more for half the RAM. Here's who it's still for",
-   "link": "https://www.xda-developers.com/nvidias-64gb-dgx-spark-costs-more-for-half-the-ram-heres-who-its-still-for/",
-   "source": "XDA Developers",
-   "cat": "Electronics",
-   "date": "2026-12-18T18:30:21.000Z",
-   "summary": "The RAMpocalypse comes for your local LLM boxes"
-  },
-  {
-   "title": "Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back",
-   "link": "https://www.androidauthority.com/galaxy-z-fold-8-flex-mode-unofficial-app-3748266/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-18T18:30:04.000Z",
-   "summary": "With some extra features, including better multi-window support, separate screenshots, and more."
-  },
-  {
-   "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
-   "link": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
-   "source": "9to5Mac",
-   "cat": "AI",
-   "date": "2026-12-18T18:23:30.000Z",
-   "summary": "iOS 27.4 debuted this week in beta with a handful of new features , but leaker pdfu has uncovered several other changes in the works as revealed by the code.…"
-  },
-  {
-   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "source": "Hacker News",
-   "cat": "Security",
-   "date": "2026-12-18T18:20:59.000Z",
-   "summary": "419 points · 78 comments on Hacker News"
-  },
-  {
-   "title": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
-   "link": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
-   "source": "9to5Mac",
-   "cat": "AI",
-   "date": "2026-12-18T18:07:32.000Z",
-   "summary": "Apple added support for voice-based conversational apps in CarPlay with iOS 26.4. Now there are 10 AI apps for iPhone that work with CarPlay, including three that added support this…"
-  },
-  {
-   "title": "5 cool 3D-printed gift ideas for DIYers",
-   "link": "https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-18T18:06:40.000Z",
-   "summary": "Your 3D printer opens up a whole world of possibilities for unique and custom holiday gifts for friends and loved ones. Here are some ideas."
-  },
-  {
-   "title": "Anna's Archive Torrent Swarm Triage",
-   "link": "https://project-elyx.github.io/ATor/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-18T18:06:01.000Z",
-   "summary": "1246 points · 336 comments on Hacker News"
-  },
-  {
-   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-   "link": "https://github.com/emberian/swarmholler",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-18T18:04:36.000Z",
-   "summary": "316 points · 24 comments on Hacker News"
-  },
-  {
-   "title": "Secondhand enterprise switches cost a third of new managed ones, and they do far more for a home lab",
-   "link": "https://www.xda-developers.com/secondhand-enterprise-switches-cost-third-new-ones-do-more-for-home-lab/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-18T18:00:21.000Z",
-   "summary": "They outperform consumer ones significantly"
-  },
-  {
-   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-   "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-   "source": "Ars Technica",
-   "cat": "Software & IT",
-   "date": "2026-12-18T17:59:32.000Z",
-   "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
-  },
-  {
-   "title": "Google Wallet could soon let Gemini help you add new loyalty cards, gift cards, and passes",
-   "link": "https://www.androidauthority.com/wallet-gemini-passes-3748389/",
-   "source": "Android Authority",
-   "cat": "AI",
-   "date": "2026-12-18T17:58:51.000Z",
-   "summary": "Google Wallet continues to flesh out its Gemini connectivity."
-  },
-  {
-   "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-   "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-   "source": "Ars Technica",
-   "cat": "Software & IT",
-   "date": "2026-12-18T17:45:32.000Z",
-   "summary": "Help raise a charity haul that's already near $9,000 in just a few days."
-  },
-  {
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-18T17:45:31.000Z",
-   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT…"
-  },
-  {
-   "title": "For the first time in 7 years, research teams unlock new superconductivity record",
-   "link": "https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-12-18T17:45:00.000Z",
-   "summary": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM."
-  },
-  {
-   "title": "How hot is too hot for a graphics card?",
-   "link": "https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-18T17:45:00.000Z",
-   "summary": "GPUs are built to resist hot temperatures, but there's still a point where that heat can throttle your card's performance and reduce its lifespan."
-  },
-  {
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-18T17:44:35.000Z",
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to…"
-  },
-  {
-   "title": "The Sideload 054: The open-source future of reading",
-   "link": "https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/",
-   "source": "9to5Google",
-   "cat": "Mobile",
-   "date": "2026-12-18T17:32:32.000Z",
-   "summary": "Welcome to episode 54 of The Sideload, a 9to5Google podcast. This week, Daniel is joined by Justin Mitchell, core maintainer of CrossPoint, an open-source operating system for a growing number…"
-  },
-  {
-   "title": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
-   "link": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-12-18T17:27:12.000Z",
-   "summary": "Grok Bot now works with Apple CarPlay, a week after launching on Apple Watch . CarPlay support also means Grok Bot will now work with the new Apple HomeView. more…"
-  },
-  {
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "source": "Ars Technica",
-   "cat": "Software & IT",
-   "date": "2026-12-18T17:23:52.000Z",
-   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks."
-  },
-  {
-   "title": "Apple TV changes release schedule next week for three big finales",
-   "link": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-12-18T17:23:47.000Z",
-   "summary": "Apple TV has three hit shows airing season finales next week, and those new episodes will arrive two days earlier than usual. Here are the details. more…"
-  },
-  {
-   "title": "PS5 goes through intense cigarette smoking torture tests, PlayStation Portal shaken in bags of flour",
-   "link": "https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-12-18T17:16:44.000Z",
-   "summary": "After gamers complained about console overheating, Sony revealed some of its most interesting quality and reliability tests, including a cigarette smoking test, a dust test, intense vibration testing, and more."
-  },
-  {
-   "title": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
-   "link": "https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/",
-   "source": "9to5Google",
-   "cat": "Mobile",
-   "date": "2026-12-18T17:05:00.000Z",
-   "summary": "Google scrapped plans to release a Pixel Tablet 2, but it’s abundantly clear that at least its keyboard and stylus accessories were nearly ready for release based on new software…"
-  },
-  {
-   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-   "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-   "source": "TechCrunch",
-   "cat": "Security",
-   "date": "2026-12-18T17:04:15.000Z",
-   "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing."
-  },
-  {
-   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-   "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "source": "Ars Technica",
-   "cat": "AI",
-   "date": "2026-12-18T17:00:22.000Z",
-   "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude."
-  },
-  {
-   "title": "Edible \"battery noodles\" used to power implants",
-   "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-   "source": "Ars Technica",
-   "cat": "Electronics",
-   "date": "2026-12-18T17:00:17.000Z",
-   "summary": "A biodegradable battery noodle can link up with devices in the digestive tract."
   }
  ]
 }
