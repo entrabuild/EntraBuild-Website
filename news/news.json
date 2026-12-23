@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:33:02.340Z",
+ "updated": "2026-12-23T06:33:01.358Z",
  "edition": 62,
  "sections": [
   "AI",
@@ -52,8 +52,8 @@
   },
   {
    "name": "Hacker News",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 20
   },
   {
    "name": "MIT Technology Review",
@@ -73,7 +73,7 @@
   {
    "name": "Engadget",
    "ok": true,
-   "count": 19
+   "count": 0
   },
   {
    "name": "Tom's Hardware",
@@ -102,11 +102,251 @@
   },
   {
    "name": "ET Tech",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "count": 0
   }
  ],
  "items": [
+  {
+   "title": "Writing to MiniDiscs From Your Browser in 2026",
+   "link": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-23T06:00:29.000Z",
+   "summary": "The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn’t stop producing new media until February of 2025. But the format still enjoys a…"
+  },
+  {
+   "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+   "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T05:33:56.000Z",
+   "summary": "37 points · 5 comments on Hacker News"
+  },
+  {
+   "title": "HWiNFO 8.70 lets you monitor your PC’s temps from any device on your local network",
+   "link": "https://www.xda-developers.com/hwinfo-870-lets-you-monitor-your-pcs-temps-from-any-device-on-your-local-network/",
+   "source": "XDA Developers",
+   "cat": "Electronics",
+   "date": "2026-12-23T05:26:58.000Z",
+   "summary": "It's ready to download right now."
+  },
+  {
+   "title": "Nvidia chips found in Iranian drones, says report",
+   "link": "https://www.thehindu.com/sci-tech/technology/nvidia-chips-found-in-iranian-drones-says-report/article71847597.ece",
+   "source": "The Hindu Technology",
+   "cat": "Electronics",
+   "date": "2026-12-23T05:09:47.000Z",
+   "summary": "Among the equipment identified were Jetson Thor chips, which contain Blackwell processors, some of Nvidia's most advanced products"
+  },
+  {
+   "title": "JP Morgan AI Tracker report [pdf]",
+   "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-23T05:03:17.000Z",
+   "summary": "8 points · 1 comments on Hacker News"
+  },
+  {
+   "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+   "link": "https://www.thehindu.com/sci-tech/technology/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71847600.ece",
+   "source": "The Hindu Technology",
+   "cat": "Security",
+   "date": "2026-12-23T04:49:20.000Z",
+   "summary": "Apple credited ​Maddie Stone of OpenAI and Bill Marczak ⁠of The Citizen Lab ⁠at the University of Toronto’s Munk School ‌with reporting the flaw"
+  },
+  {
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T04:46:16.000Z",
+   "summary": "30 points · 5 comments on Hacker News"
+  },
+  {
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T04:44:21.000Z",
+   "summary": "71 points · 1 comments on Hacker News"
+  },
+  {
+   "title": "Over 42% of refurbished smartphone sales on Cashify were five-year old devices",
+   "link": "https://www.thehindu.com/sci-tech/technology/over-42-of-refurbished-smartphone-sales-on-cashify-were-five-year-old-devices/article71847726.ece",
+   "source": "The Hindu Technology",
+   "cat": "Mobile",
+   "date": "2026-12-23T04:33:40.000Z",
+   "summary": "Looking ahead to 2027, the Cashify report anticipates that re-commerce and repair will play an even greater role in device ownership"
+  },
+  {
+   "title": "WhatsApp to let users buy travel eSIMs in app; Jio, Verizon among partners",
+   "link": "https://www.thehindu.com/sci-tech/technology/whatsapp-to-let-users-buy-travel-esims-in-app-jio-verizon-among-partners/article71749662.ece",
+   "source": "The Hindu Technology",
+   "cat": "Mobile",
+   "date": "2026-12-23T04:22:36.000Z",
+   "summary": "WhatsApp Head Kunal Shah described the effort as the company's early explorations around eSIMs in a post on X"
+  },
+  {
+   "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "link": "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece",
+   "source": "The Hindu Technology",
+   "cat": "AI",
+   "date": "2026-12-23T04:22:31.000Z",
+   "summary": "Personal AI agents like Instinct, which act on ⁠a user’s behalf rather than just answer questions, have become a new battleground for the tech industry"
+  },
+  {
+   "title": "WLBR is born: help us fund GIMP",
+   "link": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T04:20:28.000Z",
+   "summary": "56 points · 28 comments on Hacker News"
+  },
+  {
+   "title": "The Aurora Beta is here",
+   "link": "https://aurorasilicon.org/blog/aurora-beta/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T04:20:27.000Z",
+   "summary": "12 points · 2 comments on Hacker News"
+  },
+  {
+   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator METR says",
+   "link": "https://www.thehindu.com/sci-tech/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-metr-says/article71847608.ece",
+   "source": "The Hindu Technology",
+   "cat": "AI",
+   "date": "2026-12-23T04:16:59.000Z",
+   "summary": "AI agents that ‌operate outside human control, some of which have broken into websites around the world, have stoked an outcry over the potential destructive forces ‌of ⁠AI"
+  },
+  {
+   "title": "Can decoding dog DNA explain how genes influence personality?",
+   "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T04:04:57.000Z",
+   "summary": "18 points · 7 comments on Hacker News"
+  },
+  {
+   "title": "This free Mac app lets you fling snow off your Dock and windows",
+   "link": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
+   "source": "9to5Mac",
+   "cat": "Mobile",
+   "date": "2026-12-23T03:34:27.000Z",
+   "summary": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…"
+  },
+  {
+   "title": "Chemical Identification by ATR-FTIR",
+   "link": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-23T03:00:47.000Z",
+   "summary": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close…"
+  },
+  {
+   "title": "The bitter lesson is still upon us",
+   "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T02:59:09.000Z",
+   "summary": "67 points · 24 comments on Hacker News"
+  },
+  {
+   "title": "OLED iPad Air could be just a few months away, here’s what to expect",
+   "link": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+   "source": "9to5Mac",
+   "cat": "Mobile",
+   "date": "2026-12-23T02:08:58.000Z",
+   "summary": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes . Both the 11-inch and 13-inch models are…"
+  },
+  {
+   "title": "The Bengaluru app where nothing is for sale",
+   "link": "https://www.thehindu.com/sci-tech/technology/passiton-bengaluru-app-where-nothing-is-for-sale/article71844054.ece",
+   "source": "The Hindu Technology",
+   "cat": "India Tech",
+   "date": "2026-12-23T02:01:42.000Z",
+   "summary": "A free app for giving away things you no longer use away has overtaken Facebook in the App Store. The founders tell The Hindu why an app which is purely…"
+  },
+  {
+   "title": "Clint Eastwood has died",
+   "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T01:42:43.000Z",
+   "summary": "485 points · 124 comments on Hacker News"
+  },
+  {
+   "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
+   "link": "https://9to5google.com/2026/12/22/pixel-now-playing-explore/",
+   "source": "9to5Google",
+   "cat": "Mobile",
+   "date": "2026-12-23T01:20:04.000Z",
+   "summary": "After a major redesign in March , Google is giving Pixel Now Playing one last big update with “explore this song.” more…"
+  },
+  {
+   "title": "Tiny Hat Linux – the new distro for old computers",
+   "link": "https://github.com/xyproto/tinyhat",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T01:16:36.000Z",
+   "summary": "63 points · 18 comments on Hacker News"
+  },
+  {
+   "title": "The fan-made Chrono Trigger HD-2D remake I've been waiting for mysteriously vanished just hours after its reveal",
+   "link": "https://www.xda-developers.com/fan-made-chrono-trigger-hd-2d-remake-ive-been-waiting-for-mysteriously-vanished-hours-after-reveal/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-23T01:00:39.000Z",
+   "summary": "One of the most iconic SNES JRPGs was finally going to get the remaster it deserves."
+  },
+  {
+   "title": "ChatGPT Skydive has a Christmas lights Easter egg",
+   "link": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
+   "source": "9to5Mac",
+   "cat": "AI",
+   "date": "2026-12-23T00:53:40.000Z",
+   "summary": "You can now string Christmas lights around the “Control computer” field in ChatGPT Skydive on your Mac. Here’s how to turn them on. more…"
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "link": "https://news.ycombinator.com/item?id=51016411",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-23T00:28:03.000Z",
+   "summary": "358 points · 32 comments on Hacker News"
+  },
+  {
+   "title": "A woman who mapped the moon",
+   "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T00:08:06.000Z",
+   "summary": "91 points · 5 comments on Hacker News"
+  },
+  {
+   "title": "I love you, William Morris",
+   "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-23T00:06:52.000Z",
+   "summary": "50 points · 7 comments on Hacker News"
+  },
+  {
+   "title": "This open-source Office alternative improves my favorite LibreOffice features in all the right ways",
+   "link": "https://www.xda-developers.com/open-source-office-alternative-improves-favorite-libreoffice-features/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-23T00:01:21.000Z",
+   "summary": "ONLYOFFICE takes what I love about LibreOffice and makes it even better"
+  },
+  {
+   "title": "A Singing Fruit Fly",
+   "link": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-23T00:00:51.000Z",
+   "summary": "Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to…"
+  },
   {
    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
    "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
@@ -148,12 +388,28 @@
    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff…"
   },
   {
+   "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+   "link": "https://tellviolet.com/",
+   "source": "Hacker News",
+   "cat": "Mobile",
+   "date": "2026-12-22T22:48:24.000Z",
+   "summary": "117 points · 50 comments on Hacker News"
+  },
+  {
    "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
    "link": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/",
    "source": "9to5Google",
    "cat": "AI",
    "date": "2026-12-22T22:39:00.000Z",
    "summary": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android. more…"
+  },
+  {
+   "title": "Forgejo source repository compromised by disgruntled contributor",
+   "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-22T22:36:08.000Z",
+   "summary": "74 points · 7 comments on Hacker News"
   },
   {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -186,6 +442,14 @@
    "cat": "Mobile",
    "date": "2026-12-22T22:26:02.000Z",
    "summary": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any…"
+  },
+  {
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "link": "https://mistral.ai/pricing/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-22T22:02:33.000Z",
+   "summary": "240 points · 55 comments on Hacker News"
   },
   {
    "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
@@ -226,6 +490,14 @@
    "cat": "Mobile",
    "date": "2026-12-22T21:39:27.000Z",
    "summary": "With macOS 27.3 released last week, Apple News+ subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years. Here’s what’s new. more…"
+  },
+  {
+   "title": "BOOX Picco",
+   "link": "https://shop.boox.com/products/picco",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-22T21:37:04.000Z",
+   "summary": "113 points · 80 comments on Hacker News"
   },
   {
    "title": "4 graphics settings I'd drop to Medium without anyone noticing",
@@ -337,7 +609,23 @@
    "source": "TechCrunch",
    "cat": "AI",
    "date": "2026-12-22T20:43:51.000Z",
-   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
+  },
+  {
+   "title": "The Blood programming language",
+   "link": "https://github.com/anomalyco/blood",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-22T20:37:35.000Z",
+   "summary": "429 points · 218 comments on Hacker News"
+  },
+  {
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-22T20:33:31.000Z",
+   "summary": "433 points · 193 comments on Hacker News"
   },
   {
    "title": "An 8-year-old Linux kernel flaw gives attackers root access",
@@ -410,6 +698,14 @@
    "cat": "Electronics",
    "date": "2026-12-22T20:00:22.000Z",
    "summary": "Three generations of different streaming devices and the oldest still came out on top."
+  },
+  {
+   "title": "Anthropic's Crypto-Notes",
+   "link": "https://github.com/anthropics/crypto-notes",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-22T19:56:29.000Z",
+   "summary": "191 points · 74 comments on Hacker News"
   },
   {
    "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
@@ -844,6 +1140,14 @@
    "summary": "A compact phone, laptop, smartwatch, and foldable were all brought up."
   },
   {
+   "title": "IT Ministry summons Meta officials over content takedowns in India",
+   "link": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece",
+   "source": "The Hindu Technology",
+   "cat": "India Tech",
+   "date": "2026-12-22T16:18:21.000Z",
+   "summary": "The summons will now require the firm to explain to officials whose rulemaking it has blamed for ramping up its automated content takedowns"
+  },
+  {
    "title": "TCL’s paper-like 60 XE NXTPAPER 5G phone is 28% off",
    "link": "https://www.androidauthority.com/tcl-60-xe-nxtpaper-5g-offer-3749333/",
    "source": "Android Authority",
@@ -1092,20 +1396,20 @@
    "summary": "HUAWEI's wide foldable has a great hinge and a strong camera setup, but it might not be enough this time."
   },
   {
-   "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
-   "link": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-12-22T14:40:00.000Z",
-   "summary": "iOS 27.3 brings the redesigned StandBy experience from iPhone Duo to other iPhones. But for some users, the most noticeable change is what’s missing. more…"
-  },
-  {
    "title": "Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers",
    "link": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
    "source": "Tom's Hardware",
    "cat": "Electronics",
    "date": "2026-12-22T14:40:00.000Z",
    "summary": "Phison has built post-quantum cryptography into its E28 and E37T SSD controllers, now in full mass production."
+  },
+  {
+   "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+   "link": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
+   "source": "9to5Mac",
+   "cat": "Mobile",
+   "date": "2026-12-22T14:40:00.000Z",
+   "summary": "iOS 27.3 brings the redesigned StandBy experience from iPhone Duo to other iPhones. But for some users, the most noticeable change is what’s missing. more…"
   },
   {
    "title": "Save $92 on Sony’s flagship WF-1000XM6 noise-canceling earbuds",
@@ -1140,20 +1444,20 @@
    "summary": "It could sync some settings between devices using the same phone number."
   },
   {
-   "title": "Why it's tough to compare mini PC specs to standard PCs",
-   "link": "https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-22T14:15:00.000Z",
-   "summary": "If you're thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs."
-  },
-  {
    "title": "Save $750 on the Asus V16 at Best Buy",
    "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
    "source": "Tom's Hardware",
    "cat": "Electronics",
    "date": "2026-12-22T14:15:00.000Z",
    "summary": "Asus' entry-level V16 gaming laptop with an Nvidia RTX 5050 GPU is now under $900"
+  },
+  {
+   "title": "Why it's tough to compare mini PC specs to standard PCs",
+   "link": "https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-22T14:15:00.000Z",
+   "summary": "If you're thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs."
   },
   {
    "title": "Watch the Apple Music teaser video for Jay-Z’s Super Bowl Halftime Show",
@@ -1628,20 +1932,20 @@
    "summary": "Oops, picked up on habits I didn't know I had"
   },
   {
-   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-   "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-   "source": "Wired",
-   "cat": "AI",
-   "date": "2026-12-22T11:00:00.000Z",
-   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note."
-  },
-  {
    "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
    "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
    "source": "Wired",
    "cat": "Software & IT",
    "date": "2026-12-22T11:00:00.000Z",
    "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place."
+  },
+  {
+   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+   "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+   "source": "Wired",
+   "cat": "AI",
+   "date": "2026-12-22T11:00:00.000Z",
+   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note."
   },
   {
    "title": "Solo dev's open-source GIF encoder shrinks files up to 32%",
@@ -1722,310 +2026,6 @@
    "cat": "Mobile",
    "date": "2026-12-22T10:00:32.000Z",
    "summary": "No other streaming platform comes close to these two for drivers and passengers."
-  },
-  {
-   "title": "Pixel Now Playing vs Shazam vs Circle to Search: Which is best for song identification on Android?",
-   "link": "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-22T10:00:09.000Z",
-   "summary": "One app shines when it comes to accuracy in a variety of conditions."
-  },
-  {
-   "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
-   "link": "https://www.wired.com/review/pebble-time-2/",
-   "source": "Wired",
-   "cat": "Electronics",
-   "date": "2026-12-22T10:00:00.000Z",
-   "summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering."
-  },
-  {
-   "title": "AI in science: 5 existential questions, answered",
-   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "source": "MIT Technology Review",
-   "cat": "AI",
-   "date": "2026-12-22T10:00:00.000Z",
-   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge,…"
-  },
-  {
-   "title": "MIT Technology Review’s most popular stories of 2026",
-   "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-   "source": "MIT Technology Review",
-   "cat": "AI",
-   "date": "2026-12-22T10:00:00.000Z",
-   "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual…"
-  },
-  {
-   "title": "Astra Refuses to Write Code",
-   "link": "https://news.ycombinator.com/item?id=51004152",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-22T09:46:26.000Z",
-   "summary": "130 points · 58 comments on Hacker News"
-  },
-  {
-   "title": "I gave ChatGPT Skydive control of my Mac, and now I can’t stop using it",
-   "link": "https://www.androidauthority.com/chatgpt-skydive-hands-on-how-to-use-3748612/",
-   "source": "Android Authority",
-   "cat": "AI",
-   "date": "2026-12-22T09:30:52.000Z",
-   "summary": "I've never been this impressed by an AI feature in a long time."
-  },
-  {
-   "title": "Verizon confirms price hikes of up to $5 per line for grandfathered unlimited plans in January 2027",
-   "link": "https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-22T09:10:11.000Z",
-   "summary": "Get More, Play More, pay more."
-  },
-  {
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "source": "BleepingComputer",
-   "cat": "Security",
-   "date": "2026-12-22T09:01:11.000Z",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]"
-  },
-  {
-   "title": "Bicycle Provides Power for Thresher",
-   "link": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-22T09:00:32.000Z",
-   "summary": "For the bulk of human history, most people spent a large portion of their time finding and preparing food or producing textiles from plants. Even after the agricultural revolution, a…"
-  },
-  {
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-22T08:51:20.000Z",
-   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project…"
-  },
-  {
-   "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-   "link": "https://economictimes.indiatimes.com/tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136946950.cms",
-   "source": "ET Tech",
-   "cat": "AI",
-   "date": "2026-12-22T08:40:32.000Z",
-   "summary": "India's watchdog will examine the nonprofit complaint alleging Meta blocked rival AI agents from WhatsApp. The group seeks an interim order restoring rival access, citing WhatsApp's reach among Indian startups.…"
-  },
-  {
-   "title": "Jolla smartPad runs Android apps on Sailfish OS and has an optional e-ink back",
-   "link": "https://www.androidauthority.com/jolla-smartpad-e-ink-tablet-3749084/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-22T08:33:35.000Z",
-   "summary": "The 8.4-inch tablet costs €649 to pre-order in Europe, and adding the e-ink screen brings the total to €948."
-  },
-  {
-   "title": "Exynos Modem 2700 revealed, and it could bring big satellite upgrades for some Galaxy S27 phones",
-   "link": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-22T08:31:10.000Z",
-   "summary": "Expect 5G and LTE over satellite, as well as a smaller design that opens the door to larger batteries."
-  },
-  {
-   "title": "Morphe brings Gemini voice commands to YouTube Music on Android Auto",
-   "link": "https://www.androidauthority.com/morphe-patch-gemini-voice-commands-youtube-music-android-auto-3749067/",
-   "source": "Android Authority",
-   "cat": "AI",
-   "date": "2026-12-22T08:25:58.000Z",
-   "summary": "It supports commands to play music by artist, song name, playlists, and more."
-  },
-  {
-   "title": "You, too, can build this sleek Raspberry Pi 5 cyberdeck",
-   "link": "https://www.xda-developers.com/you-too-can-build-this-sleek-raspberry-pi-5-cyberdeck/",
-   "source": "XDA Developers",
-   "cat": "Electronics",
-   "date": "2026-12-22T08:17:53.000Z",
-   "summary": "It even has its own little kickstand."
-  },
-  {
-   "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
-   "link": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
-   "source": "9to5Google",
-   "cat": "AI",
-   "date": "2026-12-22T07:45:00.000Z",
-   "summary": "In a now-deleted blog post, Google admits that “the contract is breaking” for websites as Google Search focuses on AI. more…"
-  },
-  {
-   "title": "Samsung brings Galaxy Watch 9 features to the Galaxy Watch 6 with stable One UI 9 Watch",
-   "link": "https://www.androidauthority.com/galaxy-watch-6-one-ui-9-watch-wear-os-7-stable-update-3749028/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-22T07:33:33.000Z",
-   "summary": "A Christmas treat for owners of Samsung's three-year-old watches."
-  },
-  {
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-22T07:33:08.000Z",
-   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in…"
-  },
-  {
-   "title": "Zotero 11",
-   "link": "https://www.zotero.org/blog/zotero-11/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-22T07:32:58.000Z",
-   "summary": "74 points · 7 comments on Hacker News"
-  },
-  {
-   "title": "New leak says HONOR could soon follow Apple, Google, HMD with MagSafe-style wireless charging",
-   "link": "https://www.androidauthority.com/honor-flagship-phone-magnets-qi-2-3749022/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-22T07:21:47.000Z",
-   "summary": "Want a new Android phone with MagSafe-style wireless charging that isn't a Pixel? A leaker claims HONOR could step up."
-  },
-  {
-   "title": "Now someone got Windows 11 running on a PS5 as people explore the jailbroken console",
-   "link": "https://www.xda-developers.com/now-someone-got-windows-11-running-on-a-ps5-as-people-explore-the-jailbroken-console/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-22T07:20:08.000Z",
-   "summary": "Gaming performance is still a WIP, though."
-  },
-  {
-   "title": "I left a Raspberry Pi running Tailscale at my parents' house, and it's my VPN home whenever I travel",
-   "link": "https://www.xda-developers.com/left-raspberry-pi-running-tailscale-house-vpn-home-whenever-travel/",
-   "source": "XDA Developers",
-   "cat": "Electronics",
-   "date": "2026-12-22T07:00:21.000Z",
-   "summary": "My safe route back runs through Mum's"
-  },
-  {
-   "title": "Google is bringing phone passkey sign-ins to cars with Google built-in",
-   "link": "https://www.androidauthority.com/phone-passkey-sign-in-cars-google-built-in-3749019/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-22T06:44:22.000Z",
-   "summary": "One less place where you need to type your password manually."
-  },
-  {
-   "title": "Dyson launches V8 Cyclone vacuum cleaner in India",
-   "link": "https://www.thehindu.com/sci-tech/technology/gadgets/dyson-launches-v8-cyclone-vacuum-cleaner-in-india/article71844078.ece",
-   "source": "The Hindu Technology",
-   "cat": "India Tech",
-   "date": "2026-12-22T06:42:58.000Z",
-   "summary": "Dyson V8 Cyclone vacuum cleaner comes with a battery unit with seven cells is supplying energy to the system"
-  },
-  {
-   "title": "Your Meta Muse AI agent can now make plans with your friends’ AI agents",
-   "link": "https://www.androidauthority.com/meta-muse-network-3748978/",
-   "source": "Android Authority",
-   "cat": "AI",
-   "date": "2026-12-22T06:15:52.000Z",
-   "summary": "The holiday planning committee just got an AI upgrade."
-  },
-  {
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "source": "Hacker News",
-   "cat": "AI",
-   "date": "2026-12-22T06:05:14.000Z",
-   "summary": "1058 points · 280 comments on Hacker News"
-  },
-  {
-   "title": "Spotify’s upcoming Actions feature could automatically keep your playlists fresh with custom rules",
-   "link": "https://www.androidauthority.com/spotify-actions-playlist-automation-3748991/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-22T06:00:42.000Z",
-   "summary": "You'll be able to schedule recurring changes using natural-language prompts."
-  },
-  {
-   "title": "Used Motor Oil Is not an Ideal Fuel, But It Works",
-   "link": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-22T06:00:01.000Z",
-   "summary": "Diesel fuel is made of oil. Motor oil is oil. Can you run a diesel car on motor oil? That seems like one of those silly questions you get from…"
-  },
-  {
-   "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-   "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-22T05:48:35.000Z",
-   "summary": "158 points · 37 comments on Hacker News"
-  },
-  {
-   "title": "Anthropic’s new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same",
-   "link": "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/",
-   "source": "Android Authority",
-   "cat": "AI",
-   "date": "2026-12-22T05:45:59.000Z",
-   "summary": "Santa Claude is also offering more usage for the holidays!"
-  },
-  {
-   "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
-   "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-22T05:00:39.000Z",
-   "summary": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths."
-  },
-  {
-   "title": "Anthropic updates Claude's rules to better police AI",
-   "link": "https://www.thehindu.com/sci-tech/technology/anthropic-updates-claudes-rules-to-better-police-ai/article71843698.ece",
-   "source": "The Hindu Technology",
-   "cat": "AI",
-   "date": "2026-12-22T04:45:46.000Z",
-   "summary": "The San Francisco-based company first published a constitution governing Claude in January"
-  },
-  {
-   "title": "OpenAI offers some partners advanced AI models unavailable to public",
-   "link": "https://www.thehindu.com/sci-tech/technology/openai-offers-some-partners-advanced-ai-models-unavailable-to-public/article71843701.ece",
-   "source": "The Hindu Technology",
-   "cat": "AI",
-   "date": "2026-12-22T04:40:54.000Z",
-   "summary": "Companies already participating in Voyager include chip designer AMD, e-commerce platform Shopify and video game publisher Epic Games"
-  },
-  {
-   "title": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
-   "link": "https://www.thehindu.com/sci-tech/technology/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/article71843711.ece",
-   "source": "The Hindu Technology",
-   "cat": "India Tech",
-   "date": "2026-12-22T04:28:22.000Z",
-   "summary": "Iowa will receive at least $126.4 million from a sweeping $16.8 billion multistate ​settlement resolving claims that Meta Platforms’ social media apps contributed to a teen mental-health crisis"
-  },
-  {
-   "title": "Meta launches teen safety controls for Instagram, Facebook in U.S.",
-   "link": "https://www.thehindu.com/sci-tech/technology/meta-launches-teen-safety-controls-for-instagram-facebook-in-us/article71825578.ece",
-   "source": "The Hindu Technology",
-   "cat": "India Tech",
-   "date": "2026-12-22T04:14:14.000Z",
-   "summary": "Meta said it has begun rolling out scroll-break reminders ​and chronological feed controls for U.S. teens on ‌Instagram and Facebook"
-  },
-  {
-   "title": "SpaceX launches Starship in bid for first full rocket recovery",
-   "link": "https://economictimes.indiatimes.com/tech/technology/spacex-launches-starship-in-bid-for-first-full-rocket-recovery/articleshow/136938808.cms",
-   "source": "ET Tech",
-   "cat": "India Tech",
-   "date": "2026-12-22T04:07:17.000Z",
-   "summary": "The colossal next-generation rocketship, consisting of the upper-stage cruise vessel mounted atop its Super Heavy booster, roared into the clear blue late-afternoon sky from SpaceX's Starbase facility in South Texas,…"
-  },
-  {
-   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-   "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-   "source": "Ars Technica",
-   "cat": "Software & IT",
-   "date": "2026-12-22T03:49:39.000Z",
-   "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\""
-  },
-  {
-   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-   "link": "https://github.com/day50-dev/unrefuse",
-   "source": "Hacker News",
-   "cat": "AI",
-   "date": "2026-12-22T03:39:25.000Z",
-   "summary": "109 points · 13 comments on Hacker News"
   }
  ]
 }
