@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:00:27.803Z",
+ "updated": "2026-12-26T06:40:04.750Z",
  "edition": 65,
  "sections": [
   "AI",
@@ -52,8 +52,8 @@
   },
   {
    "name": "Hacker News",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 20
   },
   {
    "name": "MIT Technology Review",
@@ -108,6 +108,294 @@
  ],
  "items": [
   {
+   "title": "Sunset Vibes with a Camper Van Night Light",
+   "link": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-26T06:00:00.000Z",
+   "summary": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is “farming aura” as the cool kids might say. This…"
+  },
+  {
+   "title": "Goodbye, Indie Hacking",
+   "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+   "source": "Hacker News",
+   "cat": "Security",
+   "date": "2026-12-26T04:40:48.000Z",
+   "summary": "64 points · 44 comments on Hacker News"
+  },
+  {
+   "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+   "link": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+   "source": "ET Tech",
+   "cat": "India Tech",
+   "date": "2026-12-26T03:36:37.000Z",
+   "summary": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts…"
+  },
+  {
+   "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+   "link": "https://economictimes.indiatimes.com/tech/technology/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says/articleshow/137052634.cms",
+   "source": "ET Tech",
+   "cat": "Security",
+   "date": "2026-12-26T03:31:42.000Z",
+   "summary": "\"Our investigations enabled us to contain the incident and establish, with a high degree of certainty, that certain data relating to payment transactions, including card details, had been stolen,\" Nexi…"
+  },
+  {
+   "title": "What the App Store reveals about how people spent Christmas Day",
+   "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+   "source": "9to5Mac",
+   "cat": "Mobile",
+   "date": "2026-12-26T03:14:29.000Z",
+   "summary": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of…"
+  },
+  {
+   "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need",
+   "link": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-26T03:00:00.000Z",
+   "summary": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to…"
+  },
+  {
+   "title": "H.264 was too slow for the ESP32-S3, so someone used Claude to make a better codec",
+   "link": "https://www.xda-developers.com/h264-was-too-slow-for-the-esp32-s3-so-someone-used-claude-to-make-a-better-codec/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-12-26T02:40:59.000Z",
+   "summary": "You can download it for yourself."
+  },
+  {
+   "title": "FTLC is a _fast_ C and C++ compiler",
+   "link": "https://github.com/rysana-os/ftlc",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T02:35:56.000Z",
+   "summary": "16 points · 5 comments on Hacker News"
+  },
+  {
+   "title": "In-browser STM32 bare metal Arduino-like IDE",
+   "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+   "source": "Hacker News",
+   "cat": "Electronics",
+   "date": "2026-12-26T01:53:14.000Z",
+   "summary": "30 points · 2 comments on Hacker News"
+  },
+  {
+   "title": "Micro Theft ESP32 is the perfect game for tinkerers who have GTA 6 FOMO",
+   "link": "https://www.xda-developers.com/micro-theft-esp32-is-the-perfect-game-for-tinkerers-who-have-gta-6-fomo/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-26T01:33:45.000Z",
+   "summary": "It runs off a 240x240 screen."
+  },
+  {
+   "title": "The Windows Run dialog is 30 years old, and it's still faster than the Start menu for almost everything I do",
+   "link": "https://www.xda-developers.com/the-windows-run-dialog-is-30-years-old-and-its-still-faster-than-the-start-menu-for-almost-everything-i-do/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-26T01:01:20.000Z",
+   "summary": "Windows Run dialog beats Start for the things I open most, and it's been doing it for 30 years"
+  },
+  {
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "source": "Hacker News",
+   "cat": "Electronics",
+   "date": "2026-12-26T00:39:14.000Z",
+   "summary": "53 points · 31 comments on Hacker News"
+  },
+  {
+   "title": "Dolphin Progress Release 2612",
+   "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T00:37:41.000Z",
+   "summary": "90 points · 20 comments on Hacker News"
+  },
+  {
+   "title": "Hardening Neural Networks for Space",
+   "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-26T00:19:57.000Z",
+   "summary": "27 points · 5 comments on Hacker News"
+  },
+  {
+   "title": "Qwen4 can do most of what Claude could a year ago, and it runs on my 8GB GPU",
+   "link": "https://www.xda-developers.com/qwen4-can-do-most-of-what-claude-could-a-year-ago-and-it-runs-on-my-8gb-gpu/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-12-26T00:00:20.000Z",
+   "summary": "It codes, it answers my queries, it designs, and it does it all for free"
+  },
+  {
+   "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
+   "link": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-26T00:00:00.000Z",
+   "summary": "There’s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style…"
+  },
+  {
+   "title": "A look back at the European unicorns of 2026",
+   "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "source": "TechCrunch",
+   "cat": "Software & IT",
+   "date": "2026-12-25T23:45:00.000Z",
+   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week."
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "cat": "AI",
+   "date": "2026-12-25T23:25:29.000Z",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and…"
+  },
+  {
+   "title": "Evil Attractor States in LLMs",
+   "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-25T23:17:07.000Z",
+   "summary": "161 points · 102 comments on Hacker News"
+  },
+  {
+   "title": "Starting my car now triggers my entire phone routine, and I never touch a setting",
+   "link": "https://www.xda-developers.com/starting-my-car-now-triggers-my-entire-phone-routine-and-i-never-touch-a-setting/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-25T23:00:20.000Z",
+   "summary": "Samsung's Modes & Routines can silence alerts, set a volume and queue music, while Android Auto stays the trigger."
+  },
+  {
+   "title": "150 Years of the Telephone",
+   "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T22:34:07.000Z",
+   "summary": "81 points · 24 comments on Hacker News"
+  },
+  {
+   "title": "I used Claude Code to make a $1 NFC tag control my entire productivity setup",
+   "link": "https://www.xda-developers.com/used-claude-code-to-make-nfc-tag-control-my-entire-productivity-setup/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-12-25T22:30:20.000Z",
+   "summary": "I outsourced my self-control to a $1 sticker"
+  },
+  {
+   "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+   "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+   "source": "9to5Mac",
+   "cat": "Mobile",
+   "date": "2026-12-25T22:28:40.000Z",
+   "summary": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month.…"
+  },
+  {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "cat": "Security",
+   "date": "2026-12-25T22:10:54.000Z",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled…"
+  },
+  {
+   "title": "If your gigabit internet keeps topping out at 94Mbps, I know exactly where I'd look first",
+   "link": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-25T22:00:21.000Z",
+   "summary": "Oddly specific number, I know."
+  },
+  {
+   "title": "3 free tools I run on every new PC build before I trust it",
+   "link": "https://www.xda-developers.com/free-tools-run-on-every-new-pc-build-before-trust-it/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-25T21:30:20.000Z",
+   "summary": "Sometimes a boot-up can miss fatal errors"
+  },
+  {
+   "title": "End of an Era",
+   "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T21:29:57.000Z",
+   "summary": "219 points · 205 comments on Hacker News"
+  },
+  {
+   "title": "I set up Claude Code the way its creator now does, and it's nothing like his setup nine months ago",
+   "link": "https://www.xda-developers.com/set-up-claude-code-the-way-its-creator-now-does-nothing-like-his-setup-nine-months-ago/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-12-25T21:00:21.000Z",
+   "summary": "Keeping up with the Chernys"
+  },
+  {
+   "title": "It’s a Christmas E-ink Bauble Miracle!",
+   "link": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-25T21:00:07.000Z",
+   "summary": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series…"
+  },
+  {
+   "title": "Your next set of power tools may include Bluetooth — here's why",
+   "link": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-25T21:00:00.000Z",
+   "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them."
+  },
+  {
+   "title": "4 things I stopped buying at the hardware store because my 3D printer makes them better",
+   "link": "https://www.xda-developers.com/4-things-i-stopped-buying-at-the-hardware-store-because-my-3d-printer-makes-them-better/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-25T20:31:20.000Z",
+   "summary": "The custom versions also fit my setup better"
+  },
+  {
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "link": "https://github.com/daedlock/hyperbox",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T20:26:59.000Z",
+   "summary": "152 points · 80 comments on Hacker News"
+  },
+  {
+   "title": "I Built a Ruby Compiler",
+   "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T20:05:39.000Z",
+   "summary": "127 points · 77 comments on Hacker News"
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-25T19:58:31.000Z",
+   "summary": "304 points · 189 comments on Hacker News"
+  },
+  {
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "link": "https://news.ycombinator.com/item?id=51053147",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T19:53:20.000Z",
+   "summary": "300 points · 514 comments on Hacker News"
+  },
+  {
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T18:32:19.000Z",
+   "summary": "156 points · 15 comments on Hacker News"
+  },
+  {
    "title": "Windows 11's File Explorer got slower because Microsoft rebuilt it on top of the old one",
    "link": "https://www.xda-developers.com/windows-11s-file-explorer-got-slower-because-microsoft-rebuilt-it-on-top-of-the-old-one/",
    "source": "XDA Developers",
@@ -122,6 +410,22 @@
    "cat": "Security",
    "date": "2026-12-25T18:28:52.000Z",
    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.…"
+  },
+  {
+   "title": "Challenging projects every programmer should try (2019)",
+   "link": "https://austinhenley.com/blog/challengingprojects.html",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T18:26:27.000Z",
+   "summary": "162 points · 82 comments on Hacker News"
+  },
+  {
+   "title": "Freenet 1.0",
+   "link": "https://freenet.org/about/news/freenet-1-0/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T18:01:56.000Z",
+   "summary": "927 points · 316 comments on Hacker News"
   },
   {
    "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
@@ -140,12 +444,36 @@
    "summary": "My smart home became more useful when I added these neat Marketplace integrations to Home Assistant"
   },
   {
+   "title": "World's largest telescope dome perform its first half-turn",
+   "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T17:57:49.000Z",
+   "summary": "111 points · 41 comments on Hacker News"
+  },
+  {
    "title": "Here's how much AppleCare cost in 2020 vs. 2026",
    "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
    "source": "Engadget",
    "cat": "Electronics",
    "date": "2026-12-25T17:45:00.000Z",
    "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more."
+  },
+  {
+   "title": "Leonard Bernstein – What is a Melody? [video]",
+   "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T17:44:51.000Z",
+   "summary": "96 points · 12 comments on Hacker News"
+  },
+  {
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-25T17:35:19.000Z",
+   "summary": "63 points · 3 comments on Hacker News"
   },
   {
    "title": "I connected my local LLM to LibreOffice, and it finally feels like a real Microsoft 365 rival",
@@ -204,6 +532,14 @@
    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack…"
   },
   {
+   "title": "Inference Cooperative",
+   "link": "https://docs.inference.coop/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-25T15:49:54.000Z",
+   "summary": "334 points · 118 comments on Hacker News"
+  },
+  {
    "title": "Common reasons your iPhone battery can drain while charging",
    "link": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
    "source": "Engadget",
@@ -228,7 +564,7 @@
    "summary": "Files-first navigation skips the dashboard, and folder browsing stays responsive on the modest test server."
   },
   {
-   "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+   "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
    "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
    "source": "Tom's Hardware",
    "cat": "Electronics",
@@ -284,7 +620,7 @@
    "summary": "First impressions matter"
   },
   {
-   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
    "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
    "source": "Tom's Hardware",
    "cat": "Electronics",
@@ -1100,14 +1436,6 @@
    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
   },
   {
-   "title": "Tell HN: Merry Christmas",
-   "link": "https://news.ycombinator.com/item?id=51039205",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T15:58:26.000Z",
-   "summary": "1171 points · 363 comments on Hacker News"
-  },
-  {
    "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
    "link": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
    "source": "Tom's Hardware",
@@ -1698,334 +2026,6 @@
    "cat": "Software & IT",
    "date": "2026-12-24T10:00:00.000Z",
    "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed."
-  },
-  {
-   "title": "AI is giving people an extreme case of future shock",
-   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "source": "MIT Technology Review",
-   "cat": "AI",
-   "date": "2026-12-24T10:00:00.000Z",
-   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some…"
-  },
-  {
-   "title": "India's AI Revolution: 1 Million GPUs, Data & the Future of AI",
-   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-ai-revolution-1-million-gpus-data-the-future-of-ai/videoshow/137010997.cms",
-   "source": "ET Tech",
-   "cat": "AI",
-   "date": "2026-12-24T09:53:59.000Z",
-   "summary": ""
-  },
-  {
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "source": "BleepingComputer",
-   "cat": "Security",
-   "date": "2026-12-24T09:49:51.000Z",
-   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]"
-  },
-  {
-   "title": "T-Mobile’s app is warning some customers against switching to new T-Mix plans (Updated: Statement)",
-   "link": "https://www.androidauthority.com/t-mobile-t-life-app-t-mix-plan-warning-3749529/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-24T09:48:35.000Z",
-   "summary": "T-Life told one customer \"We don't recommend this plan for you,\" citing the promotions they could lose."
-  },
-  {
-   "title": "T-Mobile confirms its app advises against T-Mix if it thinks you’re already on the best plan",
-   "link": "https://www.androidauthority.com/t-mobile-t-mix-t-life-warning-statement-3749745/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-24T09:45:05.000Z",
-   "summary": "The carrier tells us the T-Life warning isn't new, and explains when you can keep your phone promotions."
-  },
-  {
-   "title": "India: The Next Global Innovation Capital | AI, R&D & Population-Scale Innovation",
-   "link": "https://economictimes.indiatimes.com/tech/internet/india-the-next-global-innovation-capital-ai-rd-population-scale-innovation/videoshow/137010716.cms",
-   "source": "ET Tech",
-   "cat": "AI",
-   "date": "2026-12-24T09:44:35.000Z",
-   "summary": ""
-  },
-  {
-   "title": "Tesla makes its first Cybercab delivery to an external customer",
-   "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-24T09:29:46.000Z",
-   "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders."
-  },
-  {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "source": "The Hacker News",
-   "cat": "AI",
-   "date": "2026-12-24T09:24:19.000Z",
-   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign…"
-  },
-  {
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-24T09:24:16.000Z",
-   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2)…"
-  },
-  {
-   "title": "Fixture Based 3D Printing for No Supports",
-   "link": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-24T09:00:07.000Z",
-   "summary": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and…"
-  },
-  {
-   "title": "India’s smartphone market forecast to decline 4% in 2027",
-   "link": "https://www.thehindu.com/sci-tech/technology/indias-smartphone-market-forecast-to-decline-4-in-2027/article71852160.ece",
-   "source": "The Hindu Technology",
-   "cat": "Mobile",
-   "date": "2026-12-24T08:59:03.000Z",
-   "summary": "Persistent memory cost increases and fresh price hikes early in the year will continue to severely strain consumer affordability, particularly across entry-level and mass-market segments"
-  },
-  {
-   "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
-   "link": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece",
-   "source": "The Hindu Technology",
-   "cat": "Mobile",
-   "date": "2026-12-24T08:43:05.000Z",
-   "summary": "Nothing did not launch any flagship phone in 2026, but focused upon mid segment additions due to rising memory costs"
-  },
-  {
-   "title": "Samsung moves SmartThings API access behind paywall",
-   "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T08:12:25.000Z",
-   "summary": "137 points · 48 comments on Hacker News"
-  },
-  {
-   "title": "'Twas The Night Before Tom's Christmas 2026",
-   "link": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-12-24T08:01:00.000Z",
-   "summary": "Enjoy the 2026 holiday poem from the editors of Tom's Hardware."
-  },
-  {
-   "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-   "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-24T07:53:55.000Z",
-   "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection."
-  },
-  {
-   "title": "Derek Lowe: A Clinical Trial Nightmare",
-   "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T07:18:00.000Z",
-   "summary": "74 points · 19 comments on Hacker News"
-  },
-  {
-   "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-   "link": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T07:01:01.000Z",
-   "summary": "0 points · 0 comments on Hacker News"
-  },
-  {
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-24T06:32:03.000Z",
-   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker…"
-  },
-  {
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "link": "https://www.fermionresearch.com/research/neutrino-2/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T06:01:58.000Z",
-   "summary": "499 points · 240 comments on Hacker News"
-  },
-  {
-   "title": "Merry Christmascene!",
-   "link": "https://hackaday.com/2026/12/23/merry-christmascene/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-24T06:00:38.000Z",
-   "summary": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in…"
-  },
-  {
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-24T05:48:28.000Z",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing…"
-  },
-  {
-   "title": "Restricting children’s access to social media leads to drop in online harm: Australian study",
-   "link": "https://www.thehindu.com/news/international/restricting-childrens-access-to-social-media-leads-to-drop-in-online-harm-australian-study/article71849584.ece",
-   "source": "The Hindu Technology",
-   "cat": "India Tech",
-   "date": "2026-12-24T05:45:55.000Z",
-   "summary": "While 6.1% of children had received an intimate video or photo before the limits were enforced, six months after, that had dropped to 4.1%"
-  },
-  {
-   "title": "Tech Wrapped 2026 — A year of many firsts and failures",
-   "link": "https://www.thehindu.com/infographics/2026-12-23/tech-wrapped-2026-biggest-technology-updates-of-the-year/index.html",
-   "source": "The Hindu Technology",
-   "cat": "India Tech",
-   "date": "2026-12-24T05:45:20.000Z",
-   "summary": "Humans travelled farther into space than ever before and artificial intelligence made remarkable advances. But this year's biggest technological disruptions also exposed vulnerabilities in this increasingly connected world"
-  },
-  {
-   "title": "SpaceX confirms limiting Starlink, Starshield in Ukraine",
-   "link": "https://www.thehindu.com/sci-tech/technology/spacex-confirms-limiting-starlink-starshield-in-ukraine/article71851350.ece",
-   "source": "The Hindu Technology",
-   "cat": "India Tech",
-   "date": "2026-12-24T05:39:04.000Z",
-   "summary": "Ukrainian officials have complained at various points this year that access to the satellite internet network run by Elon Musk's space company was being throttled"
-  },
-  {
-   "title": "OpenAI just banned Codex from composing music through code",
-   "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-   "source": "Hacker News",
-   "cat": "AI",
-   "date": "2026-12-24T05:23:39.000Z",
-   "summary": "43 points · 24 comments on Hacker News"
-  },
-  {
-   "title": "The year AI went from running errands to draining wallets - and then threw a wedding",
-   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/the-year-ai-went-from-running-errands-to-draining-wallets-and-then-threw-a-wedding/articleshow/137003135.cms",
-   "source": "ET Tech",
-   "cat": "AI",
-   "date": "2026-12-24T04:46:16.000Z",
-   "summary": "In 2026, artificial intelligence moved beyond answering questions to acting on people's behalf. But as AI agents took on more tasks, they also exposed gaps in security, regulation and accountability,…"
-  },
-  {
-   "title": "AI copyright battles head into 2027 with key court rulings looming",
-   "link": "https://www.thehindu.com/sci-tech/technology/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming/article71851351.ece",
-   "source": "The Hindu Technology",
-   "cat": "AI",
-   "date": "2026-12-24T04:46:10.000Z",
-   "summary": "The cases largely turn ‌on one question: Does using copyrighted material to train AI systems qualify as fair use?"
-  },
-  {
-   "title": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just $30: Microsoft",
-   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
-   "source": "ET Tech",
-   "cat": "AI",
-   "date": "2026-12-24T04:41:49.000Z",
-   "summary": "Artificial intelligence is making cyberattacks cheaper to execute and easier to scale, with attackers increasingly using teams of AI agents to carry out tasks with limited human intervention, according to…"
-  },
-  {
-   "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
-   "link": "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece",
-   "source": "The Hindu Technology",
-   "cat": "AI",
-   "date": "2026-12-24T04:18:53.000Z",
-   "summary": "The ⁠ChatGPT maker in a report said it found no evidence ​of the incident ‌affecting anyone outside the company"
-  },
-  {
-   "title": "The IBM mainframe: How it runs and why it survives (2023)",
-   "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T03:58:11.000Z",
-   "summary": "157 points · 73 comments on Hacker News"
-  },
-  {
-   "title": "iPad mini 2026 Review: The best iPad mini yet, and perhaps an ideal reading device",
-   "link": "https://www.thehindu.com/sci-tech/technology/ipad-mini-2026-review-the-best-ipad-mini-yet-and-perhaps-an-ideal-reading-device/article71851374.ece",
-   "source": "The Hindu Technology",
-   "cat": "Mobile",
-   "date": "2026-12-24T03:25:39.000Z",
-   "summary": "This year’s iPad mini is a particularly interesting update as Apple has finally brought OLED to the mini lineup"
-  },
-  {
-   "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/articleshow/137001554.cms",
-   "source": "ET Tech",
-   "cat": "AI",
-   "date": "2026-12-24T03:14:14.000Z",
-   "summary": "The investment will be made in cash installments on a quarterly basis, the South Korean chipmaker said. It will select an external asset manager for the fund."
-  },
-  {
-   "title": "This cool ESP32-C6 e-ink air monitor runs for 80 days off a single charge",
-   "link": "https://www.xda-developers.com/this-cool-esp32-c6-e-ink-air-monitor-runs-for-80-days-off-a-single-charge/",
-   "source": "XDA Developers",
-   "cat": "Electronics",
-   "date": "2026-12-24T03:06:43.000Z",
-   "summary": "And that was on its power-hungry mode."
-  },
-  {
-   "title": "How Animal Cells Encode Their Position in the Body",
-   "link": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-24T03:00:48.000Z",
-   "summary": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the…"
-  },
-  {
-   "title": "Nvidia CEO reiterates call for U.S. chip exports",
-   "link": "https://www.thehindu.com/sci-tech/technology/nvidia-ceo-reiterates-call-for-us-chip-exports/article71847598.ece",
-   "source": "The Hindu Technology",
-   "cat": "Electronics",
-   "date": "2026-12-24T02:57:33.000Z",
-   "summary": "Mr. Huang announced a major change to Nvidia's business model ahead of his third hearing in Washington on December 10"
-  },
-  {
-   "title": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\"",
-   "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
-   "source": "ET Tech",
-   "cat": "AI",
-   "date": "2026-12-24T02:57:27.000Z",
-   "summary": "OpenAI Chief Executive Officer Sam Altman has proposed to the US government of creation of a new federal agency to oversee the most advanced artificial intelligence systems, warning that AI…"
-  },
-  {
-   "title": "After 27 years, Lego Racers got new fan-made tracks with help from the original developers",
-   "link": "https://www.xda-developers.com/after-27-years-lego-racers-got-new-fan-made-tracks-with-help-from-the-original-developers/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-24T02:45:36.000Z",
-   "summary": "It even includes a previously-scrapped track."
-  },
-  {
-   "title": "India’s mainline smartphone retailers eye 2027 downturn",
-   "link": "https://www.thehindu.com/sci-tech/technology/indias-mainline-smartphone-retailers-eye-2027-downturn/article71851347.ece",
-   "source": "The Hindu Technology",
-   "cat": "Mobile",
-   "date": "2026-12-24T02:41:03.000Z",
-   "summary": "Rising prices and e-commerce discounting fuel widespread pessimism, with 70% of offline partners bracing for lower unit sales in 2027"
-  },
-  {
-   "title": "Microsoft fixed an annoying Office bug that logged people out because the apps kept fighting each other",
-   "link": "https://www.xda-developers.com/microsoft-fixed-an-annoying-office-bug-that-logged-people-out-because-the-apps-kept-fighting-each-other/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-24T01:54:04.000Z",
-   "summary": "They've been calmed down, fortunately."
-  },
-  {
-   "title": "Daily Quiz: On Game Awards",
-   "link": "https://www.thehindu.com/sci-tech/technology/daily-quiz-on-game-awards/article71851286.ece",
-   "source": "The Hindu Technology",
-   "cat": "India Tech",
-   "date": "2026-12-24T01:19:21.000Z",
-   "summary": "A quiz on the many accolades and reveals at the recently held Game Awards"
-  },
-  {
-   "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
-   "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-   "source": "The Hindu Technology",
-   "cat": "India Tech",
-   "date": "2026-12-24T01:18:42.000Z",
-   "summary": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have…"
   }
  ]
 }
