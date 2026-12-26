@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:40:04.750Z",
+ "updated": "2026-12-26T13:44:02.369Z",
  "edition": 65,
  "sections": [
   "AI",
@@ -108,6 +108,350 @@
  ],
  "items": [
   {
+   "title": "I replaced 4 paid subscriptions with one open-source tool",
+   "link": "https://www.xda-developers.com/i-replaced-4-paid-subscriptions-with-one-open-source-tool/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-26T13:30:20.000Z",
+   "summary": "The Swiss Army knife of open-source."
+  },
+  {
+   "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
+   "link": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-12-26T13:30:00.000Z",
+   "summary": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations."
+  },
+  {
+   "title": "I am switching from OneNote to Obsidian just because of this free third-party plugin",
+   "link": "https://www.xda-developers.com/switching-from-onenote-to-obsidian-just-because-of-this-free-third-party-plugin/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-26T13:16:21.000Z",
+   "summary": "One plugin tipped the scales"
+  },
+  {
+   "title": "Which smart glasses have the best battery life?",
+   "link": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-26T13:15:00.000Z",
+   "summary": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly."
+  },
+  {
+   "title": "6 surprising things you can do with your Ring camera",
+   "link": "https://www.engadget.com/2352426/ring-camera-surprising-uses/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-26T13:15:00.000Z",
+   "summary": "How to use a Ring doorbell camera beyond motion alerts: Alexa routines, Quick Replies, Search Party, Snapshot Capture and Familiar Faces, explained."
+  },
+  {
+   "title": "Simpler, Faster, Alternative to Nix",
+   "link": "https://namios.dev/#",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T13:08:10.000Z",
+   "summary": "20 points · 1 comments on Hacker News"
+  },
+  {
+   "title": "Claude Code brought back the smart home gadgets their makers abandoned, and they work better than they did with the cloud",
+   "link": "https://www.xda-developers.com/claude-code-brought-back-the-smart-home-gadgets-their-makers-abandoned/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-12-26T13:00:21.000Z",
+   "summary": "We're big fans of repurposed gadgets saved from the e-waste heap"
+  },
+  {
+   "title": "One company says Congress just gave it a green light for deep-sea mining",
+   "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+   "source": "The Verge",
+   "cat": "Software & IT",
+   "date": "2026-12-26T13:00:00.000Z",
+   "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and…"
+  },
+  {
+   "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199",
+   "link": "https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-12-26T13:00:00.000Z",
+   "summary": "With 2026 nearly over, you've still got time to pick up a Bambu Lab 3D printer before the new year at a discounted price, with printers starting from $199."
+  },
+  {
+   "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game",
+   "link": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-12-26T12:40:00.000Z",
+   "summary": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld."
+  },
+  {
+   "title": "I stripped the bloatware from my laptop in minutes with this free, open-source tool",
+   "link": "https://www.xda-developers.com/this-free-open-source-tool-stripped-bloatware-from-my-laptop-in-minutes/",
+   "source": "XDA Developers",
+   "cat": "Electronics",
+   "date": "2026-12-26T12:30:20.000Z",
+   "summary": "Windows bloatware never stood a chance against this tool."
+  },
+  {
+   "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+   "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+   "source": "Tom's Hardware",
+   "cat": "AI",
+   "date": "2026-12-26T12:15:00.000Z",
+   "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space."
+  },
+  {
+   "title": "A Year of GrapheneOS",
+   "link": "https://mossward.li/articles/a-year-of-grapheneos/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T12:09:13.000Z",
+   "summary": "12 points · 2 comments on Hacker News"
+  },
+  {
+   "title": "I spent an evening in MSI Afterburner's curve editor, and my RTX graphics card runs cooler and quieter at stock speed",
+   "link": "https://www.xda-developers.com/msi-afterburner-curve-editor-rtx-gpu-cooler-quieter/",
+   "source": "XDA Developers",
+   "cat": "Electronics",
+   "date": "2026-12-26T12:00:20.000Z",
+   "summary": "Lower voltage and power draw, without giving up much performance."
+  },
+  {
+   "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+   "link": "https://9mothers.com/careers",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T12:00:09.000Z",
+   "summary": "0 points · 0 comments on Hacker News"
+  },
+  {
+   "title": "Improving Atari Video Output By Several Decades",
+   "link": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-26T12:00:07.000Z",
+   "summary": "Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge.…"
+  },
+  {
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "source": "The Verge",
+   "cat": "Software & IT",
+   "date": "2026-12-26T12:00:00.000Z",
+   "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough…"
+  },
+  {
+   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+   "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "source": "Wired",
+   "cat": "Mobile",
+   "date": "2026-12-26T12:00:00.000Z",
+   "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one."
+  },
+  {
+   "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+   "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-12-26T11:50:00.000Z",
+   "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'"
+  },
+  {
+   "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+   "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-12-26T11:31:00.000Z",
+   "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town."
+  },
+  {
+   "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
+   "link": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-12-26T11:25:00.000Z",
+   "summary": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loading time by more than 20 seconds."
+  },
+  {
+   "title": "London's facial recognition cameras blur the lines between security and privacy",
+   "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "source": "Hacker News",
+   "cat": "Security",
+   "date": "2026-12-26T11:10:31.000Z",
+   "summary": "67 points · 68 comments on Hacker News"
+  },
+  {
+   "title": "Immich is great, but this Google Photos alternative solved all my problems in one weekend",
+   "link": "https://www.xda-developers.com/immich-is-great-but-this-google-photos-alternative-solved-all-my-problems-in-one-weekend/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-26T11:00:20.000Z",
+   "summary": "Noodle Gallery is the Immich fork that finally handles shared albums and huge libraries."
+  },
+  {
+   "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+   "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-12-26T11:00:00.000Z",
+   "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use."
+  },
+  {
+   "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+   "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-12-26T11:00:00.000Z",
+   "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their…"
+  },
+  {
+   "title": "Prediction Markets Are Ruining Reality TV",
+   "link": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-12-26T11:00:00.000Z",
+   "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed."
+  },
+  {
+   "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller",
+   "link": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-12-26T11:00:00.000Z",
+   "summary": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with…"
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source": "Wired",
+   "cat": "AI",
+   "date": "2026-12-26T10:30:00.000Z",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
+  },
+  {
+   "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+   "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-12-26T10:30:00.000Z",
+   "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier."
+  },
+  {
+   "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC — complete with a hidden Android easter egg and custom web message",
+   "link": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
+   "source": "Tom's Hardware",
+   "cat": "Mobile",
+   "date": "2026-12-26T10:30:00.000Z",
+   "summary": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message"
+  },
+  {
+   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T10:26:18.000Z",
+   "summary": "103 points · 20 comments on Hacker News"
+  },
+  {
+   "title": "Buying a laptop above ₹1 lakh? Here’s why Snapdragon deserves your attention",
+   "link": "https://economictimes.indiatimes.com/tech/technology/buying-a-laptop-above-1-lakh-heres-why-snapdragon-deserves-your-attention/articleshow/137059261.cms",
+   "source": "ET Tech",
+   "cat": "Electronics",
+   "date": "2026-12-26T10:24:13.000Z",
+   "summary": "Snapdragon X2 Plus and X2 Elite power Lenovo Yoga Slim 7x and ASUS Zenbook A14, respectively. Both platforms provide 80 NPU TOPS, while selected Intel processors in the comparison provide…"
+  },
+  {
+   "title": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
+   "link": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
+   "source": "Android Authority",
+   "cat": "Mobile",
+   "date": "2026-12-26T10:00:35.000Z",
+   "summary": "Saves you a lot of the guesswork and time."
+  },
+  {
+   "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+   "link": "https://www.wired.com/story/att-vs-tmobile/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-12-26T10:00:00.000Z",
+   "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings."
+  },
+  {
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "source": "Wired",
+   "cat": "Mobile",
+   "date": "2026-12-26T10:00:00.000Z",
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more…"
+  },
+  {
+   "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+   "link": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-26T09:00:32.000Z",
+   "summary": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an…"
+  },
+  {
+   "title": "Glibc cbrt is not monotonic",
+   "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T08:55:13.000Z",
+   "summary": "26 points · 3 comments on Hacker News"
+  },
+  {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "cat": "Security",
+   "date": "2026-12-26T08:47:44.000Z",
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The…"
+  },
+  {
+   "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+   "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T07:02:46.000Z",
+   "summary": "36 points · 0 comments on Hacker News"
+  },
+  {
+   "title": "Happy Eyeballs v3 in Firefox",
+   "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T06:49:32.000Z",
+   "summary": "101 points · 60 comments on Hacker News"
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "cat": "Security",
+   "date": "2026-12-26T06:46:11.000Z",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently…"
+  },
+  {
+   "title": "Bookworm is a 3D PDF reader",
+   "link": "https://github.com/resarytrew/bookworm",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T06:32:15.000Z",
+   "summary": "52 points · 17 comments on Hacker News"
+  },
+  {
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-26T06:21:09.000Z",
+   "summary": "103 points · 123 comments on Hacker News"
+  },
+  {
    "title": "Sunset Vibes with a Camper Van Night Light",
    "link": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
    "source": "Hackaday",
@@ -177,7 +521,7 @@
    "source": "Hacker News",
    "cat": "Electronics",
    "date": "2026-12-26T01:53:14.000Z",
-   "summary": "30 points · 2 comments on Hacker News"
+   "summary": "60 points · 8 comments on Hacker News"
   },
   {
    "title": "Micro Theft ESP32 is the perfect game for tinkerers who have GTA 6 FOMO",
@@ -201,7 +545,7 @@
    "source": "Hacker News",
    "cat": "Electronics",
    "date": "2026-12-26T00:39:14.000Z",
-   "summary": "53 points · 31 comments on Hacker News"
+   "summary": "107 points · 65 comments on Hacker News"
   },
   {
    "title": "Dolphin Progress Release 2612",
@@ -273,7 +617,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-25T22:34:07.000Z",
-   "summary": "81 points · 24 comments on Hacker News"
+   "summary": "113 points · 36 comments on Hacker News"
   },
   {
    "title": "I used Claude Code to make a $1 NFC tag control my entire productivity setup",
@@ -321,7 +665,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-25T21:29:57.000Z",
-   "summary": "219 points · 205 comments on Hacker News"
+   "summary": "607 points · 517 comments on Hacker News"
   },
   {
    "title": "I set up Claude Code the way its creator now does, and it's nothing like his setup nine months ago",
@@ -369,7 +713,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-25T20:05:39.000Z",
-   "summary": "127 points · 77 comments on Hacker News"
+   "summary": "168 points · 96 comments on Hacker News"
   },
   {
    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
@@ -385,7 +729,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-25T19:53:20.000Z",
-   "summary": "300 points · 514 comments on Hacker News"
+   "summary": "491 points · 732 comments on Hacker News"
   },
   {
    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
@@ -393,7 +737,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-25T18:32:19.000Z",
-   "summary": "156 points · 15 comments on Hacker News"
+   "summary": "194 points · 27 comments on Hacker News"
   },
   {
    "title": "Windows 11's File Explorer got slower because Microsoft rebuilt it on top of the old one",
@@ -417,7 +761,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-25T18:26:27.000Z",
-   "summary": "162 points · 82 comments on Hacker News"
+   "summary": "224 points · 102 comments on Hacker News"
   },
   {
    "title": "Freenet 1.0",
@@ -425,7 +769,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-25T18:01:56.000Z",
-   "summary": "927 points · 316 comments on Hacker News"
+   "summary": "1255 points · 441 comments on Hacker News"
   },
   {
    "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
@@ -449,7 +793,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-25T17:57:49.000Z",
-   "summary": "111 points · 41 comments on Hacker News"
+   "summary": "140 points · 67 comments on Hacker News"
   },
   {
    "title": "Here's how much AppleCare cost in 2020 vs. 2026",
@@ -596,20 +940,20 @@
    "summary": "Hardware isn't the solution to the problem"
   },
   {
-   "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-   "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-12-25T15:00:00.000Z",
-   "summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?"
-  },
-  {
    "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
    "link": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
    "source": "Tom's Hardware",
    "cat": "Electronics",
    "date": "2026-12-25T15:00:00.000Z",
    "summary": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets…"
+  },
+  {
+   "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+   "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-12-25T15:00:00.000Z",
+   "summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?"
   },
   {
    "title": "Ubuntu is the reason Windows users don't want to switch to Linux",
@@ -1682,350 +2026,6 @@
    "cat": "Software & IT",
    "date": "2026-12-24T13:00:41.000Z",
    "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
-  },
-  {
-   "title": "I moved my router into a Proxmox VM, and OPNsense now handles my firewall rules",
-   "link": "https://www.xda-developers.com/i-moved-my-router-into-a-proxmox-vm-and-opnsense-now-handles-my-firewall-rules/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-24T13:00:23.000Z",
-   "summary": "My favorite firewall OS now runs as a Proxmox VM"
-  },
-  {
-   "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-   "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-12-24T13:00:00.000Z",
-   "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of…"
-  },
-  {
-   "title": "Tech's biggest losers of 2026",
-   "link": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-24T13:00:00.000Z",
-   "summary": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026."
-  },
-  {
-   "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
-   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
-   "source": "Tom's Hardware",
-   "cat": "AI",
-   "date": "2026-12-24T13:00:00.000Z",
-   "summary": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later."
-  },
-  {
-   "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
-   "link": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-12-24T12:53:40.000Z",
-   "summary": "We got a look at some dummy units of the iPhone 18 and iPhone 18e last week, and one of the key differences is the lack of a camera plateau.…"
-  },
-  {
-   "title": "OpenAI has banned composing music in Codex",
-   "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-   "source": "Hacker News",
-   "cat": "AI",
-   "date": "2026-12-24T12:47:51.000Z",
-   "summary": "63 points · 25 comments on Hacker News"
-  },
-  {
-   "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-   "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-24T12:44:45.000Z",
-   "summary": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\""
-  },
-  {
-   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-   "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-12-24T12:34:55.000Z",
-   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy…"
-  },
-  {
-   "title": "Grab this 75-inch 4K QLED smart TV for $498",
-   "link": "https://www.xda-developers.com/tcl-75-inch-4k-qled-for-498-because-its-252-off/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-24T12:33:20.000Z",
-   "summary": "Dolby Vision, VRR, and Roku built in"
-  },
-  {
-   "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-   "link": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-12-24T12:32:38.000Z",
-   "summary": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone . This echoed a somewhat confusing report back in August that suggested Apple…"
-  },
-  {
-   "title": "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini",
-   "link": "https://www.xda-developers.com/openai-skydive-already-has-free-open-source-alternative-works-with-claude-gemini-local-llms/",
-   "source": "XDA Developers",
-   "cat": "AI",
-   "date": "2026-12-24T12:30:21.000Z",
-   "summary": "Someone used Skydive to build Skydive"
-  },
-  {
-   "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US",
-   "link": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
-   "source": "Tom's Hardware",
-   "cat": "AI",
-   "date": "2026-12-24T12:30:00.000Z",
-   "summary": "Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers."
-  },
-  {
-   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
-   "link": "https://economictimes.indiatimes.com/tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/articleshow/137015212.cms",
-   "source": "ET Tech",
-   "cat": "India Tech",
-   "date": "2026-12-24T12:14:06.000Z",
-   "summary": "In a written summary of its findings, the Amsterdam court said that it is \"sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses…"
-  },
-  {
-   "title": "The Voyager 1 Spacecraft Returns Science Data Again",
-   "link": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-24T12:00:43.000Z",
-   "summary": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was…"
-  },
-  {
-   "title": "The used GPU I'd buy right now is older than you'd think",
-   "link": "https://www.xda-developers.com/the-used-gpu-id-buy-right-now-is-older-than-youd-think/",
-   "source": "XDA Developers",
-   "cat": "Electronics",
-   "date": "2026-12-24T12:00:21.000Z",
-   "summary": "The cheapest used graphics card worth buying right now came out in 2018"
-  },
-  {
-   "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-   "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-   "source": "Ars Technica",
-   "cat": "Software & IT",
-   "date": "2026-12-24T12:00:10.000Z",
-   "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
-  },
-  {
-   "title": "The night sky is not your server farm",
-   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-12-24T12:00:00.000Z",
-   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not…"
-  },
-  {
-   "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
-   "link": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
-   "source": "Tom's Hardware",
-   "cat": "AI",
-   "date": "2026-12-24T12:00:00.000Z",
-   "summary": "Entergy has sued 14 owners of land in Lincoln Parish, 50 miles from Meta's north Louisiana Hyperion data center, in an attempt to force through the building of a high-voltage…"
-  },
-  {
-   "title": "Meta Glasses Banned in the Netherlands",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:45:46.000Z",
-   "summary": "316 points · 56 comments on Hacker News"
-  },
-  {
-   "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-   "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:35:41.000Z",
-   "summary": "540 points · 243 comments on Hacker News"
-  },
-  {
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "source": "Hacker News",
-   "cat": "AI",
-   "date": "2026-12-24T11:33:09.000Z",
-   "summary": "1164 points · 714 comments on Hacker News"
-  },
-  {
-   "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-   "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-   "source": "Wired",
-   "cat": "Mobile",
-   "date": "2026-12-24T11:30:00.000Z",
-   "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more."
-  },
-  {
-   "title": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio",
-   "link": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-12-24T11:30:00.000Z",
-   "summary": "NoModem repurposes an ESP32-S3's Wi-Fi radio as a software-defined 4G LTE radio with nothing more than a SoftSIM file. It successfully connected 24 of 24 times in tests, though the…"
-  },
-  {
-   "title": "Sale of Meta glasses banned in the Netherlands",
-   "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:28:35.000Z",
-   "summary": "82 points · 9 comments on Hacker News"
-  },
-  {
-   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-   "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-   "source": "The Verge",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:27:03.000Z",
-   "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones.…"
-  },
-  {
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:23:22.000Z",
-   "summary": "768 points · 1060 comments on Hacker News"
-  },
-  {
-   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-   "link": "https://mackgrenfell.com/berlin-wall",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:07:04.000Z",
-   "summary": "250 points · 90 comments on Hacker News"
-  },
-  {
-   "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-   "link": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
-   "source": "Engadget",
-   "cat": "Electronics",
-   "date": "2026-12-24T11:05:54.000Z",
-   "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox."
-  },
-  {
-   "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-   "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:02:00.000Z",
-   "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?"
-  },
-  {
-   "title": "I gave ChatGPT, Claude, and Gemini a Japan-only game to translate, and only one made it playable",
-   "link": "https://www.xda-developers.com/i-gave-chatgpt-claude-and-gemini-a-japan-only-game-to-translate-and-only-one-made-it-playable/",
-   "source": "XDA Developers",
-   "cat": "AI",
-   "date": "2026-12-24T11:01:22.000Z",
-   "summary": "No more video games will be lost in translation"
-  },
-  {
-   "title": "How to check if a photo is AI-generated using Google’s free tools",
-   "link": "https://www.androidauthority.com/how-to-check-ai-generated-photos-3747604/",
-   "source": "Android Authority",
-   "cat": "AI",
-   "date": "2026-12-24T11:00:49.000Z",
-   "summary": "Identifying AI-generated photos is getting easier, but it's still far from foolproof."
-  },
-  {
-   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-   "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:00:00.000Z",
-   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?"
-  },
-  {
-   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-   "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-12-24T11:00:00.000Z",
-   "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning…"
-  },
-  {
-   "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
-   "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-   "source": "Tom's Hardware",
-   "cat": "AI",
-   "date": "2026-12-24T11:00:00.000Z",
-   "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China."
-  },
-  {
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge",
-   "cat": "AI",
-   "date": "2026-12-24T10:50:37.000Z",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't…"
-  },
-  {
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "source": "BleepingComputer",
-   "cat": "Security",
-   "date": "2026-12-24T10:50:25.000Z",
-   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]"
-  },
-  {
-   "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-   "link": "https://www.wired.com/review/klh-audio-model-four/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-12-24T10:45:00.000Z",
-   "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality."
-  },
-  {
-   "title": "I built a live commentator for my kids' table hockey game",
-   "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T10:33:33.000Z",
-   "summary": "138 points · 23 comments on Hacker News"
-  },
-  {
-   "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
-   "link": "https://www.wired.com/review/pebble-index-01/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-12-24T10:30:00.000Z",
-   "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty."
-  },
-  {
-   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-   "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T10:20:46.000Z",
-   "summary": "208 points · 94 comments on Hacker News"
-  },
-  {
-   "title": "Survey says Google Messages’ potential inbox fix might not go far enough for your needs",
-   "link": "https://www.androidauthority.com/google-messages-inbox-categories-poll-results-3749108/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-24T10:00:59.000Z",
-   "summary": "Readers want more order and more options."
-  },
-  {
-   "title": "I tried the new Android Auto redesign, and you should too. Here’s how to get it",
-   "link": "https://www.androidauthority.com/i-tested-new-android-auto-beta-redesign-3748738/",
-   "source": "Android Authority",
-   "cat": "Mobile",
-   "date": "2026-12-24T10:00:41.000Z",
-   "summary": "The old Android Auto UI looks archaic in comparison to the redesign."
-  },
-  {
-   "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-   "link": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-12-24T10:00:00.000Z",
-   "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed."
   }
  ]
 }
