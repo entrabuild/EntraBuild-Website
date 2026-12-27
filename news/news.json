@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:25:54.140Z",
+ "updated": "2026-12-27T06:34:40.457Z",
  "edition": 66,
  "sections": [
   "AI",
@@ -108,6 +108,270 @@
  ],
  "items": [
   {
+   "title": "Portable 64 is Getting Real Hardware",
+   "link": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-27T06:00:29.000Z",
+   "summary": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed…"
+  },
+  {
+   "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+   "link": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+   "source": "9to5Mac",
+   "cat": "Mobile",
+   "date": "2026-12-27T04:47:59.000Z",
+   "summary": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50).…"
+  },
+  {
+   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-27T04:36:46.000Z",
+   "summary": "22 points · 2 comments on Hacker News"
+  },
+  {
+   "title": "New Model Decay",
+   "link": "https://jeremycai.com/writing/new-model-decay",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-27T04:25:33.000Z",
+   "summary": "30 points · 27 comments on Hacker News"
+  },
+  {
+   "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+   "link": "https://osaidefense.org/",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-27T04:16:32.000Z",
+   "summary": "39 points · 1 comments on Hacker News"
+  },
+  {
+   "title": "Parrot – Find tests that pass without testing anything",
+   "link": "https://github.com/ghassan-gaidi/parrot",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-27T04:11:48.000Z",
+   "summary": "14 points · 1 comments on Hacker News"
+  },
+  {
+   "title": "Dither is a programming language for creative coding",
+   "link": "https://dither-lang.netlify.app/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-27T03:57:34.000Z",
+   "summary": "32 points · 2 comments on Hacker News"
+  },
+  {
+   "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+   "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-27T03:47:52.000Z",
+   "summary": "33 points · 29 comments on Hacker News"
+  },
+  {
+   "title": "Someone used Claude Code to make a mini-Clawd that acts out what Claude is doing",
+   "link": "https://www.xda-developers.com/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-12-27T03:28:34.000Z",
+   "summary": "Yes, it's as cute as you're imagining."
+  },
+  {
+   "title": "This Raspberry Pi desk companion uses ESP32 dials for a sleek experience",
+   "link": "https://www.xda-developers.com/this-raspberry-pi-desk-companion-uses-esp32-dials-for-a-sleek-experience/",
+   "source": "XDA Developers",
+   "cat": "Electronics",
+   "date": "2026-12-27T03:08:04.000Z",
+   "summary": "I'm a little jealous."
+  },
+  {
+   "title": "Almighty Magnet Leads The Field",
+   "link": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-27T03:00:41.000Z",
+   "summary": "Artist’s impression of Starburst-1 Credit: Portal Space Systems \" data-large-file=\" /> Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in…"
+  },
+  {
+   "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+   "link": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-27T02:56:20.000Z",
+   "summary": "22 points · 6 comments on Hacker News"
+  },
+  {
+   "title": "Ask HN: How Would AI Smell?",
+   "link": "https://news.ycombinator.com/item?id=51069669",
+   "source": "Hacker News",
+   "cat": "AI",
+   "date": "2026-12-27T02:48:26.000Z",
+   "summary": "54 points · 53 comments on Hacker News"
+  },
+  {
+   "title": "Show HN: An ESP32 Car Gauge",
+   "link": "https://github.com/zhengnanli/round-gauge",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-27T02:35:48.000Z",
+   "summary": "40 points · 14 comments on Hacker News"
+  },
+  {
+   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+   "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-27T02:28:47.000Z",
+   "summary": "47 points · 9 comments on Hacker News"
+  },
+  {
+   "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+   "link": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+   "source": "9to5Mac",
+   "cat": "Mobile",
+   "date": "2026-12-27T02:12:34.000Z",
+   "summary": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering…"
+  },
+  {
+   "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+   "link": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+   "source": "9to5Google",
+   "cat": "Mobile",
+   "date": "2026-12-27T02:05:00.000Z",
+   "summary": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…"
+  },
+  {
+   "title": "This ESP32 project uses two boards’ Wi-Fi signals as an invisible tripwire",
+   "link": "https://www.xda-developers.com/this-esp32-project-uses-two-boards-wi-fi-signals-as-an-invisible-tripwire/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-27T01:58:12.000Z",
+   "summary": "You can make your own, if you like."
+  },
+  {
+   "title": "Don't waste your money by making the wrong PC upgrades",
+   "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-27T01:30:00.000Z",
+   "summary": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect."
+  },
+  {
+   "title": "Your Windows 11 PC probably doesn't need more RAM, it needs less Windows",
+   "link": "https://www.xda-developers.com/your-windows-11-pc-probably-doesnt-need-more-ram-it-needs-less-windows/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-27T01:01:20.000Z",
+   "summary": "Windows 11 might need a diet more than your PC needs RAM"
+  },
+  {
+   "title": "How to block apps from using mobile data on your Android phone",
+   "link": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+   "source": "Engadget",
+   "cat": "Mobile",
+   "date": "2026-12-27T01:00:00.000Z",
+   "summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely."
+  },
+  {
+   "title": "Stop using your cheap smart plugs — they could be a security risk",
+   "link": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+   "source": "Engadget",
+   "cat": "Security",
+   "date": "2026-12-27T00:30:00.000Z",
+   "summary": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check."
+  },
+  {
+   "title": "10 devices that can be powered by an Ethernet cable",
+   "link": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-27T00:15:00.000Z",
+   "summary": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution."
+  },
+  {
+   "title": "There are now two PC fan ports for the PS2 racer Jak X, and one has online play",
+   "link": "https://www.xda-developers.com/there-are-now-two-pc-fan-ports-for-the-ps2-racer-jak-x-and-one-has-online-play/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-27T00:14:14.000Z",
+   "summary": "Neither of them will give you a free lunch, though."
+  },
+  {
+   "title": "Vape breathes New Life as Metronome",
+   "link": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
+   "source": "Hackaday",
+   "cat": "Electronics",
+   "date": "2026-12-27T00:00:23.000Z",
+   "summary": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging…"
+  },
+  {
+   "title": "I used Claude Code to add the one feature my favorite open-source app was missing",
+   "link": "https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-12-27T00:00:20.000Z",
+   "summary": "Be the feature request you wish to see in the world"
+  },
+  {
+   "title": "Is it safe to leave LED lights on 24/7?",
+   "link": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+   "source": "Engadget",
+   "cat": "Electronics",
+   "date": "2026-12-27T00:00:00.000Z",
+   "summary": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night."
+  },
+  {
+   "title": "The QR code iPhone and Android feature most people probably overlook",
+   "link": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+   "source": "Engadget",
+   "cat": "Mobile",
+   "date": "2026-12-26T23:30:00.000Z",
+   "summary": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple."
+  },
+  {
+   "title": "The Art of the Holzhausen",
+   "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T23:19:56.000Z",
+   "summary": "52 points · 10 comments on Hacker News"
+  },
+  {
+   "title": "My 15-year FLAC collection now fills every room, thanks to Music Assistant",
+   "link": "https://www.xda-developers.com/one-self-hosted-app-turned-my-mismatched-speakers-into-a-whole-home-music-system/",
+   "source": "XDA Developers",
+   "cat": "Mobile",
+   "date": "2026-12-26T23:00:20.000Z",
+   "summary": "I stopped fighting speaker brands and started playing my music library everywhere."
+  },
+  {
+   "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+   "link": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
+   "source": "9to5Google",
+   "cat": "Mobile",
+   "date": "2026-12-26T22:52:00.000Z",
+   "summary": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch…"
+  },
+  {
+   "title": "I asked an LLM to stress-test my D&D monsters 100 times before my party ever saw them",
+   "link": "https://www.xda-developers.com/llm-stress-test-dnd-monsters/",
+   "source": "XDA Developers",
+   "cat": "AI",
+   "date": "2026-12-26T22:30:21.000Z",
+   "summary": "Monte Carlo simulators are my new fave thing."
+  },
+  {
+   "title": "3 things to consider when buying a new Samsung phone",
+   "link": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+   "source": "Engadget",
+   "cat": "Mobile",
+   "date": "2026-12-26T22:30:00.000Z",
+   "summary": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone."
+  },
+  {
    "title": "4 underrated Pixel features that have become part of my daily routine",
    "link": "https://www.xda-developers.com/4-underrated-pixel-features-that-have-become-part-of-my-daily-routine/",
    "source": "XDA Developers",
@@ -164,12 +428,12 @@
    "summary": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons."
   },
   {
-   "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
    "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-26T21:18:28.000Z",
-   "summary": "30 points · 7 comments on Hacker News"
+   "summary": "145 points · 35 comments on Hacker News"
   },
   {
    "title": "Embrace the suck",
@@ -241,7 +505,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-26T20:44:20.000Z",
-   "summary": "62 points · 12 comments on Hacker News"
+   "summary": "167 points · 45 comments on Hacker News"
   },
   {
    "title": "I'm tired of paying for Microsoft 365 and Adobe, so I replaced them with vibe-coded apps",
@@ -282,6 +546,14 @@
    "cat": "Mobile",
    "date": "2026-12-26T20:15:00.000Z",
    "summary": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose."
+  },
+  {
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T20:01:22.000Z",
+   "summary": "160 points · 8 comments on Hacker News"
   },
   {
    "title": "Steam's Big Picture mode is the best TV interface in my house, and it isn't close",
@@ -457,7 +729,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-26T17:35:31.000Z",
-   "summary": "112 points · 33 comments on Hacker News"
+   "summary": "175 points · 80 comments on Hacker News"
   },
   {
    "title": "I asked Claude Code to build an offline alternative to Microsoft Money, and it puts paid apps to shame",
@@ -508,14 +780,6 @@
    "summary": "57 points · 25 comments on Hacker News"
   },
   {
-   "title": "Ask HN: What is with the whole stop reading code posts?",
-   "link": "https://news.ycombinator.com/item?id=51063238",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-26T16:42:17.000Z",
-   "summary": "234 points · 223 comments on Hacker News"
-  },
-  {
    "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
    "link": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
    "source": "Tom's Hardware",
@@ -529,7 +793,15 @@
    "source": "Hacker News",
    "cat": "AI",
    "date": "2026-12-26T16:19:19.000Z",
-   "summary": "603 points · 248 comments on Hacker News"
+   "summary": "931 points · 379 comments on Hacker News"
+  },
+  {
+   "title": "How BART (Balanced Routing Tables) works",
+   "link": "https://gaissmai.github.io/bart/",
+   "source": "Hacker News",
+   "cat": "Software & IT",
+   "date": "2026-12-26T16:00:24.000Z",
+   "summary": "32 points · 19 comments on Hacker News"
   },
   {
    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -609,7 +881,7 @@
    "source": "Hacker News",
    "cat": "Software & IT",
    "date": "2026-12-26T14:51:39.000Z",
-   "summary": "190 points · 238 comments on Hacker News"
+   "summary": "343 points · 361 comments on Hacker News"
   },
   {
    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -924,20 +1196,20 @@
    "summary": "Saves you a lot of the guesswork and time."
   },
   {
-   "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-   "link": "https://www.wired.com/story/att-vs-tmobile/",
-   "source": "Wired",
-   "cat": "Software & IT",
-   "date": "2026-12-26T10:00:00.000Z",
-   "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings."
-  },
-  {
    "title": "You’ll Need to Update Your Phone More Often Now",
    "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
    "source": "Wired",
    "cat": "Mobile",
    "date": "2026-12-26T10:00:00.000Z",
    "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more…"
+  },
+  {
+   "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+   "link": "https://www.wired.com/story/att-vs-tmobile/",
+   "source": "Wired",
+   "cat": "Software & IT",
+   "date": "2026-12-26T10:00:00.000Z",
+   "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings."
   },
   {
    "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
@@ -1492,20 +1764,20 @@
    "summary": "Hardware isn't the solution to the problem"
   },
   {
-   "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
-   "link": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
-   "source": "Tom's Hardware",
-   "cat": "Electronics",
-   "date": "2026-12-25T15:00:00.000Z",
-   "summary": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets…"
-  },
-  {
    "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
    "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
    "source": "Tom's Hardware",
    "cat": "Electronics",
    "date": "2026-12-25T15:00:00.000Z",
    "summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?"
+  },
+  {
+   "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
+   "link": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
+   "source": "Tom's Hardware",
+   "cat": "Electronics",
+   "date": "2026-12-25T15:00:00.000Z",
+   "summary": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets…"
   },
   {
    "title": "Ubuntu is the reason Windows users don't want to switch to Linux",
@@ -1754,278 +2026,6 @@
    "cat": "Security",
    "date": "2026-12-25T09:15:38.000Z",
    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed…"
-  },
-  {
-   "title": "Experimental Demonstration of Electron–Photon Entanglement",
-   "link": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-25T09:00:01.000Z",
-   "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of…"
-  },
-  {
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "source": "The Hacker News",
-   "cat": "Mobile",
-   "date": "2026-12-25T06:53:34.000Z",
-   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to…"
-  },
-  {
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-25T06:09:38.000Z",
-   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an…"
-  },
-  {
-   "title": "Clamshell iBook G3 Gets Display Upgrade",
-   "link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-25T06:00:03.000Z",
-   "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s…"
-  },
-  {
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "source": "The Hacker News",
-   "cat": "Security",
-   "date": "2026-12-25T05:46:28.000Z",
-   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December…"
-  },
-  {
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-25T05:34:38.000Z",
-   "summary": "131 points · 32 comments on Hacker News"
-  },
-  {
-   "title": "How major smartphone brands weathered 2026 amid memory chip crunch",
-   "link": "https://www.thehindu.com/sci-tech/technology/how-major-smartphone-brands-weathered-2026-amid-memory-chip-crunch/article71851791.ece",
-   "source": "The Hindu Technology",
-   "cat": "Mobile",
-   "date": "2026-12-25T04:01:42.000Z",
-   "summary": "While the broader smartphone market faced headwinds from rising memory prices and component costs, the foldable segment remained a relative bright spot in India"
-  },
-  {
-   "title": "Trump orders review of offshoring of American jobs through GCCs",
-   "link": "https://economictimes.indiatimes.com/tech/information-tech/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/articleshow/137031720.cms",
-   "source": "ET Tech",
-   "cat": "India Tech",
-   "date": "2026-12-25T03:24:27.000Z",
-   "summary": "In a memorandum issued on Thursday, Trump directed the chairman of his Council of Economic Advisers 45 days to assess the extent of job offshoring, which industries and occupations are…"
-  },
-  {
-   "title": "Someone used OpenAI's GPT-6.3 Astra to play a vinyl record without a turntable, using just a phone camera",
-   "link": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/",
-   "source": "XDA Developers",
-   "cat": "AI",
-   "date": "2026-12-25T03:13:44.000Z",
-   "summary": "Who needs a a turntable when AI can just read the grooves?"
-  },
-  {
-   "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
-   "link": "https://github.com/Ionavel/WPSplinter-askey",
-   "source": "Hacker News",
-   "cat": "Security",
-   "date": "2026-12-25T03:09:24.000Z",
-   "summary": "15 points · 0 comments on Hacker News"
-  },
-  {
-   "title": "Anacron was backdoored, what now",
-   "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-25T03:05:17.000Z",
-   "summary": "12 points · 2 comments on Hacker News"
-  },
-  {
-   "title": "Extracting Time From Broadcast TV",
-   "link": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-25T03:00:25.000Z",
-   "summary": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard. From…"
-  },
-  {
-   "title": "What's New in Ruby 4.1",
-   "link": "https://nithinbekal.com/posts/ruby-4-1/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-25T02:58:54.000Z",
-   "summary": "99 points · 25 comments on Hacker News"
-  },
-  {
-   "title": "Zerotier Data Security Incident",
-   "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-   "source": "Hacker News",
-   "cat": "Security",
-   "date": "2026-12-25T02:49:27.000Z",
-   "summary": "70 points · 35 comments on Hacker News"
-  },
-  {
-   "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-   "link": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-12-25T01:33:46.000Z",
-   "summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at…"
-  },
-  {
-   "title": "What new Google Messages features are rolling out [December 2026]",
-   "link": "https://9to5google.com/2026/12/24/new-google-messages-features/",
-   "source": "9to5Google",
-   "cat": "Mobile",
-   "date": "2026-12-25T01:15:00.000Z",
-   "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various…"
-  },
-  {
-   "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-   "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-25T01:04:56.000Z",
-   "summary": "51 points · 8 comments on Hacker News"
-  },
-  {
-   "title": "Windows has had a built-in sandbox for risky apps for years, and most people never turn it on",
-   "link": "https://www.xda-developers.com/windows-has-had-a-built-in-sandbox-for-risky-apps-for-years-and-most-people-never-turn-it-on/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-25T01:00:20.000Z",
-   "summary": "Before you run that sketchy installer, use the Windows Sandbox you already have"
-  },
-  {
-   "title": "Linux 7.5 lays the groundwork to warn you when your USB-C port is wet",
-   "link": "https://www.xda-developers.com/linux-75-lays-the-groundwork-to-warn-you-when-your-usb-c-port-is-wet/",
-   "source": "XDA Developers",
-   "cat": "Electronics",
-   "date": "2026-12-25T00:50:14.000Z",
-   "summary": "Plus, support for one chip, as a bonus."
-  },
-  {
-   "title": "Google Antigravity resets Gemini quota as holiday surprise",
-   "link": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
-   "source": "9to5Google",
-   "cat": "AI",
-   "date": "2026-12-25T00:28:54.000Z",
-   "summary": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. more…"
-  },
-  {
-   "title": "Travel agents have a smarter way to plan trips, and you can recreate it with Google Maps",
-   "link": "https://www.xda-developers.com/planning-trips-like-a-travel-agent-using-google-maps/",
-   "source": "XDA Developers",
-   "cat": "AI",
-   "date": "2026-12-25T00:00:20.000Z",
-   "summary": "My favorite travel-planning tool was hiding in plain sight."
-  },
-  {
-   "title": "C-Portify: USB-B Replacement That Fits",
-   "link": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
-   "source": "Hackaday",
-   "cat": "Electronics",
-   "date": "2026-12-25T00:00:03.000Z",
-   "summary": "We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to…"
-  },
-  {
-   "title": "My PS Vita is now a pocket-sized Linux PC, and it's delightfully weird",
-   "link": "https://www.xda-developers.com/my-ps-vita-is-now-pocket-sized-linux-pc-and-its-delightfully-weird/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-24T23:00:20.000Z",
-   "summary": "A retired handheld becomes a pocket Linux box"
-  },
-  {
-   "title": "Ombrine – a web browser written from scratch in Go",
-   "link": "https://github.com/ombrine/ombrine",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T22:37:23.000Z",
-   "summary": "5 points · 5 comments on Hacker News"
-  },
-  {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "source": "TechCrunch",
-   "cat": "AI",
-   "date": "2026-12-24T22:32:42.000Z",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and…"
-  },
-  {
-   "title": "The xllama project turns your Xbox Series X or S into an LLM server",
-   "link": "https://www.xda-developers.com/the-xllama-project-turns-your-xbox-series-x-or-s-into-an-llm-server/",
-   "source": "XDA Developers",
-   "cat": "AI",
-   "date": "2026-12-24T22:32:27.000Z",
-   "summary": "Local AI comes to Microsoft's consoles."
-  },
-  {
-   "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-   "link": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-   "source": "Hacker News",
-   "cat": "Electronics",
-   "date": "2026-12-24T22:32:10.000Z",
-   "summary": "10 points · 2 comments on Hacker News"
-  },
-  {
-   "title": "Free open-source video and audio tools have caught up so much that I cancelled my paid editing plan and kept editing locally",
-   "link": "https://www.xda-developers.com/free-open-source-video-audio-tools-caught-up-cancelled-paid-editing-plan/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-24T22:30:20.000Z",
-   "summary": "No more need for a subscription"
-  },
-  {
-   "title": "If I were starting Home Assistant from scratch this winter, these are the 6 things I'd do first",
-   "link": "https://www.xda-developers.com/if-starting-home-assistant-from-scratch-these-are-the-things-do-first/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-24T22:00:19.000Z",
-   "summary": "I'd build a smarter foundation, not more complicated automations"
-  },
-  {
-   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-   "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T21:58:46.000Z",
-   "summary": "279 points · 77 comments on Hacker News"
-  },
-  {
-   "title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
-   "link": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
-   "source": "Android Authority",
-   "cat": "AI",
-   "date": "2026-12-24T21:53:04.000Z",
-   "summary": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series."
-  },
-  {
-   "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
-   "link": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
-   "source": "9to5Mac",
-   "cat": "Mobile",
-   "date": "2026-12-24T21:52:13.000Z",
-   "summary": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily…"
-  },
-  {
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "link": "https://calif.io/research/airdrop",
-   "source": "Hacker News",
-   "cat": "Software & IT",
-   "date": "2026-12-24T21:42:31.000Z",
-   "summary": "243 points · 71 comments on Hacker News"
-  },
-  {
-   "title": "Most PCs I check are running their RAM well below its rated speed, and fixing it costs nothing",
-   "link": "https://www.xda-developers.com/most-pcs-run-their-ram-below-its-rated-speed-and-fixing-it-costs-nothing/",
-   "source": "XDA Developers",
-   "cat": "Mobile",
-   "date": "2026-12-24T21:30:20.000Z",
-   "summary": "You're probably not getting what you paid for"
   }
  ]
 }
